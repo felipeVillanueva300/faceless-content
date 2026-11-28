@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 2 de 3 de Paga menos en tus recibos. El gas LP tiene precio máximo por región, y la Comisión Nacional de Energía lo publica cada semana, por kilo y por litro.",
-      "scene": "gas cylinder delivery",
-      "scene2": "kitchen stove flame"
+      "scene": "blue gas stove flame",
+      "scene2": "propane gas tank"
     },
     {
       "narration": "Antes de comprar, busca el precio máximo de tu municipio para esa semana. Por ejemplo, a mediados de noviembre, en la Ciudad de México el kilo estaba en 20 pesos con 80: un cilindro de 20 kilos, unos 416 pesos.",
-      "scene": "man checking prices on phone",
-      "scene2": "gas tank at home"
+      "scene": "pexels:6324866",
+      "scene2": "gas cylinder kitchen"
     },
     {
       "narration": "Si te cobran más que el máximo, o sospechas que el cilindro no viene completo, guarda tu nota o tu ticket y denúncialo con Profeco.",
-      "scene": "receipt in hand",
+      "scene": "woman holding receipt",
       "scene2": "woman making phone call"
     },
     {
       "narration": "Si compras por pipa, fíjate que el medidor empiece en ceros, y pide tu comprobante con los litros que te surtieron.",
-      "scene": "gas truck delivery",
-      "scene2": "meter display close up"
+      "scene": "gas delivery truck street",
+      "scene2": "gas pressure gauge"
     },
     {
       "narration": "Y compara: Profeco también publica cuánto cobran las distintas gaseras. Mañana, la última parte: la comisión que pagas cada vez que pagas la luz en la tienda.",
-      "scene": "woman comparing on laptop",
-      "scene2": "family kitchen cooking"
+      "scene": "pexels:7307854",
+      "scene2": "pexels:3704441"
     }
   ],
   "cards": [
