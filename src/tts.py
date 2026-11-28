@@ -96,10 +96,10 @@ def _host(url: str) -> str:
     return url.split("/")[2] if url.count("/") >= 2 else url
 
 
-async def _synth_una(text: str, audio_path: str, url: str):
+async def _synth_una(text: str, audio_path: str, url: str, voz: str = None):
     _ec.WSS_URL = url          # edge-tts arma la conexión con esta variable del módulo
     boundaries = []
-    communicate = edge_tts.Communicate(text, VOICE, rate=RATE, pitch=PITCH)
+    communicate = edge_tts.Communicate(text, voz or VOICE, rate=RATE, pitch=PITCH)
     with open(audio_path, "wb") as f:
         async for chunk in communicate.stream():
             if chunk["type"] == "audio":
@@ -109,7 +109,7 @@ async def _synth_una(text: str, audio_path: str, url: str):
     return boundaries
 
 
-async def _synth(text: str, audio_path: str):
+async def _synth(text: str, audio_path: str, voz: str = None):
     """Sintetiza con reintentos: 401/403/404 -> siguiente servidor; otros errores
     (503, sin audio, red) -> reintenta el mismo con espera de 5s, 10s, 20s."""
     global _ENDPOINT_OK
@@ -118,7 +118,7 @@ async def _synth(text: str, audio_path: str):
     for url in _endpoints():
         for intento in range(max(1, TTS_REINTENTOS)):
             try:
-                boundaries = await _synth_una(text, audio_path, url)
+                boundaries = await _synth_una(text, audio_path, url, voz)
             except Exception as e:
                 ultimo = e
                 status = getattr(e, "status", None)
@@ -135,7 +135,7 @@ async def _synth(text: str, audio_path: str):
                 print(f"    voz: servidor {_host(url)}")
                 _ENDPOINT_OK = url
             print(f"    voz OK — {len(boundaries)} tiempos de palabra capturados "
-                  f"(voz={VOICE}, rate={RATE})")
+                  f"(voz={voz or VOICE}, rate={RATE})")
             return boundaries
     raise RuntimeError(f"La voz (edge-tts) no respondió en ningún servidor. "
                        f"Último error: {type(ultimo).__name__}: {ultimo}") from ultimo
@@ -167,6 +167,56 @@ def _duracion(path: str) -> float:
 
 ULTIMO_LEAD = 0.0
 
+# --- Diálogo: segunda voz para las frases «entre comillas» (ej. el estafador al teléfono) ---
+# Solo si el guion trae "dialogo": true (main.py pone TTS_DIALOGO=1). La segunda voz suena
+# "como por teléfono" (filtro de 300-3400 Hz). El subtítulo muestra el texto tal cual, con «».
+VOZ2 = os.environ.get("TTS_VOZ2", "es-MX-DaliaNeural")
+FILTRO_TEL = os.environ.get("TTS_VOZ2_FILTRO", "highpass=f=300,lowpass=f=3400,volume=1.15")
+
+
+def DIALOGO_ON() -> bool:
+    return os.environ.get("TTS_DIALOGO", "0").strip().lower() in ("1", "true", "yes")
+
+
+def partes_dialogo(texto: str):
+    """'Narra «dice otro» narra' -> [(narrador, 'Narra'), (voz2, 'dice otro'), (narrador, 'narra')]."""
+    import re
+    partes = []
+    for m in re.finditer(r"«([^»]+)»|([^«]+)", texto or ""):
+        if m.group(1) and m.group(1).strip():
+            partes.append(("voz2", m.group(1).strip()))
+        elif m.group(2) and m.group(2).strip(" ,;:"):
+            partes.append(("narrador", m.group(2).strip()))
+    return partes
+
+
+def _synth_dialogo(texto: str, salida: str, out_dir: str, i: int):
+    import subprocess
+    ff = os.environ.get("FFMPEG_BIN", "ffmpeg")
+    fmt = ["-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k"]
+    sil = os.path.join(out_dir, f"dlg_{i}_sil.mp3")
+    subprocess.run([ff, "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.18"] + fmt
+                   + [sil], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    archivos = []
+    for j, (quien, frase) in enumerate(partes_dialogo(texto)):
+        crudo = os.path.join(out_dir, f"dlg_{i}_{j}_crudo.mp3")
+        listo = os.path.join(out_dir, f"dlg_{i}_{j}.mp3")
+        asyncio.run(_synth(frase, crudo, VOZ2 if quien == "voz2" else None))
+        filtro = ["-af", FILTRO_TEL] if quien == "voz2" else []
+        subprocess.run([ff, "-y", "-i", crudo] + filtro + fmt + [listo], check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+        if archivos:
+            archivos.append(sil)
+        archivos.append(listo)
+    lista = os.path.join(out_dir, f"dlg_{i}.txt")
+    with open(lista, "w", encoding="utf-8") as f:
+        for a in archivos:
+            f.write(f"file '{os.path.abspath(a)}'\n")
+    subprocess.run([ff, "-y", "-f", "concat", "-safe", "0", "-i", lista] + fmt + [salida],
+                   check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    print(f"    diálogo en el bloque {i + 1}: {(len(archivos) + 1) // 2} partes "
+          f"(segunda voz: {VOZ2}, con filtro de teléfono)")
+
 
 def synthesize_segments(textos, out_dir):
     """Sintetiza CADA bloque de narración por separado, mide su duración REAL, y los
@@ -182,7 +232,10 @@ def synthesize_segments(textos, out_dir):
         if not txt:
             continue
         seg = os.path.join(out_dir, f"seg_{i}.mp3")
-        asyncio.run(_synth(txt, seg))
+        if DIALOGO_ON() and "«" in txt:
+            _synth_dialogo(txt, seg, out_dir, i)
+        else:
+            asyncio.run(_synth(txt, seg))
         d = _duracion(seg)
         if d <= 0:
             continue

@@ -1,62 +1,64 @@
 {
-  "_como_usar": "Verificado el 26 nov 2026. CONDUSEF: pagos sin contacto piden NIP arriba de cierto monto y tienen límite de transacciones; fraudes reportados con terminales cerca de la tarjeta (toque fantasma), skimming y cajas negras que copian datos; recomendaciones: cartera con bloqueo RFID, límite de pagos sin contacto en la app o pedir al banco que retire la función, revisar movimientos y notificaciones. Cargos no reconocidos: aviso dentro de 48 horas, abono a más tardar el segundo día hábil mientras investigan. Parte 3 de 3. rehacer_id: guiones/aguinaldo-fraude-3.json",
-  "hook": "¿De verdad te pueden cobrar con solo acercar una terminal a tu bolsa? Sí pasa, pero tiene límites.",
-  "hook_card": "¿LA TERMINAL EN TU BOLSA?",
+  "_como_usar": "Parte 3 de 3 NUEVA (28 nov 2026). Con 'dialogo': true las frases «entre comillas» las dice una segunda voz (es-MX-DaliaNeural) con filtro de teléfono. Verificado el 28 nov 2026: CONDUSEF y bancos advierten de llamadas que fingen ser del banco con un supuesto cargo no reconocido y piden NIP, contraseñas, CVV, códigos o tokens, o pasar el dinero a una 'cuenta segura'; aunque el identificador muestre el nombre del banco puede ser falso; recomendación: colgar y llamar al número oficial. CONDUSEF 2026: herramienta 'Consulta y reporte de números sospechosos'. Correos de México no envía SMS ni pide pagos ni datos; el pago pequeño por 'paquete retenido' sirve para robar los datos de la tarjeta. WhatsApp 'familiar en apuros' / 'Hola mamá, cambié de número': verificar llamando al número de siempre o preguntando algo que solo el familiar sabría (Policía Cibernética SSC CDMX, BBVA). rehacer_id: guiones/aguinaldo-fraude-3.json",
+  "hook": "«Le hablamos de su banco. Detectamos un cargo de 8 mil pesos en su tarjeta.» Si te llaman así este diciembre, ojo: así empieza el robo de tu aguinaldo.",
+  "hook_card": "¿TE LLAMARON DEL BANCO?",
   "beats": [
     {
-      "narration": "Parte 3 de 3, la última de Que no te roben el aguinaldo. Los pagos sin contacto piden tu NIP arriba de cierto monto, así que este fraude suele ser de cargos chicos, aunque pueden ser varios.",
-      "scene": "pexels:6540258",
-      "scene2": "pexels:6763336"
+      "narration": "Parte 3 de 3 de Que no te roben el aguinaldo. Ya lo sacaste a salvo del cajero; ahora te lo quieren quitar por el celular.",
+      "scene": "worried woman answering phone call at home",
+      "scene2": "man looking at incoming call on phone"
     },
     {
-      "narration": "Para cuidarte, usa una cartera que bloquee la señal, ponle un límite a los pagos sin contacto en la app de tu banco o pide que te quiten esa función, y deja activadas las notificaciones de cada compra.",
-      "scene": "pexels:6353331",
-      "scene2": "pixabay:174003"
+      "narration": "Te asustan con un cargo que no hiciste y te dicen: «Para cancelarlo, dígame el código que le acaba de llegar por mensaje.» Ese código no cancela nada: es la llave para entrar a tu cuenta. Otras veces te piden pasar tu dinero a una cuenta \"segura\". Esa cuenta es de ellos.",
+      "scene": "woman reading text message on phone worried",
+      "scene2": "close up hand holding smartphone"
     },
     {
-      "narration": "Los cargos grandes, como compras de 40 mil pesos en tiendas en línea, suelen venir de datos robados de tu tarjeta: una página falsa, un mensaje o una terminal alterada que los copia.",
-      "scene": "pexels:8498744"
+      "narration": "Aunque en tu pantalla salga el nombre del banco, cuelga. Tu banco nunca te pide tu NIP, contraseñas ni códigos, ni que muevas tu dinero. Llama tú al número de tu app o al de atrás de tu tarjeta.",
+      "scene": "man hanging up phone call",
+      "scene2": "woman calling on phone at home"
     },
     {
-      "narration": "Para comprar en línea, usa la tarjeta digital de tu app, cuyo código cambia, y si tu banco lo permite, apaga tu tarjeta física cuando no la uses.",
-      "scene": "pexels:6608789",
-      "scene2": "pexels:5743259"
+      "narration": "En diciembre también llega este: «Su paquete está retenido. Pague el envío en este enlace.» Correos de México no cobra por mensaje, y ese pago chiquito es para robarte los datos de tu tarjeta.",
+      "scene": "cardboard package at front door",
+      "scene2": "woman looking at phone message at home"
     },
     {
-      "narration": "Si aun así te aparece una compra que no hiciste, repórtala en ese momento como cargo no reconocido y pide tu folio. Si avisas dentro de las 48 horas, el banco debe abonarte a más tardar el segundo día hábil mientras investiga.",
-      "scene": "pexels:7597600",
-      "scene2": "pexels:7010269"
+      "narration": "Y por WhatsApp: «Hola, mamá. Cambié de número. Necesito que me deposites, es urgente.» Antes de mandar un peso, llama al número de siempre o pregúntale algo que solo tu familiar sabría.",
+      "scene": "older woman reading phone message",
+      "scene2": "mother texting on phone in kitchen"
     },
     {
-      "narration": "Con esto cerramos la serie: qué hacer si ya te pasó, cómo cuidarte en el cajero y en ventanilla, y los fraudes sin contacto y en línea. Guárdalo y compártelo con tu familia.",
-      "scene": "pexels:7986631",
-      "scene2": "pexels:6998329"
+      "narration": "Si ya diste datos o pagaste, bloquea tu tarjeta y repórtalo como en la parte 1. Guarda las tres partes y mándalas hoy al grupo de la familia, antes del 20 de diciembre.",
+      "scene": "family looking at phone together at home",
+      "scene2": "young man holding smartphone"
     }
   ],
   "cards": [
     {
-      "big": "LÍMITE SIN CONTACTO",
-      "small": "ponlo o desactívalo en tu app",
+      "big": "NUNCA DES EL CÓDIGO",
+      "small": "no cancela nada: abre tu cuenta",
       "beat": 2
     },
     {
-      "big": "48 HORAS",
-      "small": "avisa rápido: abono en 2 días hábiles",
-      "beat": 5
+      "big": "CUELGA Y LLAMA TÚ",
+      "small": "al número de tu app o tu tarjeta",
+      "beat": 3
     }
   ],
   "graphics": [],
-  "title": "Que no te roben el aguinaldo (3/3): La terminal que acercan a tu bolsa y las compras que no hiciste",
-  "caption": "Fraudes sin contacto y compras en línea que no hiciste\n\n📶 Los pagos sin contacto piden NIP arriba de cierto monto: este fraude suele ser de cargos chicos, aunque pueden ser varios.\n✅ Usa una cartera que bloquee la señal, pon un límite a los pagos sin contacto en tu app (o pide que te quiten la función) y activa las notificaciones.\n🛒 Los cargos grandes en tiendas en línea suelen venir de datos robados: páginas falsas, mensajes o terminales alteradas.\n✅ Compra en línea con la tarjeta digital de tu app y apaga tu tarjeta física cuando no la uses, si tu banco lo permite.\n⏰ Si aparece una compra que no hiciste, repórtala como cargo no reconocido: si avisas dentro de 48 horas, el banco debe abonarte a más tardar el segundo día hábil mientras investiga.\n\n📚 Última parte de «Que no te roben el aguinaldo». Ve las 3 partes en mi perfil.\n\n#finanzaspersonales #dineromexico #fraude #aguinaldo #QueNoTeRobenElAguinaldo",
-  "concepto": "fraude sin contacto y compras en línea no reconocidas",
-  "topic": "aguinaldo-fraude-sin-contacto-compras-en-linea",
-  "broll_keywords": "contactless payment card",
+  "title": "Que no te roben el aguinaldo (3/3): La llamada «del banco» que te vacía la cuenta",
+  "caption": "La llamada «del banco» que te vacía el aguinaldo (y otros 2 engaños de diciembre)\n\n📞 «Detectamos un cargo en su tarjeta… dígame el código que le llegó.» Ese código no cancela nada: es la llave de tu cuenta. Tampoco existe la «cuenta segura» a la que te piden pasar tu dinero.\n✅ Aunque salga el nombre del banco en tu pantalla: cuelga y llama tú al número de tu app o de atrás de tu tarjeta. Tu banco nunca te pide NIP, contraseñas ni códigos.\n📦 «Su paquete está retenido, pague el envío»: Correos de México no cobra por mensaje; el pago chiquito es para robarte los datos de tu tarjeta.\n💬 «Hola, mamá, cambié de número, deposítame»: antes de mandar un peso, llama al número de siempre.\n🚨 Si ya diste datos: bloquea tu tarjeta y repórtalo (parte 1). La CONDUSEF también te deja consultar y reportar números sospechosos en su página.\n\n📚 Última parte de «Que no te roben el aguinaldo». Guarda las 3 y mándalas al grupo de la familia antes del 20 de diciembre.\n\n#finanzaspersonales #dineromexico #fraude #aguinaldo #QueNoTeRobenElAguinaldo",
+  "concepto": "llamada falsa del banco y engaños de diciembre",
+  "topic": "aguinaldo-fraude-llamada-falsa-banco-paquete-whatsapp",
+  "broll_keywords": "phone call scam",
   "categoria": "serie",
-  "formato": "Mito vs realidad",
+  "formato": "Historia con lección",
   "serie": {
     "nombre": "Que no te roben el aguinaldo",
     "parte": "3",
     "total": "3"
   },
+  "dialogo": true,
   "tema_fraude": true
 }

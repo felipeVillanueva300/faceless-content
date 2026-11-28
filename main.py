@@ -431,6 +431,8 @@ def generar_borrador():
             textos.append(n)
         escenas = [(b.get("scene") or "").strip() for b in beats]
 
+        if data.get("dialogo"):
+            os.environ["TTS_DIALOGO"] = "1"   # frases «entre comillas» con segunda voz
         print("[2/7] Sintetizando voz (por bloques)")
         audio_seg, seg_dur = tts.synthesize_segments(textos, BUILD)
         if audio_seg and seg_dur:
