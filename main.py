@@ -373,6 +373,12 @@ def generar_borrador():
     niche = os.environ.get("NICHE", "tecnología y finanzas")
 
     rehacer = os.environ.get("REHACER_ID", "").strip()
+    # "guiones/x.json sin-aviso": pre-render de un episodio (se revisa antes y el día que toca
+    # llega el recordatorio de recordar_listo.py), así que NO se manda el aviso de borrador.
+    sin_aviso = False
+    if rehacer.lower().endswith("sin-aviso"):
+        sin_aviso = True
+        rehacer = rehacer[: -len("sin-aviso")].strip()
     serie_guion = os.environ.get("SERIE_GUION", "").strip()
     if not rehacer and serie_guion:
         # El capítulo de la miniserie trae un guion FIJO ya verificado (serie.json ->
@@ -583,6 +589,9 @@ def generar_borrador():
         print("Video:", url)
         print("=" * 60)
         _write_summary(url, title, caption, publicado=False)
+        if sin_aviso:
+            print("    (pre-render: sin aviso a Telegram; el recordatorio llega el día que toca)")
+            return
         notify.notify_telegram(title, caption, url,
                                publicado=False, publish_id=tag,
                                avisos=data.get("avisos") or [])
