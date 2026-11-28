@@ -2,6 +2,32 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
+      "nombre": "Vacaciones sin fraude",
+      "tema": "cómo no caer en fraudes al rentar casa, comprar paquetes o boletos para las vacaciones de diciembre",
+      "total": 2,
+      "siguiente": 0,
+      "no_antes_de": "2026-11-29",
+      "no_despues_de": "2026-11-30",
+      "episodios": [
+        {
+          "concepto": "rentas vacacionales falsas",
+          "subtema": "casa de playa que no existe: anticipo por transferencia; pagar solo dentro de la app; contrato y tarjeta de crédito",
+          "anterior": "",
+          "formato": "historia",
+          "guion": "guiones/vacaciones-fraude-1.json",
+          "titulo": "La casa de playa que no existe"
+        },
+        {
+          "concepto": "agencias fantasma y boletos falsos",
+          "subtema": "agencias fantasma (Buró Comercial de Profeco, RNT, contrato) y boletos de autobús falsos en redes",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/vacaciones-fraude-2.json",
+          "titulo": "El paquete «todo incluido» y los boletos de autobús falsos"
+        }
+      ]
+    },
+    {
       "nombre": "Que enero no te agarre",
       "tema": "diciembre sin cruda financiera: aguinaldo, regalos y cuesta de enero",
       "total": 5,
@@ -11,41 +37,53 @@
       "episodios": [
         {
           "concepto": "plan para el aguinaldo",
-          "subtema": "antes de que llegue el aguinaldo: dividirlo en tres partes (deudas o pendientes, ahorro para enero y un gusto de diciembre) con un ejemplo en pesos marcado como ejemplo",
+          "subtema": "repartir el aguinaldo en tres partes: deudas con intereses, pagos de enero y fiestas con tope",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/enero-1-aguinaldo-en-3.json",
+          "titulo": "Así se te va el aguinaldo en 15 días (y cómo evitarlo)"
         },
         {
           "concepto": "presupuesto de regalos",
-          "subtema": "regalos sin endeudarte: lista de personas con tope por persona, intercambios y por qué no conviene comprar todo con tarjeta",
-          "anterior": "Parte 1: plan para el aguinaldo",
-          "formato": "tip"
+          "subtema": "lista con tope por persona, intercambio con monto fijo, Reyes del 6 de enero, tarjeta solo si se liquida",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/enero-2-regalos-con-tope.json",
+          "titulo": "Regalos sin empezar enero endeudado"
         },
         {
-          "concepto": "empeño y préstamos de diciembre",
-          "subtema": "el error de diciembre: empeñar o pedir un préstamo rápido en una app para completar gastos; cómo ver cuánto cuesta de verdad comparando el CAT y el total a pagar (no solo el pago semanal), y cómo revisar en el SIPRES de CONDUSEF que la financiera esté registrada; ejemplo en pesos marcado como ejemplo",
-          "anterior": "Partes 1-2: plan para el aguinaldo, presupuesto de regalos",
-          "formato": "error"
+          "concepto": "empeñar en diciembre",
+          "subtema": "Registro Público de Casas de Empeño, comparar CAT en 3 casas, refrendo y plazos",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/enero-3-empeno.json",
+          "titulo": "Lo que debes revisar antes de empeñar algo"
         },
         {
-          "concepto": "cuesta de enero",
-          "subtema": "la cuesta de enero: qué gastos llegan juntos (inscripciones, útiles, predial, pagos de diciembre) y por qué conviene apartar desde diciembre; sin inventar cifras",
-          "anterior": "Partes 1-3: plan para el aguinaldo, presupuesto de regalos, empeño y préstamos de diciembre",
-          "formato": "dato"
+          "concepto": "pagos de la cuesta de enero",
+          "subtema": "lista de pagos que llegan juntos y descuento del predial por pago anual en enero",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/enero-4-pagos-juntos.json",
+          "titulo": "Los pagos de enero que te llegan todos juntos"
         },
         {
-          "concepto": "apartado para enero",
-          "subtema": "cómo apartar desde hoy para enero en un apartado o cajita de la app de tu banco o en CETES desde CetesDirecto, con un ejemplo semanal",
-          "anterior": "Partes 1-4: plan para el aguinaldo, presupuesto de regalos, empeño y préstamos de diciembre, cuesta de enero",
-          "formato": "howto"
+          "concepto": "llegar a la primera quincena de enero",
+          "subtema": "contar los días entre el último pago de diciembre y el primero de enero y apartar lo básico",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/enero-5-llegar-a-la-quincena.json",
+          "titulo": "Cómo llegar a tu primera quincena de enero sin quedarte en ceros"
         }
       ]
     },
     {
-      "nombre": "Paga menos por tus servicios",
-      "tema": "cómo pagar menos por luz, internet, celular y gas",
-      "total": 4,
+      "nombre": "Paga menos en tus recibos",
+      "tema": "cómo dejar de pagar de más en la luz, el gas y al pagar tus servicios",
+      "total": 3,
       "siguiente": 0,
+      "no_antes_de": "2026-12-06",
+      "no_despues_de": "2026-12-10",
       "episodios": [
         {
           "concepto": "recibo de luz y tarifa DAC",
@@ -54,22 +92,69 @@
           "formato": "dato"
         },
         {
-          "concepto": "plan de internet",
-          "subtema": "cómo bajar lo que pagas de internet o del paquete con TV: revisa qué velocidad usas de verdad, compara con lo que ofrecen otras compañías y llama a la tuya para pedir un plan más barato o la promoción de clientes nuevos; sin nombrar precios de compañías",
-          "anterior": "Parte 1: recibo de luz y tarifa DAC",
-          "formato": "howto"
-        },
-        {
-          "concepto": "plan o prepago de celular",
-          "subtema": "plan o prepago: revisa en los ajustes de tu celular cuántos datos usas al mes y compáralo con lo que pagas; si te cambias de compañía, la portabilidad es gratis y conservas tu número; sin nombrar precios de compañías",
-          "anterior": "Partes 1-2: recibo de luz y tarifa DAC, plan de internet",
-          "formato": "comparativa"
-        },
-        {
           "concepto": "precio máximo del gas LP",
           "subtema": "el gas LP tiene precio máximo por región que la Comisión Nacional de Energía publica cada semana: cómo consultarlo para tu municipio antes de comprar y qué hacer si te cobran más o te dan kilos o litros incompletos (queja en Profeco); sin dar precios",
           "anterior": "Partes 1-3: recibo de luz y tarifa DAC, plan de internet, plan o prepago de celular",
           "formato": "howto"
+        },
+        {
+          "concepto": "comisiones por pagar servicios",
+          "subtema": "pagar luz, agua o teléfono en una tienda o en un pagaservicios casi siempre cobra comisión por cada pago; desde la app de tu banco o la página del proveedor suele no tener costo; revisa el ticket y el estado de cuenta; sin inventar montos de comisiones",
+          "anterior": "",
+          "formato": "howto"
+        }
+      ],
+      "_nota": "Quitados internet (salió 3 veces) y celular (sept). Pendiente: guiones verificados antes del 6 dic."
+    },
+    {
+      "nombre": "Dólares de diciembre",
+      "tema": "cómo recibir dinero de Estados Unidos en diciembre sin perder en el camino",
+      "total": 2,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-09",
+      "no_despues_de": "2026-12-12",
+      "_nota": "PENDIENTE verificar: impuesto de 1% de EE.UU. a remesas en efectivo desde 2026 (y cuándo no aplica), comisiones y tipo de cambio. Escribir guiones fijos antes del 9 dic.",
+      "episodios": [
+        {
+          "concepto": "tipo de cambio y comisiones de las remesas",
+          "subtema": "lo que de verdad te llega cuando te mandan dólares: el tipo de cambio que te aplican contra el del día y las comisiones; comparar antes de elegir cómo te lo mandan; recibirlo a tu cuenta",
+          "anterior": "",
+          "formato": "comparativa"
+        },
+        {
+          "concepto": "impuesto de 1% a remesas en Estados Unidos",
+          "subtema": "desde 2026 Estados Unidos cobra 1% a ciertos envíos de dinero; cuándo aplica y cuándo no, explicado sin inventar",
+          "anterior": "",
+          "formato": "dato"
+        }
+      ]
+    },
+    {
+      "nombre": "Que no te roben en diciembre",
+      "tema": "los engaños de fin de año que no son del banco",
+      "total": 3,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-11",
+      "no_despues_de": "2026-12-16",
+      "_nota": "PENDIENTE: guiones verificados (fuentes SSC/Consejo Ciudadano/Condusef) antes del 11 dic. Nada de SMS ni llamadas del banco (saturados).",
+      "episodios": [
+        {
+          "concepto": "extorsión telefónica",
+          "subtema": "la llamada de «tenemos a tu familiar» o del supuesto grupo criminal: cuelga, no des datos, ubica a tu familiar y repórtalo; fuentes oficiales",
+          "anterior": "",
+          "formato": "historia"
+        },
+        {
+          "concepto": "rifas y premios falsos",
+          "subtema": "«ganaste un premio, solo paga el envío o los impuestos»: nadie te cobra por darte un premio",
+          "anterior": "",
+          "formato": "historia"
+        },
+        {
+          "concepto": "cuentas mula",
+          "subtema": "te ofrecen dinero por prestar tu cuenta o recibir depósitos: puedes terminar involucrado en un delito y con tu cuenta bloqueada",
+          "anterior": "",
+          "formato": "dato"
         }
       ]
     },
@@ -83,35 +168,36 @@
       "episodios": [
         {
           "concepto": "lista de deudas",
-          "subtema": "el primer paso: hacer la lista de TODAS tus deudas (cuánto debes, tasa y pago mínimo) y por qué verla completa cambia todo",
+          "subtema": "el primer paso: hacer la lista de TODAS tus deudas con saldo, pago mensual, tasa o CAT y fecha de pago; cuánto se te va al mes en intereses",
           "anterior": "",
           "formato": "howto"
         },
         {
-          "concepto": "bola de nieve vs avalancha",
-          "subtema": "bola de nieve vs avalancha: dos métodos para pagar, explicados con el mismo ejemplo en pesos, y cuál elegir según tu caso",
-          "anterior": "Parte 1: lista de deudas",
+          "concepto": "qué deuda pagar primero",
+          "subtema": "con un ejemplo de tres deudas: pagar primero la más cara (avalancha) o la más chica (bola de nieve), y cuál conviene a quién; sin repetir explicaciones largas",
+          "anterior": "",
           "formato": "comparativa"
         },
         {
           "concepto": "negociar con el banco",
-          "subtema": "cómo negociar con el banco: reestructura, quita o convenio de pago, qué pedir por escrito y cómo se ve en tu buró",
-          "anterior": "Partes 1-2: lista de deudas, bola de nieve vs avalancha",
+          "subtema": "cómo pedir una reestructura o una quita, qué implica cada una y cómo queda en tu historial de crédito; pedir todo por escrito",
+          "anterior": "",
           "formato": "howto"
         },
         {
-          "concepto": "derechos ante cobranza",
-          "subtema": "tus derechos con los despachos de cobranza: qué pueden y qué NO pueden hacer, y cómo quejarte en el REDECO de CONDUSEF",
-          "anterior": "Partes 1-3: lista de deudas, bola de nieve vs avalancha, negociar con el banco",
-          "formato": "mito"
+          "concepto": "consolidar deudas",
+          "subtema": "juntar varias deudas en un préstamo más barato: cuándo conviene y cuándo te hunde más (comparar CAT total, no la mensualidad)",
+          "anterior": "",
+          "formato": "comparativa"
         },
         {
-          "concepto": "consolidar deudas",
-          "subtema": "consolidar deudas con un préstamo de menor costo: cuándo conviene, cuándo es trampa y cómo comparar el CAT",
-          "anterior": "Partes 1-4: lista de deudas, bola de nieve vs avalancha, negociar con el banco, derechos ante cobranza",
-          "formato": "comparativa"
+          "concepto": "carta finiquito",
+          "subtema": "al terminar de pagar una deuda, pide la carta finiquito o constancia de no adeudo y revisa que tu reporte se actualice; sin ella pueden seguir cobrándote",
+          "anterior": "",
+          "formato": "howto"
         }
-      ]
+      ],
+      "_nota": "Revisado el 28 nov: se quitó 'derechos ante cobranza' (salió 19 oct y 25 nov). Escribir guiones verificados antes del 4 ene."
     }
   ]
 }

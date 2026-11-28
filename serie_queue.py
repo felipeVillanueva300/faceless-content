@@ -153,6 +153,9 @@ def peek():
         # Guion FIJO ya verificado para este capítulo (guiones/xxx.json). Si existe, main.py lo
         # usa tal cual en vez de pedirle el guion a Gemini.
         "SERIE_GUION": ep.get("guion", ""),
+        # Episodio YA renderizado y revisado (ID de su borrador). Si existe, la corrida de la
+        # tarde NO genera nada: solo manda a Telegram el recordatorio con ese ID y avanza la cola.
+        "SERIE_ID_LISTO": ep.get("id_listo", ""),
     }
     for k, v in lineas.items():
         v = " ".join(str(v).splitlines())   # asegura una sola línea

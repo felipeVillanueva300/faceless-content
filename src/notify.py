@@ -4,7 +4,7 @@ import requests
 
 
 def notify_telegram(titulo, caption, url, publicado, publish_id=None,
-                    tipo="video", workflow=None, avisos=None):
+                    tipo="video", workflow=None, avisos=None, encabezado=None):
     """avisos: lista de posibles problemas que encontró el verificador del guion; salen
     arriba del borrador para que los revises ANTES de aprobar."""
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
@@ -42,6 +42,8 @@ def notify_telegram(titulo, caption, url, publicado, publish_id=None,
                                 f"Run workflow → pégalo → Run workflow\n\n")
         else:
             bloque_publicar += f"2) GitHub → Actions → «✅ Publicar (pega el ID)» → Run workflow\n\n"
+    if encabezado:          # ej. "HOY TOCA PUBLICAR (ya revisado)" para episodios pre-renderizados
+        estado = html.escape(str(encabezado))
     texto = (
         f"{emoji} <b>{estado}</b>\n\n"
         f"{bloque_publicar}"

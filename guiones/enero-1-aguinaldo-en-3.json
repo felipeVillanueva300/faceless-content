@@ -1,0 +1,57 @@
+{
+  "_como_usar": "28 nov 2026. Plan del aguinaldo en tres partes (deudas con intereses, pagos de enero, fiestas con tope). Ejemplo aritmético 8 mil = 3 + 3 + 2. Sin datos externos. Parte 1 de 5. rehacer_id: guiones/enero-1-aguinaldo-en-3.json",
+  "hook": "Tu aguinaldo puede desaparecer antes del 15 de enero. Haz esto antes de gastar un solo peso.",
+  "hook_card": "TU AGUINALDO SE VA EN 15 DÍAS",
+  "beats": [
+    {
+      "narration": "Parte 1 de 5 de Que enero no te agarre. El error es gastar el aguinaldo como si fuera dinero extra, cuando enero llega con pagos que ya sabes que vienen.",
+      "scene": "woman counting budget at kitchen table",
+      "scene2": "man looking at bank app"
+    },
+    {
+      "narration": "Antes de gastar, pártelo en tres. Primero, lo que debes y te cobra intereses: la tarjeta, un préstamo, un empeño. Cada peso que abonas ahí deja de generarte intereses.",
+      "scene": "credit card bill on table",
+      "scene2": "calculator and notebook"
+    },
+    {
+      "narration": "Segundo, enero: el predial, la inscripción de la escuela, el refrendo del carro y la comida hasta tu primera quincena. Pásalo hoy a otra cuenta para no tocarlo.",
+      "scene": "school supplies and documents",
+      "scene2": "mobile banking transfer"
+    },
+    {
+      "narration": "Y tercero, lo que sobre, para disfrutar: regalos, cena y salidas, con un tope que no se mueve. Por ejemplo: si te dieron 8 mil, 3 mil a deudas, 3 mil para enero y 2 mil para las fiestas.",
+      "scene": "family christmas dinner",
+      "scene2": "wrapping gifts at home"
+    },
+    {
+      "narration": "Si te piden prestado o te invitan a una tanda, que salga de la parte de las fiestas, nunca de la de enero. Mañana, la parte 2: cómo dar regalos sin empezar el año endeudado.",
+      "scene": "friends talking at table",
+      "scene2": "woman writing in planner"
+    }
+  ],
+  "cards": [
+    {
+      "big": "PÁRTELO EN 3",
+      "small": "deudas · enero · fiestas",
+      "beat": 2
+    },
+    {
+      "big": "8 MIL = 3 + 3 + 2",
+      "small": "primero deudas y enero",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Que enero no te agarre (1/5): Así se te va el aguinaldo en 15 días (y cómo evitarlo)",
+  "caption": "Así se te va el aguinaldo en 15 días (y cómo evitarlo)\n\n💸 El error: gastarlo como dinero extra. Enero llega con pagos que ya sabes que vienen.\n1️⃣ Deudas que te cobran intereses: tarjeta, préstamos, empeños.\n2️⃣ Enero: predial, inscripciones, refrendo y la comida hasta tu primera quincena (pásalo a otra cuenta).\n3️⃣ Lo que sobre, para las fiestas, con tope.\n📌 Ejemplo: 8 mil = 3 mil deudas + 3 mil enero + 2 mil fiestas.\n\n¿Cómo vas a repartir el tuyo? 👇\n\n📚 Parte 1 de 5 de «Que enero no te agarre». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #aguinaldo #cuestadeenero #QueEneroNoTeAgarre",
+  "concepto": "plan para repartir el aguinaldo",
+  "topic": "enero-aguinaldo-plan-tres-partes",
+  "broll_keywords": "family budget planning",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Que enero no te agarre",
+    "total": "5",
+    "parte": "1"
+  }
+}

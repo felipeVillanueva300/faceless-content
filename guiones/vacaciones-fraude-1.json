@@ -1,0 +1,59 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Profeco: casas o departamentos anunciados que no están en renta o no existen; el anfitrión no debe pedir pagos por transferencia, PayPal o criptomonedas fuera de la plataforma; firmar contrato con fechas, pagos y cancelación; pagar con tarjeta de crédito para facilitar reclamaciones. Señales de alerta (Profeco, Sectur, Consejo Ciudadano): precio demasiado bajo, anticipo para apartar, pago solo por transferencia, presión para pagar ya. Parte 1 de 2. rehacer_id: guiones/vacaciones-fraude-1.json",
+  "hook": "«Le aparto la casa con 5 mil de anticipo. Nada más deposíteme hoy, que tengo más interesados.» Si te dicen eso por WhatsApp, cuidado: así te quedas sin vacaciones y sin dinero.",
+  "hook_card": "¿TE PIDEN ANTICIPO?",
+  "beats": [
+    {
+      "narration": "Parte 1 de 2 de Vacaciones sin fraude. El engaño más común: en redes anuncian una casa o un departamento en la playa a un precio buenísimo, con fotos bonitas que son de otro lugar. La casa no está en renta, o ni siquiera existe.",
+      "scene": "beach house vacation rental",
+      "scene2": "woman scrolling phone on sofa"
+    },
+    {
+      "narration": "Te piden un anticipo para \"apartar\", por transferencia o depósito, y te presionan diciendo que hay más interesados. Pagas, y cuando llegas, no hay casa ni a quién reclamarle.",
+      "scene": "worried man looking at phone",
+      "scene2": "family with suitcases outside house"
+    },
+    {
+      "narration": "Si reservas en una app de rentas, paga solo dentro de la app. Profeco lo dice claro: el anfitrión no debe pedirte pagos por transferencia ni fuera de la plataforma. Si pagas por fuera, pierdes la protección de la app.",
+      "scene": "hand holding smartphone booking app",
+      "scene2": "woman typing on laptop at home"
+    },
+    {
+      "narration": "Si rentas directo con una persona: busca las fotos en Google para ver si salen en otros anuncios, pide una videollamada desde la casa, firma un contrato con fechas y política de cancelación, y paga con tarjeta de crédito, no con depósito.",
+      "scene": "video call on laptop",
+      "scene2": "signing contract at table"
+    },
+    {
+      "narration": "Precio demasiado bajo, prisa para que pagues hoy, o que solo acepten transferencia: con una sola de esas señales, no pagues. Mañana, la parte 2: el paquete \"todo incluido\" y los boletos de autobús falsos.",
+      "scene": "man thinking looking at phone",
+      "scene2": "couple planning trip with laptop"
+    }
+  ],
+  "cards": [
+    {
+      "big": "PAGA DENTRO DE LA APP",
+      "small": "nunca por transferencia por fuera",
+      "beat": 3
+    },
+    {
+      "big": "PRECIO, PRISA, TRANSFERENCIA",
+      "small": "con una señal, no pagues",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Vacaciones sin fraude (1/2): La casa de playa que no existe",
+  "caption": "La casa de playa que no existe: el fraude de rentas vacacionales de diciembre\n\n🏖️ Anuncian una casa bonita y barata, te piden anticipo para «apartar» y te presionan. Llegas y no hay casa.\n✅ En una app de rentas, paga SOLO dentro de la app. Profeco: el anfitrión no debe pedirte transferencias ni pagos fuera de la plataforma.\n✅ Si rentas directo: busca las fotos en Google, pide videollamada desde la casa, firma contrato con fechas y cancelación, y paga con tarjeta de crédito.\n🚩 Precio demasiado bajo, prisa o solo transferencia = no pagues.\n\n¿Ya te ofrecieron una casa así? Cuéntanos 👇\n\n📚 Parte 1 de 2 de «Vacaciones sin fraude». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #vacaciones #fraude #VacacionesSinFraude",
+  "concepto": "fraude de rentas vacacionales falsas",
+  "topic": "vacaciones-fraude-renta-casa-falsa-anticipo",
+  "broll_keywords": "vacation rental beach house",
+  "categoria": "serie",
+  "formato": "Historia con lección",
+  "serie": {
+    "nombre": "Vacaciones sin fraude",
+    "total": "2",
+    "parte": "1"
+  },
+  "dialogo": true,
+  "tema_fraude": true
+}

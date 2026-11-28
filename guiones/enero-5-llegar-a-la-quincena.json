@@ -1,0 +1,57 @@
+{
+  "_como_usar": "28 nov 2026. Cuenta de días entre el último pago de diciembre y el primero de enero; apartar lo básico primero. Condicional: 'si te pagan antes de Navidad, la siguiente llega hasta el 15 de enero'. Ejemplo aritmético 26 x 250 = 6,500. Parte 5 de 5. rehacer_id: guiones/enero-5-llegar-a-la-quincena.json",
+  "hook": "Si te pagan la quincena antes de Navidad, la siguiente llega hasta el 15 de enero: más de tres semanas con el mismo dinero. Haz esta cuenta hoy.",
+  "hook_card": "¿LLEGAS AL 15 DE ENERO?",
+  "beats": [
+    {
+      "narration": "Parte 5 de 5 de Que enero no te agarre. Entre las fiestas, el aguinaldo y los días de descanso, es fácil perder la cuenta de cuándo vuelve a entrar dinero.",
+      "scene": "calendar december january",
+      "scene2": "man checking phone at home"
+    },
+    {
+      "narration": "Revisa en tu recibo, o pregunta en tu trabajo, qué día te pagan la última quincena de diciembre y la primera de enero. Cuenta los días que hay entre las dos.",
+      "scene": "woman reading payslip",
+      "scene2": "office worker at desk"
+    },
+    {
+      "narration": "Multiplica esos días por lo que gastas al día en comida, transporte y lo básico. Ese dinero se aparta primero, antes de las fiestas.",
+      "scene": "grocery shopping supermarket",
+      "scene2": "public transport commute"
+    },
+    {
+      "narration": "Por ejemplo: si son 26 días y gastas 250 pesos diarios en lo básico, necesitas 6 mil 500 pesos guardados para llegar al 15 de enero.",
+      "scene": "calculator on table",
+      "scene2": "woman saving money app"
+    },
+    {
+      "narration": "Con esto ya tienes el plan completo: el aguinaldo en tres partes, regalos con tope, cuidado al empeñar, los pagos de enero contados y tu quincena cubierta. Guarda la serie y mándasela a quien la necesite.",
+      "scene": "happy family at home",
+      "scene2": "woman smiling with phone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "CUENTA LOS DÍAS",
+      "small": "de tu último pago al 15 de enero",
+      "beat": 2
+    },
+    {
+      "big": "26 × 250 = 6,500",
+      "small": "lo básico hasta tu quincena",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Que enero no te agarre (5/5): Cómo llegar a tu primera quincena de enero sin quedarte en ceros",
+  "caption": "Cómo llegar a tu primera quincena de enero sin quedarte en ceros\n\n📅 Si te pagan antes de Navidad, la siguiente quincena llega hasta el 15 de enero: más de 3 semanas con el mismo dinero.\n✅ Revisa qué día te pagan la última de diciembre y la primera de enero, y cuenta los días.\n✅ Multiplica por lo que gastas al día en comida, transporte y lo básico, y apártalo ANTES de las fiestas.\n📌 Ejemplo: 26 días × 250 pesos = 6,500 pesos.\n\n✔️ El plan completo: aguinaldo en 3 partes, regalos con tope, cuidado al empeñar, pagos de enero contados y tu quincena cubierta.\n\n¿Cuántos días te faltan a ti? 👇\n\n📚 Parte 5 de 5 de «Que enero no te agarre». Guarda la serie completa.\n\n#finanzaspersonales #dineromexico #cuestadeenero #quincena #QueEneroNoTeAgarre",
+  "concepto": "llegar a la primera quincena de enero",
+  "topic": "enero-quincena-larga-cuenta-dias",
+  "broll_keywords": "family budget january",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Que enero no te agarre",
+    "total": "5",
+    "parte": "5"
+  }
+}

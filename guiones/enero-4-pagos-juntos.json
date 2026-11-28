@@ -1,0 +1,57 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Predial CDMX 2026: 8% de descuento por pago anual anticipado en enero y 5% en febrero (SAF). Estado de México: descuentos por pago anticipado en varios municipios (8% enero, 6% febrero, 4% marzo en algunos). 2027 aún sin anunciar: se dice 'en 2026' y 'revisa el de tu municipio'. Parte 4 de 5. rehacer_id: guiones/enero-4-pagos-juntos.json",
+  "hook": "En enero te llegan juntos el estado de cuenta de las fiestas, el predial y la inscripción de la escuela. Si no los tienes contados, enero te agarra.",
+  "hook_card": "LOS PAGOS QUE LLEGAN JUNTOS",
+  "beats": [
+    {
+      "narration": "Parte 4 de 5 de Que enero no te agarre. La cuesta de enero no es mala suerte: son pagos que ya sabes que vienen, pero caen todos al mismo tiempo.",
+      "scene": "stressed man paying bills at home",
+      "scene2": "pile of bills on table"
+    },
+    {
+      "narration": "Haz hoy tu lista. El estado de cuenta de la tarjeta con las compras de diciembre. El predial, si tienes casa. El refrendo o la tenencia, si tienes carro. Inscripciones y colegiaturas, si tienes hijos en la escuela.",
+      "scene": "woman writing list at desk",
+      "scene2": "car keys on table"
+    },
+    {
+      "narration": "Algunos de esos pagos te premian si pagas pronto. En 2026, la Ciudad de México dio 8% de descuento por pagar el predial de todo el año en enero, y 5% en febrero. Varios municipios del Estado de México también dieron descuento. Revisa el tuyo.",
+      "scene": "paying bill on smartphone",
+      "scene2": "house exterior neighborhood"
+    },
+    {
+      "narration": "Suma todo y compáralo con lo que apartaste del aguinaldo para enero. Si no alcanza, decide hoy qué se paga primero, en lugar de enterarte cuando ya no hay dinero.",
+      "scene": "calculator and budget notebook",
+      "scene2": "couple reviewing finances"
+    },
+    {
+      "narration": "Y paga primero lo que te cobra intereses o recargos si te atrasas. Mañana, la última parte: cómo llegar a tu primera quincena de enero sin quedarte en ceros.",
+      "scene": "man using banking app",
+      "scene2": "woman relieved at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "HAZ TU LISTA HOY",
+      "small": "tarjeta · predial · carro · escuela",
+      "beat": 2
+    },
+    {
+      "big": "8% EN ENERO",
+      "small": "predial CDMX 2026, pago anual",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Que enero no te agarre (4/5): Los pagos de enero que te llegan todos juntos",
+  "caption": "Los pagos de enero que te llegan todos juntos (y cómo no ahogarte)\n\n📋 Haz hoy tu lista: estado de cuenta de la tarjeta de diciembre, predial, refrendo o tenencia, inscripciones y colegiaturas.\n🏠 Pagar pronto tiene premio: en 2026 la CDMX dio 8% de descuento por pagar el predial anual en enero y 5% en febrero; varios municipios del Edomex también. Revisa el de tu municipio.\n➕ Súmalo y compáralo con lo que apartaste. Si no alcanza, decide hoy qué va primero.\n⚠️ Primero lo que cobra intereses o recargos.\n\n¿Cuál es el pago que más te pega en enero? 👇\n\n📚 Parte 4 de 5 de «Que enero no te agarre». Sígueme para la parte 5.\n\n#finanzaspersonales #dineromexico #cuestadeenero #predial #QueEneroNoTeAgarre",
+  "concepto": "pagos de la cuesta de enero y descuento del predial",
+  "topic": "enero-cuesta-pagos-juntos-predial-descuento",
+  "broll_keywords": "paying bills at home",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Que enero no te agarre",
+    "total": "5",
+    "parte": "4"
+  }
+}

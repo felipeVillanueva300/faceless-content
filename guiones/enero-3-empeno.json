@@ -1,0 +1,58 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Profeco/CONDUSEF: mucha gente empeña en diciembre y enero; verificar que la casa esté inscrita en el Registro Público de Casas de Empeño de Profeco y que la constancia esté vigente; comparar al menos tres casas; el CAT debe estar visible en contratos, anuncios o sitio web; revisar plazo, refrendo y comisiones (almacenaje); muchas personas pierden la prenda por no pagar el refrendo a tiempo; conservar comprobantes; quejas en Profeco. Parte 3 de 5. rehacer_id: guiones/enero-3-empeno.json",
+  "hook": "«Le prestamos 3 mil por su celular. Si no paga a tiempo, lo pierde.» Antes de empeñar algo este diciembre, revisa esto.",
+  "hook_card": "¿VAS A EMPEÑAR?",
+  "beats": [
+    {
+      "narration": "Parte 3 de 5 de Que enero no te agarre. En diciembre y en enero mucha gente empeña para cubrir gastos. Te puede sacar de un apuro, pero también puedes perder lo que dejaste.",
+      "scene": "pawn shop counter",
+      "scene2": "woman holding smartphone worried"
+    },
+    {
+      "narration": "Primero, revisa que la casa de empeño esté en el Registro Público de Casas de Empeño de Profeco, y que su registro esté vigente. Si no aparece, no dejes nada.",
+      "scene": "man checking website on phone",
+      "scene2": "store front shop"
+    },
+    {
+      "narration": "Compara en al menos tres casas cuánto te prestan y el CAT, que es lo que de verdad te cuesta el préstamo al año. Tiene que estar a la vista: en el contrato, en sus anuncios o en su página.",
+      "scene": "comparing prices notebook",
+      "scene2": "jewelry on counter"
+    },
+    {
+      "narration": "Lee en el contrato el plazo, cuánto cuesta cada refrendo, las comisiones y qué pasa si te atrasas. Mucha gente pierde su prenda por no pagar el refrendo a tiempo.",
+      "scene": "reading contract closely",
+      "scene2": "calendar on wall"
+    },
+    {
+      "narration": "Guarda todos tus comprobantes de pago y de refrendo. Si tienes un problema, la queja va con Profeco. Mañana, la parte 4: los pagos de enero que te llegan todos juntos.",
+      "scene": "receipts in hand",
+      "scene2": "woman filing documents"
+    }
+  ],
+  "cards": [
+    {
+      "big": "REVISA EL REGISTRO",
+      "small": "Registro Público de Casas de Empeño (Profeco)",
+      "beat": 2
+    },
+    {
+      "big": "COMPARA EL CAT",
+      "small": "en al menos 3 casas de empeño",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Que enero no te agarre (3/5): Lo que debes revisar antes de empeñar algo",
+  "caption": "Antes de empeñar algo este diciembre, revisa esto\n\n💍 Empeñar te puede sacar de un apuro, pero puedes perder lo que dejaste.\n✅ Revisa que la casa esté en el Registro Público de Casas de Empeño de Profeco y que el registro esté vigente.\n✅ Compara en al menos 3 casas cuánto te prestan y el CAT (debe estar a la vista).\n✅ Lee plazo, costo de cada refrendo, comisiones y qué pasa si te atrasas.\n🧾 Guarda tus comprobantes. Las quejas van con Profeco.\n\n¿Alguna vez perdiste algo empeñado? 👇\n\n📚 Parte 3 de 5 de «Que enero no te agarre». Sígueme para la parte 4.\n\n#finanzaspersonales #dineromexico #empeño #profeco #QueEneroNoTeAgarre",
+  "concepto": "empeñar en casas de empeño",
+  "topic": "enero-empeno-registro-profeco-cat-refrendo",
+  "broll_keywords": "pawn shop",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Que enero no te agarre",
+    "total": "5",
+    "parte": "3"
+  },
+  "dialogo": true
+}

@@ -1,0 +1,57 @@
+{
+  "_como_usar": "28 nov 2026. Regalos con tope por persona, intercambio con monto fijo, Reyes del 6 de enero, tarjeta solo si se liquida completa. Ejemplo aritmético 10 x 400 = 4 mil. Parte 2 de 5. rehacer_id: guiones/enero-2-regalos-con-tope.json",
+  "hook": "Diez regalos de 400 pesos ya son 4 mil, y todavía falta el intercambio y los Reyes. Así das regalos sin empezar enero endeudado.",
+  "hook_card": "10 REGALOS = 4 MIL PESOS",
+  "beats": [
+    {
+      "narration": "Parte 2 de 5 de Que enero no te agarre. Los regalos se van sumando sin que te des cuenta, y casi siempre terminan en la tarjeta.",
+      "scene": "woman shopping for gifts in store",
+      "scene2": "shopping bags christmas"
+    },
+    {
+      "narration": "Haz una lista con cada persona y ponle un tope a cada una. Súmala: ese total sale de la parte de fiestas de tu aguinaldo, no de la de enero.",
+      "scene": "writing gift list on paper",
+      "scene2": "woman using calculator at home"
+    },
+    {
+      "narration": "En el intercambio, pon el monto desde el principio y respétalo. Y no te olvides de los Reyes del 6 de enero: si hay niños en casa, ese gasto llega justo cuando estás más apretado.",
+      "scene": "office gift exchange",
+      "scene2": "children opening presents"
+    },
+    {
+      "narration": "Si vas a pagar con tarjeta, que sea algo que puedas liquidar completo en tu siguiente pago. Juntar varios regalos a meses es empezar el año con una deuda nueva.",
+      "scene": "paying with credit card at store",
+      "scene2": "credit card statement"
+    },
+    {
+      "narration": "Y compra con tiempo, con tu lista en la mano: las compras de última hora son las que más se salen del presupuesto. Mañana, la parte 3: lo que de verdad cuesta empeñar algo en diciembre.",
+      "scene": "man shopping with list",
+      "scene2": "wrapping gifts at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "TOPE POR PERSONA",
+      "small": "haz la lista antes de comprar",
+      "beat": 2
+    },
+    {
+      "big": "6 DE ENERO",
+      "small": "los Reyes también cuentan",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Que enero no te agarre (2/5): Regalos sin empezar enero endeudado",
+  "caption": "Regalos de Navidad y Reyes sin empezar enero endeudado\n\n🎁 10 regalos de 400 pesos ya son 4 mil, sin contar el intercambio ni los Reyes.\n✅ Lista con cada persona y un tope para cada una. El total sale de la parte de fiestas del aguinaldo, no de la de enero.\n✅ Intercambio con monto fijo.\n👑 Los Reyes del 6 de enero también cuentan.\n💳 Con tarjeta, solo lo que puedas liquidar completo en tu siguiente pago.\n\n¿Cuánto le pones de tope a cada regalo? 👇\n\n📚 Parte 2 de 5 de «Que enero no te agarre». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #navidad #regalos #QueEneroNoTeAgarre",
+  "concepto": "presupuesto de regalos navideños y Reyes",
+  "topic": "enero-regalos-tope-por-persona-reyes",
+  "broll_keywords": "christmas gift shopping",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Que enero no te agarre",
+    "total": "5",
+    "parte": "2"
+  }
+}

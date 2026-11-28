@@ -36,8 +36,16 @@ jobs:
         if: env.HAY_EPISODIO != '1' && inputs.publicar_id == ''
         run: echo "No hay episodio hoy (serie.json terminada y series_cola.json sin serie que toque). Revisa el log del paso anterior."
  
+      - name: Recordar episodio ya revisado (no se genera de nuevo)
+        if: env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO != '' && inputs.publicar_id == ''
+        run: python recordar_listo.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
       - name: Generar borrador de la miniserie (o publicar por ID)
-        if: env.HAY_EPISODIO == '1' || inputs.publicar_id != ''
+        if: (env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO == '') || inputs.publicar_id != ''
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 25

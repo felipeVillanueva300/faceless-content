@@ -1,0 +1,59 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Profeco/Sectur/CONDUSEF: agencias fantasma con paquetes muy baratos en redes que desaparecen tras el pago (descuentos de hasta 80%); verificar en el Buró Comercial de Profeco (quejas y si las resuelve), Registro Nacional de Turismo, domicilio verificable, contrato y comprobantes; desconfiar de pago solo por transferencia o depósito en efectivo; pagar con tarjeta de crédito para facilitar reclamaciones. Ómnibus de México: ninguna línea seria vende boletos por perfiles de Facebook, Instagram o WhatsApp; hay páginas clonadas. Si ya pagaste: queja en Profeco (proveedor establecido), Policía Cibernética y Fiscalía. Parte 2 de 2. rehacer_id: guiones/vacaciones-fraude-2.json",
+  "hook": "«Paquete a Cancún: cuatro noches todo incluido, con 70% de descuento. Solo por hoy.» Antes de pagarle a esa agencia, revisa esto o te quedas en tierra.",
+  "hook_card": "¿70% DE DESCUENTO?",
+  "beats": [
+    {
+      "narration": "Parte 2 de 2 de Vacaciones sin fraude. Las agencias fantasma anuncian paquetes baratísimos en redes, cobran y desaparecen. Antes de pagar, búscala en el Buró Comercial de Profeco: ahí ves si tiene quejas y si las resuelve.",
+      "scene": "travel agency vacation package brochure",
+      "scene2": "woman searching on laptop"
+    },
+    {
+      "narration": "Revisa también que tenga un domicilio real, que esté en el Registro Nacional de Turismo, y que te dé contrato y comprobante de pago. Si solo acepta transferencia o depósito en efectivo, mala señal.",
+      "scene": "travel agency office",
+      "scene2": "receipt and contract on desk"
+    },
+    {
+      "narration": "Con los boletos de autobús pasa igual: las líneas serias no venden por perfiles de Facebook, Instagram ni WhatsApp. Cómpralos en la página oficial o en la taquilla, y escribe tú la dirección; no entres desde un anuncio.",
+      "scene": "bus station ticket counter",
+      "scene2": "hand typing website on phone"
+    },
+    {
+      "narration": "Y paga con tarjeta de crédito: Profeco lo recomienda porque así es más fácil reclamar si no te dan el servicio. Con un depósito o una transferencia a un desconocido, recuperar tu dinero es mucho más difícil.",
+      "scene": "paying with credit card online",
+      "scene2": "credit card in hand"
+    },
+    {
+      "narration": "Si ya pagaste y te quedaron mal: si es una agencia establecida, pon tu queja en Profeco; si fue por internet y desaparecieron, denúncialo con la policía cibernética y en la fiscalía. Guarda capturas, chats y comprobantes. Mándale esto a quien esté planeando el viaje de diciembre.",
+      "scene": "man filing complaint at office",
+      "scene2": "family packing suitcases"
+    }
+  ],
+  "cards": [
+    {
+      "big": "BURÓ COMERCIAL",
+      "small": "revisa sus quejas en Profeco",
+      "beat": 1
+    },
+    {
+      "big": "NADA POR WHATSAPP",
+      "small": "boletos solo en página oficial o taquilla",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Vacaciones sin fraude (2/2): El paquete «todo incluido» y los boletos de autobús falsos",
+  "caption": "Agencias fantasma y boletos de autobús falsos: revisa esto antes de pagar tus vacaciones\n\n✈️ Paquetes baratísimos en redes que cobran y desaparecen.\n✅ Busca la agencia en el Buró Comercial de Profeco (quejas y si las resuelve), revisa que tenga domicilio real, que esté en el Registro Nacional de Turismo y que te dé contrato y comprobante.\n🚌 Las líneas de autobús serias no venden por Facebook, Instagram ni WhatsApp: compra en su página oficial o en taquilla, escribiendo tú la dirección.\n💳 Paga con tarjeta de crédito: es más fácil reclamar.\n🆘 Si ya pagaste: queja en Profeco o denuncia con la policía cibernética y en la fiscalía. Guarda capturas y comprobantes.\n\n¿Quién de tu familia está planeando viaje? Mándaselo 👇\n\n📚 Parte 2 de 2 de «Vacaciones sin fraude».\n\n#finanzaspersonales #dineromexico #vacaciones #profeco #VacacionesSinFraude",
+  "concepto": "agencias de viaje fantasma y boletos falsos",
+  "topic": "vacaciones-fraude-agencia-fantasma-boletos-autobus",
+  "broll_keywords": "travel agency vacation",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Vacaciones sin fraude",
+    "total": "2",
+    "parte": "2"
+  },
+  "dialogo": true,
+  "tema_fraude": true
+}
