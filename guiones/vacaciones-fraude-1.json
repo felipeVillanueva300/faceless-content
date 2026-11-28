@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 1 de 2 de Vacaciones sin fraude. El engaño más común: en redes anuncian una casa o un departamento en la playa a un precio buenísimo, con fotos bonitas que son de otro lugar. La casa no está en renta, o ni siquiera existe.",
-      "scene": "beach house vacation rental",
-      "scene2": "woman scrolling phone on sofa"
+      "scene": "pexels:39576501",
+      "scene2": "pexels:6871961"
     },
     {
       "narration": "Te piden un anticipo para \"apartar\", por transferencia o depósito, y te presionan diciendo que hay más interesados. Pagas, y cuando llegas, no hay casa ni a quién reclamarle.",
-      "scene": "worried man looking at phone",
-      "scene2": "family with suitcases outside house"
+      "scene": "pexels:13802095",
+      "scene2": "pexels:8297939"
     },
     {
       "narration": "Si reservas en una app de rentas, paga solo dentro de la app. Profeco lo dice claro: el anfitrión no debe pedirte pagos por transferencia ni fuera de la plataforma. Si pagas por fuera, pierdes la protección de la app.",
-      "scene": "hand holding smartphone booking app",
-      "scene2": "woman typing on laptop at home"
+      "scene": "woman booking vacation on phone",
+      "scene2": "pexels:6952469"
     },
     {
       "narration": "Si rentas directo con una persona: busca las fotos en Google para ver si salen en otros anuncios, pide una videollamada desde la casa, firma un contrato con fechas y política de cancelación, y paga con tarjeta de crédito, no con depósito.",
-      "scene": "video call on laptop",
-      "scene2": "signing contract at table"
+      "scene": "pexels:4872888",
+      "scene2": "signing rental contract"
     },
     {
       "narration": "Precio demasiado bajo, prisa para que pagues hoy, o que solo acepten transferencia: con una sola de esas señales, no pagues. Mañana, la parte 2: el paquete \"todo incluido\" y los boletos de autobús falsos.",
-      "scene": "man thinking looking at phone",
-      "scene2": "couple planning trip with laptop"
+      "scene": "pexels:5075204",
+      "scene2": "pexels:8523702"
     }
   ],
   "cards": [
@@ -36,8 +36,8 @@
       "beat": 3
     },
     {
-      "big": "PRECIO, PRISA, TRANSFERENCIA",
-      "small": "con una señal, no pagues",
+      "big": "3 SEÑALES DE FRAUDE",
+      "small": "precio bajo · prisa · solo transferencia",
       "beat": 5
     }
   ],
