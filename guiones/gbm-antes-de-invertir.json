@@ -1,7 +1,7 @@
 {
-  "_como_usar": "Guion FIJO suelto. Verificado el 25 nov 2026 (gbm.com y sus FAQ): Grupo Bursátil Mexicano, Casa de Bolsa, regulada por la CNBV; nivel Plus sin monto mínimo; Smart Cash en pesos: sin comisiones, invierte en reporto de CETES (bajo riesgo), rinde todos los días y no pierdes acceso a tu dinero, tasa variable; Smart Cash Dólares: 1.5% anual + IVA y depende del tipo de cambio; Trading USA: 0.25% por compra o venta (Trading MX y fondos de renta variable: 0.10% a 0.25%). El IPAB no cubre casas de bolsa; los valores se custodian en el Indeval a nombre del cliente, lo que no protege contra bajas de precio. No es patrocinio ni recomendación personal. Actions -> Publicar Reel diario -> Run workflow -> rehacer_id: guiones/gbm-antes-de-invertir.json",
-  "hook": "Si acabas de bajar GBM para invertir, antes de meter tu primer peso revisa esto.",
-  "hook_card": "ANTES DE INVERTIR EN GBM",
+  "_como_usar": "Guion FIJO suelto. Verificado el 25 nov 2026 (gbm.com y sus FAQ): Grupo Bursátil Mexicano, Casa de Bolsa, regulada por la CNBV; nivel Plus sin monto mínimo; Smart Cash en pesos: sin comisiones, invierte en reporto de CETES (bajo riesgo), rinde todos los días y no pierdes acceso a tu dinero, tasa variable; Smart Cash Dólares: 1.5% anual + IVA y depende del tipo de cambio; Trading USA: 0.25% por compra o venta (Trading MX y fondos de renta variable: 0.10% a 0.25%). El IPAB no cubre casas de bolsa; los valores se custodian en el Indeval a nombre del cliente, lo que no protege contra bajas de precio. No es patrocinio ni recomendación personal. Actions -> Publicar Reel diario -> Run workflow -> rehacer_id: guiones/gbm-antes-de-invertir.json | 28 nov: gancho cambiado al riesgo (IPAB) por el análisis de Meta.",
+  "hook": "Si vas a meter tus ahorros a GBM, ojo: ahí el IPAB no te cubre como en un banco. Revisa esto antes de tu primer peso.",
+  "hook_card": "EN GBM NO HAY IPAB",
   "beats": [
     {
       "narration": "GBM es una casa de bolsa regulada por la Comisión Nacional Bancaria y de Valores, y la cuenta básica no pide monto mínimo. Pero no es una cuenta de banco: lo que compras son inversiones.",
@@ -40,7 +40,7 @@
     }
   ],
   "graphics": [],
-  "title": "GBM: lo que debes saber antes de invertir tu primer peso",
+  "title": "Antes de meter tus ahorros a GBM: aquí no te cubre el IPAB",
   "caption": "GBM: lo que debes saber antes de invertir\n\n✅ Es una casa de bolsa regulada por la CNBV y la cuenta básica no pide monto mínimo.\n💵 Smart Cash en pesos: invierte en reporto de CETES, no cobra comisión, rinde todos los días y no pierdes acceso a tu dinero. La tasa cambia: revísala en la app.\n💲 Smart Cash Dólares: cobra 1.5% anual + IVA y depende del tipo de cambio.\n📈 Acciones y ETFs: pueden subir o bajar y cada compra o venta cobra comisión (0.25% en acciones de EE.UU.). Usa solo dinero que no vas a necesitar pronto.\n⚠️ El IPAB no cubre casas de bolsa; tus valores quedan a tu nombre en el Indeval, pero eso no evita que bajen de precio.\n\nNo es patrocinio ni recomendación de inversión: revisa siempre las condiciones en la app.\n\n¿Ya invertiste alguna vez en la bolsa?\n\n#finanzaspersonales #dineromexico #inversiones #gbm #cetes",
   "concepto": "GBM para principiantes",
   "topic": "gbm-antes-de-invertir-smart-cash-ipab",
