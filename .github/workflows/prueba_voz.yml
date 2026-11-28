@@ -3,26 +3,29 @@ on:
   push:
     branches: [prueba-voz-wifi]
     paths-ignore: ['prueba_voz_out/**']
-permissions:
-  contents: write
 jobs:
-  voz:
+  ids:
     runs-on: ubuntu-latest
+    outputs:
+      lista: ${{ steps.l.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "lista=$(python3 -c "import json;print(json.dumps([l.strip() for l in open('ids.txt') if l.strip()]))")" >> "$GITHUB_OUTPUT"
+  voz:
+    needs: ids
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.ids.outputs.lista) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: pip install -r requirements.txt faster-whisper
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q faster-whisper requests
       - run: python -u prueba_voz.py
         env:
-          TTS_VOICE: es-MX-JorgeNeural
-          TTS_RATE: "+5%"
-      - name: Guardar los mp3 en la rama
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add prueba_voz_out
-          git commit -m "Resultados de la prueba de voz [skip ci]" || true
-          git push || true
+          ID: ${{ matrix.id }}
