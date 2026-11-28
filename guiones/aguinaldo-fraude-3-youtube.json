@@ -1,0 +1,64 @@
+{
+  "_como_usar": "Versión para YouTube de aguinaldo-fraude-3 (la original usó bg1, que YouTube reclamó). Mismos clips fijos y pista original bg10. Correr con rehacer_id=guiones/aguinaldo-fraude-3-youtube.json y publicar con '<ID> youtube'.",
+  "hook": "«Le hablamos de su banco. Detectamos un cargo de 8 mil pesos en su tarjeta.» Si te llaman así este diciembre, ojo: así empieza el robo de tu aguinaldo.",
+  "hook_card": "¿TE LLAMARON DEL BANCO?",
+  "beats": [
+    {
+      "narration": "Parte 3 de 3 de Que no te roben el aguinaldo. Ya lo sacaste a salvo del cajero; ahora te lo quieren quitar por el celular.",
+      "scene": "pexels:7976570",
+      "scene2": "pexels:7680779"
+    },
+    {
+      "narration": "Te asustan con un cargo que no hiciste y te dicen: «Para cancelarlo, dígame el código que le acaba de llegar por mensaje.» Ese código no cancela nada: es la llave para entrar a tu cuenta. Otras veces te piden pasar tu dinero a una cuenta \"segura\". Esa cuenta es de ellos.",
+      "scene": "pexels:4076743",
+      "scene2": "pexels:8551164"
+    },
+    {
+      "narration": "Aunque en tu pantalla salga el nombre del banco, cuelga. Tu banco nunca te pide tu NIP, contraseñas ni códigos, ni que muevas tu dinero. Llama tú al número de tu app o al de atrás de tu tarjeta.",
+      "scene": "pexels:6931247",
+      "scene2": "pexels:6931247"
+    },
+    {
+      "narration": "En diciembre también llega este: «Su paquete está retenido. Pague el envío en este enlace.» Correos de México no cobra por mensaje, y ese pago chiquito es para robarte los datos de tu tarjeta.",
+      "scene": "pexels:6995050",
+      "scene2": "pexels:6380635"
+    },
+    {
+      "narration": "Y por WhatsApp: «Hola, mamá. Cambié de número. Necesito que me deposites, es urgente.» Antes de mandar un peso, llama al número de siempre o pregúntale algo que solo tu familiar sabría.",
+      "scene": "pexels:8971233",
+      "scene2": "pexels:6238332"
+    },
+    {
+      "narration": "Si ya diste datos o pagaste, bloquea tu tarjeta y repórtalo como en la parte 1. Guarda las tres partes y mándalas hoy al grupo de la familia, antes del 20 de diciembre.",
+      "scene": "pexels:8971233"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NUNCA DES EL CÓDIGO",
+      "small": "no cancela nada: abre tu cuenta",
+      "beat": 2
+    },
+    {
+      "big": "CUELGA Y LLAMA TÚ",
+      "small": "al número de tu app o tu tarjeta",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Que no te roben el aguinaldo (3/3): La llamada «del banco» que te vacía la cuenta",
+  "caption": "La llamada «del banco» que te vacía el aguinaldo (y otros 2 engaños de diciembre)\n\n📞 «Detectamos un cargo en su tarjeta… dígame el código que le llegó.» Ese código no cancela nada: es la llave de tu cuenta. Tampoco existe la «cuenta segura» a la que te piden pasar tu dinero.\n✅ Aunque salga el nombre del banco en tu pantalla: cuelga y llama tú al número de tu app o de atrás de tu tarjeta. Tu banco nunca te pide NIP, contraseñas ni códigos.\n📦 «Su paquete está retenido, pague el envío»: Correos de México no cobra por mensaje; el pago chiquito es para robarte los datos de tu tarjeta.\n💬 «Hola, mamá, cambié de número, deposítame»: antes de mandar un peso, llama al número de siempre.\n🚨 Si ya diste datos: bloquea tu tarjeta y repórtalo (parte 1). La CONDUSEF también te deja consultar y reportar números sospechosos en su página.\n\n📚 Última parte de «Que no te roben el aguinaldo». Guarda las 3 y mándalas al grupo de la familia antes del 20 de diciembre.\n\n#finanzaspersonales #dineromexico #fraude #aguinaldo #QueNoTeRobenElAguinaldo",
+  "concepto": "llamada falsa del banco y engaños de diciembre",
+  "topic": "aguinaldo-fraude-llamada-falsa-banco-paquete-whatsapp",
+  "broll_keywords": "phone call scam",
+  "categoria": "serie",
+  "formato": "Historia con lección",
+  "serie": {
+    "nombre": "Que no te roben el aguinaldo",
+    "parte": "3",
+    "total": "3"
+  },
+  "dialogo": true,
+  "tema_fraude": true,
+  "musica": "bg10.mp3"
+}

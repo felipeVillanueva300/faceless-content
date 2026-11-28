@@ -217,6 +217,13 @@ def _pick_music():
         return None
     if not os.path.isdir(MUSIC_DIR):
         return None
+    fija = os.environ.get("MUSICA_ARCHIVO", "").strip()
+    if fija:
+        ruta = os.path.join(MUSIC_DIR, os.path.basename(fija))
+        if os.path.isfile(ruta):
+            print(f"    música: pista fija del guion ({os.path.basename(ruta)})")
+            return ruta
+        print(f"    (la pista fija '{fija}' no existe en assets/music: uso la rotación)")
     files = []
     for ext in ("*.mp3", "*.m4a", "*.wav", "*.ogg"):
         files += glob.glob(os.path.join(MUSIC_DIR, ext))

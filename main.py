@@ -546,6 +546,8 @@ def generar_borrador():
     out = os.path.join(BUILD, "reel.mp4")
     if data.get("sin_musica"):
         os.environ["MUSICA"] = "0"     # guion con "sin_musica": true -> solo voz
+    if data.get("musica"):
+        os.environ["MUSICA_ARCHIVO"] = str(data["musica"])   # guion con "musica": "bg10.mp3" -> esa pista
     video.build_video(audio, ass, out, bg_video=bg, cards=cards,
                       graphics=graphic_overlays, duration=dur, hook=hook_card, outro=outro)
 
