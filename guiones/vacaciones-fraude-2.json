@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 2 de 2 de Vacaciones sin fraude. Las agencias fantasma anuncian paquetes baratísimos en redes, cobran y desaparecen. Antes de pagar, búscala en el Buró Comercial de Profeco: ahí ves si tiene quejas y si las resuelve.",
-      "scene": "travel agency vacation package brochure",
+      "scene": "beach resort pool vacation",
       "scene2": "woman searching on laptop"
     },
     {
       "narration": "Revisa también que tenga un domicilio real, que esté en el Registro Nacional de Turismo, y que te dé contrato y comprobante de pago. Si solo acepta transferencia o depósito en efectivo, mala señal.",
-      "scene": "travel agency office",
-      "scene2": "receipt and contract on desk"
+      "scene": "tourists with luggage at hotel",
+      "scene2": "signing contract at desk"
     },
     {
       "narration": "Con los boletos de autobús pasa igual: las líneas serias no venden por perfiles de Facebook, Instagram ni WhatsApp. Cómpralos en la página oficial o en la taquilla, y escribe tú la dirección; no entres desde un anuncio.",
-      "scene": "bus station ticket counter",
-      "scene2": "hand typing website on phone"
+      "scene": "bus terminal passengers",
+      "scene2": "hand typing on smartphone"
     },
     {
       "narration": "Y paga con tarjeta de crédito: Profeco lo recomienda porque así es más fácil reclamar si no te dan el servicio. Con un depósito o una transferencia a un desconocido, recuperar tu dinero es mucho más difícil.",
-      "scene": "paying with credit card online",
-      "scene2": "credit card in hand"
+      "scene": "pexels:6995099",
+      "scene2": "pexels:5924998"
     },
     {
       "narration": "Si ya pagaste y te quedaron mal: si es una agencia establecida, pon tu queja en Profeco; si fue por internet y desaparecieron, denúncialo con la policía cibernética y en la fiscalía. Guarda capturas, chats y comprobantes. Mándale esto a quien esté planeando el viaje de diciembre.",
-      "scene": "man filing complaint at office",
-      "scene2": "family packing suitcases"
+      "scene": "pexels:7125836",
+      "scene2": "pexels:7429265"
     }
   ],
   "cards": [
