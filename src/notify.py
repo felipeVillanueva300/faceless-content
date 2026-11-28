@@ -21,8 +21,8 @@ def notify_telegram(titulo, caption, url, publicado, publish_id=None,
         workflow = "Publicar Imagen diaria" if es_imagen else "Publicar Reel diario"
 
     repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
-    wf_file = "publish_image.yml" if es_imagen else "publish.yml"
-    link = f"https://github.com/{repo}/actions/workflows/{wf_file}" if repo else ""
+    # Atajo de un solo campo (publicar.yml) para hacerlo desde el celular.
+    link = f"https://github.com/{repo}/actions/workflows/publicar.yml" if repo else ""
 
     import html
     estado = "PUBLICADO" if publicado else "BORRADOR (falta tu OK)"
@@ -30,21 +30,28 @@ def notify_telegram(titulo, caption, url, publicado, publish_id=None,
     if avisos and not publicado:
         lineas = "\n".join(f"• {html.escape(str(a))}" for a in avisos[:5])
         bloque_avisos = f"⚠️ <b>Revisa antes de publicar:</b>\n{lineas}\n\n"
+    titulo_h = html.escape(str(titulo or ""))
+    caption_h = html.escape(str(caption or ""))
+    # El ID y el link van ARRIBA: en el celular no hay que bajar toda la descripción.
+    bloque_publicar = ""
+    if not publicado and publish_id:
+        bloque_publicar = (f"👉 <b>Para publicar {art} {sust}:</b>\n"
+                           f"1) Toca el ID para copiarlo: <code>{html.escape(publish_id)}</code>\n")
+        if link:
+            bloque_publicar += (f'2) Abre <a href="{link}">✅ Publicar (pega el ID)</a> → '
+                                f"Run workflow → pégalo → Run workflow\n\n")
+        else:
+            bloque_publicar += f"2) GitHub → Actions → «✅ Publicar (pega el ID)» → Run workflow\n\n"
     texto = (
         f"{emoji} <b>{estado}</b>\n\n"
+        f"{bloque_publicar}"
         f"{bloque_avisos}"
-        f"<b>Título:</b> {titulo}\n\n"
-        f"<b>Caption:</b>\n{caption}\n\n"
-        f"<b>Ver {sust}:</b>\n{url}"
+        f"<b>Título:</b> {titulo_h}\n\n"
+        f"<b>Ver {sust}:</b>\n{url}\n\n"
+        f"<b>Caption:</b>\n{caption_h}"
     )
-    if not publicado and publish_id:
-        texto += f"\n\n👉 <b>Para publicar {art} {sust}:</b>\n"
-        if link:
-            texto += f'1) Abre el workflow: <a href="{link}">{workflow}</a>\n'
-            texto += "2) Run workflow → pega este ID en «publicar_id»:\n"
-        else:
-            texto += f"GitHub → Actions → «{workflow}» → Run workflow → publicar_id:\n"
-        texto += f"<code>{publish_id}</code>"  # tócalo para copiarlo
+    if len(texto) > 4000:          # límite de Telegram: 4096
+        texto = texto[:3990] + "…"
 
     try:
         requests.post(

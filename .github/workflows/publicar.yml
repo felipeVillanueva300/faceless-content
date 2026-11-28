@@ -1,0 +1,36 @@
+name: "✅ Publicar (pega el ID)"
+
+# Atajo para el celular: UN solo campo. Lanza «Publicar Reel diario» (publish.yml) con ese
+# ID, que es el que publica de verdad y manda el aviso de Telegram. Sirve igual con texto
+# pegado de más (ej. "daily-20261128-185147 🎬") y con " youtube" o " instagram" al final
+# para publicar solo en esa red.
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Pega aquí el ID del video (ej: daily-20261128-185147)"
+        type: string
+        required: true
+
+permissions:
+  actions: write
+
+jobs:
+  lanzar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publicar el video
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ inputs.id }}
+        run: |
+          limpio="$(printf '%s' "$ID" | tr -d '\r\n' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+          if ! printf '%s' "$limpio" | grep -Eq '(daily|img)-[0-9]{8}-[0-9]{6}'; then
+            echo "::error::No encontré un ID válido (ej: daily-20261128-185147) en: $limpio"
+            exit 1
+          fi
+          if printf '%s' "$limpio" | grep -q 'img-'; then wf=publish_image.yml; else wf=publish.yml; fi
+          gh workflow run "$wf" --repo "$GITHUB_REPOSITORY" --ref main -f publicar_id="$limpio"
+          echo "### Publicando \`$limpio\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "Se lanzó **$wf**. En unos minutos llega el aviso a Telegram." >> "$GITHUB_STEP_SUMMARY"
