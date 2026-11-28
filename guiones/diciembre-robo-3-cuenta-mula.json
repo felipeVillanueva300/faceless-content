@@ -1,0 +1,59 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. CONDUSEF '¡Cuidado con las Cuentas Mula!': cuenta usada como intermediaria para recibir dinero de fraudes y moverlo a otras cuentas; al recibir dinero a cambio de usar tu cuenta podrías incurrir en delitos como lavado de dinero; no prestar tu cuenta, no hacer transferencias por instrucciones de terceros, no aceptar trabajos de ganancias fáciles; a veces abren cuentas con datos robados. Depósito inesperado: no usar ese dinero (CONDUSEF). Parte 3 de 3. rehacer_id: guiones/diciembre-robo-3-cuenta-mula.json",
+  "hook": "«Te pago 2 mil pesos solo por recibir unos depósitos en tu cuenta y pasarlos a otra.» Suena a dinero fácil, pero así puedes terminar metido en un delito.",
+  "hook_card": "¿DINERO FÁCIL POR TU CUENTA?",
+  "beats": [
+    {
+      "narration": "Parte 3 de 3 de Que no te roben en diciembre. A eso se le llama cuenta mula: tu cuenta sirve para mover dinero que viene de fraudes o extorsiones, y así se pierde el rastro.",
+      "scene": "young man looking at phone",
+      "scene2": "bank transfer on app"
+    },
+    {
+      "narration": "La CONDUSEF alerta que, al prestar tu cuenta a cambio de dinero, podrías estar participando en un delito grave como el lavado de dinero, aunque tú no lo hayas planeado.",
+      "scene": "worried young woman at home",
+      "scene2": "close up bank card"
+    },
+    {
+      "narration": "Te lo ofrecen como trabajo desde casa, como favor de un conocido, o te piden tus datos y tu INE para abrir una cuenta a tu nombre.",
+      "scene": "job offer message on phone",
+      "scene2": "id card on table"
+    },
+    {
+      "narration": "La regla: no prestes tu cuenta, no hagas transferencias por instrucciones de otros y no aceptes trabajos que prometen dinero fácil por mover dinero.",
+      "scene": "man saying no gesture",
+      "scene2": "locking phone screen"
+    },
+    {
+      "narration": "Y si te llega un depósito que no esperabas, no lo uses: repórtalo a tu banco. Con esto cierra la serie: guárdala y mándasela a quien más la necesite.",
+      "scene": "woman calling bank",
+      "scene2": "family together at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NO PRESTES TU CUENTA",
+      "small": "puede ser lavado de dinero",
+      "beat": 2
+    },
+    {
+      "big": "DEPÓSITO RARO: NO LO USES",
+      "small": "repórtalo a tu banco",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Que no te roben en diciembre (3/3): El «trabajo fácil» de prestar tu cuenta",
+  "caption": "Cuentas mula: por qué nunca debes prestar tu cuenta de banco\n\n💳 «Te pago por recibir depósitos y pasarlos a otra cuenta»: así usan tu cuenta para mover dinero de fraudes y extorsiones.\n⚠️ CONDUSEF: prestar tu cuenta a cambio de dinero puede hacerte partícipe de delitos como el lavado de dinero.\n✅ No prestes tu cuenta, no transfieras por instrucciones de otros, no aceptes «trabajos» de dinero fácil y no des tu INE ni tus datos.\n🏦 Si te llega un depósito que no esperabas, no lo uses: repórtalo a tu banco.\n\n¿Te han ofrecido algo así? 👇\n\n📚 Parte 3 de 3 de «Que no te roben en diciembre». Guarda la serie.\n\n#finanzaspersonales #dineromexico #fraude #cuentamula #QueNoTeRobenEnDiciembre",
+  "concepto": "cuentas mula",
+  "topic": "diciembre-cuenta-mula-prestar-cuenta-delito",
+  "broll_keywords": "bank account transfer",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Que no te roben en diciembre",
+    "total": "3",
+    "parte": "3"
+  },
+  "dialogo": true,
+  "tema_fraude": true
+}

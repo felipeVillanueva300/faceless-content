@@ -89,22 +89,28 @@
           "concepto": "recibo de luz y tarifa DAC",
           "subtema": "tu recibo de luz de la CFE: dónde ver cuántos kWh gastas y por qué, si tu consumo promedio de los últimos 12 meses pasa el límite de alto consumo de tu zona, te cambian a la tarifa DAC, que es mucho más cara; qué aparatos gastan más; sin inventar precios ni límites exactos",
           "anterior": "",
-          "formato": "dato"
+          "formato": "dato",
+          "guion": "guiones/recibos-1-tarifa-dac.json",
+          "titulo": "La tarifa DAC que dispara tu recibo de luz"
         },
         {
           "concepto": "precio máximo del gas LP",
           "subtema": "el gas LP tiene precio máximo por región que la Comisión Nacional de Energía publica cada semana: cómo consultarlo para tu municipio antes de comprar y qué hacer si te cobran más o te dan kilos o litros incompletos (queja en Profeco); sin dar precios",
           "anterior": "Partes 1-3: recibo de luz y tarifa DAC, plan de internet, plan o prepago de celular",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/recibos-2-gas-lp.json",
+          "titulo": "El gas tiene precio máximo (y te deben dar los kilos completos)"
         },
         {
           "concepto": "comisiones por pagar servicios",
           "subtema": "pagar luz, agua o teléfono en una tienda o en un pagaservicios casi siempre cobra comisión por cada pago; desde la app de tu banco o la página del proveedor suele no tener costo; revisa el ticket y el estado de cuenta; sin inventar montos de comisiones",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/recibos-3-comisiones-pagos.json",
+          "titulo": "La comisión que pagas cada vez que pagas en la tienda"
         }
       ],
-      "_nota": "Quitados internet (salió 3 veces) y celular (sept). Pendiente: guiones verificados antes del 6 dic."
+      "_nota": "Guiones verificados el 28 nov 2026. Falta pre-renderizarlos y revisarlos (id_listo)."
     },
     {
       "nombre": "Dólares de diciembre",
@@ -113,19 +119,23 @@
       "siguiente": 0,
       "no_antes_de": "2026-12-09",
       "no_despues_de": "2026-12-12",
-      "_nota": "PENDIENTE verificar: impuesto de 1% de EE.UU. a remesas en efectivo desde 2026 (y cuándo no aplica), comisiones y tipo de cambio. Escribir guiones fijos antes del 9 dic.",
+      "_nota": "Guiones verificados el 28 nov 2026. Falta pre-renderizarlos y revisarlos (id_listo).",
       "episodios": [
         {
           "concepto": "tipo de cambio y comisiones de las remesas",
           "subtema": "lo que de verdad te llega cuando te mandan dólares: el tipo de cambio que te aplican contra el del día y las comisiones; comparar antes de elegir cómo te lo mandan; recibirlo a tu cuenta",
           "anterior": "",
-          "formato": "comparativa"
+          "formato": "comparativa",
+          "guion": "guiones/dolares-1-tipo-de-cambio.json",
+          "titulo": "Cómo hacer que te llegue más dinero de Estados Unidos"
         },
         {
           "concepto": "impuesto de 1% a remesas en Estados Unidos",
           "subtema": "desde 2026 Estados Unidos cobra 1% a ciertos envíos de dinero; cuándo aplica y cuándo no, explicado sin inventar",
           "anterior": "",
-          "formato": "dato"
+          "formato": "dato",
+          "guion": "guiones/dolares-2-impuesto-1.json",
+          "titulo": "El impuesto de 1% a los envíos de dinero y cómo evitarlo"
         }
       ]
     },
@@ -136,25 +146,31 @@
       "siguiente": 0,
       "no_antes_de": "2026-12-11",
       "no_despues_de": "2026-12-16",
-      "_nota": "PENDIENTE: guiones verificados (fuentes SSC/Consejo Ciudadano/Condusef) antes del 11 dic. Nada de SMS ni llamadas del banco (saturados).",
+      "_nota": "Guiones verificados el 28 nov 2026. Falta pre-renderizarlos y revisarlos (id_listo).",
       "episodios": [
         {
           "concepto": "extorsión telefónica",
           "subtema": "la llamada de «tenemos a tu familiar» o del supuesto grupo criminal: cuelga, no des datos, ubica a tu familiar y repórtalo; fuentes oficiales",
           "anterior": "",
-          "formato": "historia"
+          "formato": "historia",
+          "guion": "guiones/diciembre-robo-1-pariente.json",
+          "titulo": "La llamada del «pariente que viene de visita»"
         },
         {
           "concepto": "rifas y premios falsos",
           "subtema": "«ganaste un premio, solo paga el envío o los impuestos»: nadie te cobra por darte un premio",
           "anterior": "",
-          "formato": "historia"
+          "formato": "historia",
+          "guion": "guiones/diciembre-robo-2-premio-falso.json",
+          "titulo": "El premio que te piden pagar para recibirlo"
         },
         {
           "concepto": "cuentas mula",
           "subtema": "te ofrecen dinero por prestar tu cuenta o recibir depósitos: puedes terminar involucrado en un delito y con tu cuenta bloqueada",
           "anterior": "",
-          "formato": "dato"
+          "formato": "dato",
+          "guion": "guiones/diciembre-robo-3-cuenta-mula.json",
+          "titulo": "El «trabajo fácil» de prestar tu cuenta"
         }
       ]
     },

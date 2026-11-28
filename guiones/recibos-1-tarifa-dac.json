@@ -1,0 +1,57 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. CFE: la tarifa DAC aplica cuando el consumo mensual promedio de los últimos 12 meses (promedio móvil) rebasa el límite de alto consumo de la tarifa/zona; se pierde el subsidio; límites más altos en zonas cálidas (1D-1F); salir requiere bajar el promedio por varios periodos. No se citan precios ni límites exactos. Parte 1 de 3. rehacer_id: guiones/recibos-1-tarifa-dac.json",
+  "hook": "Tu recibo de luz puede llegar varias veces más caro de un bimestre a otro, y no es un error: es la tarifa DAC. Así sabes si ya estás cerca.",
+  "hook_card": "¿TU RECIBO SE DISPARÓ?",
+  "beats": [
+    {
+      "narration": "Parte 1 de 3 de Paga menos en tus recibos. Si el promedio de lo que consumes en los últimos 12 meses pasa el límite de alto consumo de tu zona, la CFE te cambia sola a la tarifa DAC y pierdes el subsidio.",
+      "scene": "electricity bill on table",
+      "scene2": "electric meter on wall"
+    },
+    {
+      "narration": "El límite depende de tu región: en las zonas de mucho calor es más alto. Y como es un promedio de todo un año, unos meses con el aire prendido te pueden jalar a DAC aunque el resto del año gastes poco.",
+      "scene": "air conditioner in living room",
+      "scene2": "family at home evening"
+    },
+    {
+      "narration": "Revísalo en tu recibo: ahí dice qué tarifa tienes y viene la gráfica de tu consumo. Si dice DAC, o tu promedio se acerca al límite, ese es tu foco rojo.",
+      "scene": "woman reading bill at home",
+      "scene2": "close up utility bill"
+    },
+    {
+      "narration": "Para salir no basta con un recibo bajo: tienes que bajar tu promedio por debajo del límite, y por eso tarda meses. Revisa qué aparatos gastan más, como el aire acondicionado o un refrigerador viejo.",
+      "scene": "old refrigerator kitchen",
+      "scene2": "unplugging appliance"
+    },
+    {
+      "narration": "Y ojo: nadie te puede sacar de la DAC a cambio de dinero; si alguien te lo ofrece, es fraude. Mañana, la parte 2: cómo saber si te están cobrando el gas de más.",
+      "scene": "man reading phone at home",
+      "scene2": "light switch turning off"
+    }
+  ],
+  "cards": [
+    {
+      "big": "PROMEDIO DE 12 MESES",
+      "small": "si pasa el límite de tu zona: DAC",
+      "beat": 1
+    },
+    {
+      "big": "REVISA TU RECIBO",
+      "small": "tu tarifa y la gráfica de consumo",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Paga menos en tus recibos (1/3): La tarifa DAC que dispara tu recibo de luz",
+  "caption": "La tarifa DAC: por qué tu recibo de luz se puede disparar\n\n⚡ Si tu consumo promedio de los últimos 12 meses pasa el límite de tu zona, la CFE te cambia sola a la tarifa DAC y pierdes el subsidio.\n🌡️ El límite cambia por región, y unos meses con el aire prendido te pueden jalar a DAC.\n🔎 En tu recibo viene tu tarifa y la gráfica de consumo: ahí ves si ya estás cerca.\n⏳ Para salir hay que bajar el promedio, por eso tarda meses.\n🚩 Nadie te saca de la DAC a cambio de dinero: eso es fraude.\n\n¿Tu recibo dice DAC? 👇\n\n📚 Parte 1 de 3 de «Paga menos en tus recibos». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #cfe #recibodeluz #PagaMenosEnTusRecibos",
+  "concepto": "tarifa DAC de la CFE",
+  "topic": "recibos-tarifa-dac-cfe-promedio-12-meses",
+  "broll_keywords": "electricity bill home",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Paga menos en tus recibos",
+    "total": "3",
+    "parte": "1"
+  }
+}

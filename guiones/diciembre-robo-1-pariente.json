@@ -1,0 +1,59 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Consejo Ciudadano CDMX: fraude 'pariente que viene de visita' (empieza con '¿adivina quién soy?', sondeo para sacar nombres y datos; el supuesto familiar viene del extranjero y pide dinero porque le retuvieron regalos o lo detuvieron); se dispara en diciembre (3 a 4 veces más que en otras temporadas). Extorsión/secuestro virtual (SSPC, autoridades estatales): frases 'tenemos a tu familiar', 'no le digas a nadie'; colgar, verificar con el familiar por otro medio, no dar datos, no depositar, denunciar al 089 (anónimo) o 911 si hay emergencia. Parte 1 de 3. rehacer_id: guiones/diciembre-robo-1-pariente.json",
+  "hook": "«¿Adivina quién soy? Soy tu primo, vengo de Estados Unidos con regalos, pero me detuvieron en la aduana.» En diciembre esta llamada se dispara. Así no caes.",
+  "hook_card": "¿ADIVINA QUIÉN SOY?",
+  "beats": [
+    {
+      "narration": "Parte 1 de 3 de Que no te roben en diciembre. Empieza con un \"adivina quién soy\", y tú solito le das un nombre. Con eso, el estafador ya es tu sobrino, tu primo o tu compadre que viene de visita.",
+      "scene": "older woman answering phone",
+      "scene2": "worried man on phone call"
+    },
+    {
+      "narration": "Luego llega la emergencia: que lo detuvieron, que le retuvieron los regalos, que necesita dinero para salir. Y te pide que deposites ya, sin decirle a nadie.",
+      "scene": "airport arrivals hall",
+      "scene2": "woman stressed holding phone"
+    },
+    {
+      "narration": "La regla: no adivines nombres, y cuelga. Llama tú a tu familiar a su número de siempre, o pregúntale a alguien más de la familia. Nunca deposites por una llamada así.",
+      "scene": "woman hanging up phone",
+      "scene2": "family talking at home"
+    },
+    {
+      "narration": "Lo mismo si te dicen que tienen a alguien de tu familia: muchas veces es solo una llamada para asustarte. Cuelga, ubica a tu familiar por otro medio y no des ningún dato.",
+      "scene": "man calling family member",
+      "scene2": "close up hand holding phone"
+    },
+    {
+      "narration": "Denúncialo al cero, ocho, nueve, que es anónimo, o al 911 si hay una emergencia. Mañana, la parte 2: el premio que te piden pagar para poder recibirlo.",
+      "scene": "woman dialing phone",
+      "scene2": "family together living room"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NO ADIVINES NOMBRES",
+      "small": "cuelga y llama tú a tu familiar",
+      "beat": 3
+    },
+    {
+      "big": "089",
+      "small": "denuncia anónima de extorsión",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Que no te roben en diciembre (1/3): La llamada del «pariente que viene de visita»",
+  "caption": "El fraude del pariente que viene de visita (y cómo no caer)\n\n📞 «¿Adivina quién soy?» y tú le das el nombre. Luego: «me detuvieron, me retuvieron los regalos, deposítame ya y no le digas a nadie».\n✅ No adivines nombres. Cuelga y llama tú a tu familiar a su número de siempre.\n✅ Si te dicen que tienen a un familiar: cuelga, ubícalo por otro medio y no des datos. Nunca deposites por una llamada.\n🆘 Denuncia al 089 (anónimo) o al 911 si hay emergencia.\n\n¿Te ha llegado una llamada así? 👇\n\n📚 Parte 1 de 3 de «Que no te roben en diciembre». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #extorsion #fraude #QueNoTeRobenEnDiciembre",
+  "concepto": "fraude del pariente y extorsión telefónica",
+  "topic": "diciembre-fraude-pariente-visita-extorsion-089",
+  "broll_keywords": "phone call worried",
+  "categoria": "serie",
+  "formato": "Historia con lección",
+  "serie": {
+    "nombre": "Que no te roben en diciembre",
+    "total": "3",
+    "parte": "1"
+  },
+  "dialogo": true,
+  "tema_fraude": true
+}

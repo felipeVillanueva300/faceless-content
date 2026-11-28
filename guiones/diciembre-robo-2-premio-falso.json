@@ -1,0 +1,59 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. CONDUSEF: no responder llamadas, correos o mensajes que dicen que ganaste un premio, viaje o sorteo; no dar datos; alerta de anuncios falsos que dicen que el gobierno avala un bono de bancos. Modus operandi (Guardia Nacional, medios): suplantan instituciones, piden depósito anticipado para liberar el premio, pagar impuestos o gastos de envío. Ningún premio legítimo pide pago por adelantado. Parte 2 de 3. rehacer_id: guiones/diciembre-robo-2-premio-falso.json",
+  "hook": "«¡Felicidades! Ganaste una pantalla en el sorteo de fin de año. Solo paga 500 pesos del envío.» Si tienes que pagar para recibir un premio, no es premio.",
+  "hook_card": "¿GANASTE UN SORTEO?",
+  "beats": [
+    {
+      "narration": "Parte 2 de 3 de Que no te roben en diciembre. Te llega por llamada, por WhatsApp o en redes: ganaste un sorteo, una rifa o un bono, aunque nunca participaste.",
+      "scene": "woman surprised reading phone",
+      "scene2": "smartphone notification message"
+    },
+    {
+      "narration": "Luego viene el cobro: para liberar el premio tienes que pagar el envío, unos impuestos o una cuota. Pagas, y el premio nunca llega.",
+      "scene": "man paying on phone",
+      "scene2": "empty delivery box"
+    },
+    {
+      "narration": "A veces usan el nombre de un banco, de una tienda o hasta del gobierno, con logos copiados. La CONDUSEF ya alertó de anuncios falsos que dicen que el gobierno avala un bono de los bancos.",
+      "scene": "fake website on laptop",
+      "scene2": "man scrolling social media"
+    },
+    {
+      "narration": "La regla de la CONDUSEF: no respondas a llamadas o mensajes que dicen que ganaste un premio, un viaje o un sorteo, y no des tus datos. Ningún premio de verdad te pide pagar por adelantado.",
+      "scene": "woman deleting message",
+      "scene2": "hand blocking phone call"
+    },
+    {
+      "narration": "Si ya pagaste, guarda los comprobantes y denúncialo con la policía cibernética. Mañana, la última parte: el trabajo fácil que te puede meter en un delito.",
+      "scene": "receipts and phone on table",
+      "scene2": "woman filing report office"
+    }
+  ],
+  "cards": [
+    {
+      "big": "SI PAGAS, NO ES PREMIO",
+      "small": "nadie cobra por darte un premio",
+      "beat": 2
+    },
+    {
+      "big": "NO RESPONDAS",
+      "small": "ni des tus datos",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Que no te roben en diciembre (2/3): El premio que te piden pagar para recibirlo",
+  "caption": "Premios y sorteos falsos: si tienes que pagar, no es premio\n\n🎁 «Ganaste un sorteo, una rifa o un bono»… aunque nunca participaste.\n💸 Luego te piden pagar envío, impuestos o una cuota para «liberarlo». Pagas y nunca llega.\n🚩 Usan nombres y logos de bancos, tiendas o del gobierno.\n✅ CONDUSEF: no respondas esos mensajes ni des tus datos. Ningún premio real te pide pagar por adelantado.\n🆘 Si ya pagaste: guarda comprobantes y denuncia con la policía cibernética.\n\n¿Te ha llegado un «premio» así? 👇\n\n📚 Parte 2 de 3 de «Que no te roben en diciembre». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #fraude #condusef #QueNoTeRobenEnDiciembre",
+  "concepto": "premios y sorteos falsos",
+  "topic": "diciembre-premio-sorteo-falso-pago-adelantado",
+  "broll_keywords": "phone message scam",
+  "categoria": "serie",
+  "formato": "Historia con lección",
+  "serie": {
+    "nombre": "Que no te roben en diciembre",
+    "total": "3",
+    "parte": "2"
+  },
+  "dialogo": true,
+  "tema_fraude": true
+}

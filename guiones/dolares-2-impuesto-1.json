@@ -1,0 +1,57 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Desde el 1 ene 2026 EE.UU. cobra 1% a remesas pagadas en efectivo, giro postal (money order) o cheque de caja; exentas si se fondean desde cuenta bancaria o tarjeta de débito/crédito emitida en EE.UU. (BBVA Research, Prodecon, Telemundo). Ej.: 1,000 dólares en efectivo = unos 10 de impuesto. Aplica según la forma de pago en EE.UU., no según cómo se recibe en México (Cemla). 84% de los migrantes mexicanos adultos tenía cuenta bancaria en 2023 (BBVA Research). Finabien: tarjeta que se pide en consulados o por internet para enviar sin ese 1%. Parte 2 de 2. rehacer_id: guiones/dolares-2-impuesto-1.json",
+  "hook": "Desde enero de 2026, Estados Unidos cobra 1% a los envíos de dinero que se pagan en efectivo. Así lo evita tu familiar, legalmente.",
+  "hook_card": "EL 1% QUE SÍ SE PUEDE EVITAR",
+  "beats": [
+    {
+      "narration": "Parte 2 de 2 de Dólares de diciembre. El impuesto aplica cuando quien envía paga en efectivo, con giro postal o con cheque de caja. Por ejemplo, mil dólares en efectivo pagan unos 10 dólares de impuesto.",
+      "scene": "cash payment at counter",
+      "scene2": "man sending money store"
+    },
+    {
+      "narration": "No aplica si el envío se paga desde una cuenta de banco en Estados Unidos, o con una tarjeta de débito o de crédito emitida allá. Según BBVA Research, la mayoría de los migrantes mexicanos tiene cuenta de banco, así que muchos pueden evitarlo.",
+      "scene": "paying with debit card online",
+      "scene2": "man using phone banking"
+    },
+    {
+      "narration": "Y no importa cómo lo reciban aquí: tu familia lo puede cobrar en cuenta o en efectivo. Lo que cuenta es cómo se paga el envío allá.",
+      "scene": "woman receiving money at home",
+      "scene2": "family at kitchen table"
+    },
+    {
+      "narration": "Si tu familiar no tiene cuenta en Estados Unidos, el gobierno de México ofrece la tarjeta de Finabien, que se pide en los consulados o por internet, para enviar sin pagar ese 1%.",
+      "scene": "consulate office building",
+      "scene2": "debit card in hand"
+    },
+    {
+      "narration": "Mándale este video a quien te manda dinero de allá. Y si tú lo mandas, ya sabes: con tarjeta o desde tu cuenta, no en efectivo.",
+      "scene": "man texting on phone",
+      "scene2": "happy family video call"
+    }
+  ],
+  "cards": [
+    {
+      "big": "1% SOLO EN EFECTIVO",
+      "small": "también giro postal o cheque de caja",
+      "beat": 1
+    },
+    {
+      "big": "CON CUENTA O TARJETA: 0%",
+      "small": "emitida en Estados Unidos",
+      "beat": 2
+    }
+  ],
+  "graphics": [],
+  "title": "Dólares de diciembre (2/2): El impuesto de 1% a los envíos de dinero y cómo evitarlo",
+  "caption": "Impuesto de 1% a las remesas: cuándo aplica y cómo evitarlo legalmente\n\n🇺🇸 Desde el 1 de enero de 2026, Estados Unidos cobra 1% a los envíos pagados en efectivo, giro postal o cheque de caja (1,000 dólares = unos 10 de impuesto).\n✅ No aplica si el envío se paga desde una cuenta de banco de EE.UU. o con tarjeta de débito o crédito emitida allá.\n🏠 No importa cómo lo reciban en México: cuenta o efectivo. Cuenta cómo se paga allá.\n💳 Sin cuenta en EE.UU.: la tarjeta de Finabien (consulados o por internet).\n\n¿Quién te manda dinero de allá? Mándaselo 👇\n\n📚 Parte 2 de 2 de «Dólares de diciembre».\n\n#finanzaspersonales #dineromexico #remesas #migrantes #DolaresDeDiciembre",
+  "concepto": "impuesto de 1% a remesas",
+  "topic": "dolares-impuesto-1-remesas-efectivo-tarjeta",
+  "broll_keywords": "sending money abroad",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Dólares de diciembre",
+    "total": "2",
+    "parte": "2"
+  }
+}

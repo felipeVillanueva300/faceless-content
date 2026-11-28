@@ -1,0 +1,57 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. Pagar el recibo de CFE en tiendas de conveniencia cobra comisión (Oxxo alrededor de 10 pesos, 7-Eleven 12, en 2025); la app oficial CFE Contigo permite pagar sin costo y programar pago recurrente; varios bancos permiten pagarlo sin comisión. Ejemplo aritmético 4 recibos x 10 x 12 = 480. Parte 3 de 3. rehacer_id: guiones/recibos-3-comisiones-pagos.json",
+  "hook": "Si pagas la luz, el agua, el teléfono y el internet en la tienda, con unos 10 pesos de comisión en cada uno se te van casi 500 pesos al año sin darte cuenta.",
+  "hook_card": "500 PESOS AL AÑO EN COMISIONES",
+  "beats": [
+    {
+      "narration": "Parte 3 de 3 de Paga menos en tus recibos. En las tiendas de conveniencia, pagar un servicio casi siempre tiene comisión. Por el recibo de luz, en algunas tiendas se cobran alrededor de 10 pesos.",
+      "scene": "convenience store checkout",
+      "scene2": "paying bill at counter"
+    },
+    {
+      "narration": "La CFE te deja pagar la luz sin costo en su app oficial, CFE Contigo, y varios bancos te dejan pagarla desde su app sin comisión.",
+      "scene": "paying bill on smartphone app",
+      "scene2": "woman using phone at home"
+    },
+    {
+      "narration": "Haz lo mismo con el agua, el teléfono o el internet: busca si tu compañía tiene app o página para pagar, o si tu banco lo trae en pago de servicios.",
+      "scene": "man using laptop at home",
+      "scene2": "phone banking app"
+    },
+    {
+      "narration": "Y si puedes, programa el pago automático desde la app oficial: así no se te pasa la fecha ni pagas recargos por atraso.",
+      "scene": "calendar reminder phone",
+      "scene2": "relaxed woman on sofa"
+    },
+    {
+      "narration": "La tienda déjala para emergencias, y siempre guarda tu ticket. Con esto cierra la serie: luz sin DAC, gas al precio justo y tus pagos sin comisiones. Guárdala.",
+      "scene": "receipt and wallet",
+      "scene2": "family at home evening"
+    }
+  ],
+  "cards": [
+    {
+      "big": "≈10 PESOS POR PAGO",
+      "small": "comisión en tiendas (recibo de luz)",
+      "beat": 1
+    },
+    {
+      "big": "CFE CONTIGO",
+      "small": "paga la luz sin costo",
+      "beat": 2
+    }
+  ],
+  "graphics": [],
+  "title": "Paga menos en tus recibos (3/3): La comisión que pagas cada vez que pagas en la tienda",
+  "caption": "Cómo pagar tus recibos sin comisión\n\n🏪 En tiendas, pagar un servicio casi siempre cobra comisión: por la luz, alrededor de 10 pesos en algunas.\n📌 4 recibos al mes × 10 pesos = casi 500 pesos al año.\n✅ La luz se paga sin costo en la app oficial CFE Contigo, y varios bancos la cobran sin comisión en su app.\n✅ Revisa si tu compañía de agua, teléfono o internet tiene app o página, o si tu banco la trae en pago de servicios.\n⏰ Programa el pago automático para no pagar recargos.\n\n¿Dónde pagas tus recibos? 👇\n\n📚 Parte 3 de 3 de «Paga menos en tus recibos».\n\n#finanzaspersonales #dineromexico #cfe #ahorro #PagaMenosEnTusRecibos",
+  "concepto": "comisiones por pagar servicios en tiendas",
+  "topic": "recibos-comisiones-pago-servicios-tiendas-app",
+  "broll_keywords": "paying bills smartphone",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Paga menos en tus recibos",
+    "total": "3",
+    "parte": "3"
+  }
+}

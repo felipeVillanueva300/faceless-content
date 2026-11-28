@@ -1,0 +1,57 @@
+{
+  "_como_usar": "Verificado el 28 nov 2026. La Comisión Nacional de Energía (CNE) publica cada semana precios máximos de gas LP por región, por kilo y por litro. CDMX, semana 15-21 nov 2026: 20.80 pesos/kg (11.23/l): cilindro de 20 kg = 416 pesos. Ejemplo aritmético: 2 kg menos = unos 40 pesos. Quejas: Profeco. Parte 2 de 3. rehacer_id: guiones/recibos-2-gas-lp.json",
+  "hook": "Un cilindro de 20 kilos cuesta más de 400 pesos en la Ciudad de México. Si te llega con 18 kilos, te quitaron unos 40. Y además, el gas tiene precio máximo.",
+  "hook_card": "¿TE DAN EL GAS COMPLETO?",
+  "beats": [
+    {
+      "narration": "Parte 2 de 3 de Paga menos en tus recibos. El gas LP tiene precio máximo por región, y la Comisión Nacional de Energía lo publica cada semana, por kilo y por litro.",
+      "scene": "gas cylinder delivery",
+      "scene2": "kitchen stove flame"
+    },
+    {
+      "narration": "Antes de comprar, busca el precio máximo de tu municipio para esa semana. Por ejemplo, a mediados de noviembre, en la Ciudad de México el kilo estaba en 20 pesos con 80: un cilindro de 20 kilos, unos 416 pesos.",
+      "scene": "man checking prices on phone",
+      "scene2": "gas tank at home"
+    },
+    {
+      "narration": "Si te cobran más que el máximo, o sospechas que el cilindro no viene completo, guarda tu nota o tu ticket y denúncialo con Profeco.",
+      "scene": "receipt in hand",
+      "scene2": "woman making phone call"
+    },
+    {
+      "narration": "Si compras por pipa, fíjate que el medidor empiece en ceros, y pide tu comprobante con los litros que te surtieron.",
+      "scene": "gas truck delivery",
+      "scene2": "meter display close up"
+    },
+    {
+      "narration": "Y compara: Profeco también publica cuánto cobran las distintas gaseras. Mañana, la última parte: la comisión que pagas cada vez que pagas la luz en la tienda.",
+      "scene": "woman comparing on laptop",
+      "scene2": "family kitchen cooking"
+    }
+  ],
+  "cards": [
+    {
+      "big": "PRECIO MÁXIMO",
+      "small": "lo publica la CNE cada semana",
+      "beat": 1
+    },
+    {
+      "big": "20 KG ≈ 416 PESOS",
+      "small": "CDMX, mediados de noviembre 2026",
+      "beat": 2
+    }
+  ],
+  "graphics": [],
+  "title": "Paga menos en tus recibos (2/3): El gas tiene precio máximo (y te deben dar los kilos completos)",
+  "caption": "Precio máximo del gas LP: cómo saber si te cobran de más\n\n🔥 La Comisión Nacional de Energía publica cada semana el precio máximo del gas LP por región, por kilo y por litro.\n📌 Ejemplo: a mediados de noviembre en CDMX, 20.80 pesos el kilo = unos 416 pesos el cilindro de 20 kg.\n⚖️ Si te cobran más o el cilindro no viene completo, guarda tu nota y denúncialo con Profeco.\n🚚 Con pipa: medidor en ceros y comprobante con los litros surtidos.\n\n¿Cuánto pagaste tu último cilindro? 👇\n\n📚 Parte 2 de 3 de «Paga menos en tus recibos». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #gaslp #profeco #PagaMenosEnTusRecibos",
+  "concepto": "precio máximo del gas LP",
+  "topic": "recibos-gas-lp-precio-maximo-kilos-completos",
+  "broll_keywords": "gas cylinder delivery",
+  "categoria": "serie",
+  "formato": "Lo que debes saber",
+  "serie": {
+    "nombre": "Paga menos en tus recibos",
+    "total": "3",
+    "parte": "2"
+  }
+}
