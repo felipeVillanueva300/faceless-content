@@ -1,0 +1,28 @@
+{
+  "_como_usar": "Lo lee src/script_gen.py para el reel DIARIO. 'saturados': temas que ya salieron muchas veces; el diario no los toca (ni con otras palabras). 'frescos': temas que nunca han salido; si Gemini insiste en repetir, se le pide elegir uno de aquí. Quita un fresco cuando ya haya salido. Actualizado el 28 nov 2026.",
+  "saturados": [
+    "mensajes, SMS o links falsos que se hacen pasar por el banco",
+    "llamadas falsas del banco o del área de fraudes",
+    "apartados, cajitas o guardaditos en la app del banco",
+    "bajar el plan de internet o del paquete de TV",
+    "pago mínimo de la tarjeta de crédito",
+    "meses sin intereses",
+    "tarjeta digital para comprar en línea",
+    "bloquear llamadas de bancos, spam o cobranza (REUS, REPEP, REDECO)",
+    "aguinaldo: cálculo, fechas, descuentos o fraudes",
+    "Afore: consultar saldo, cambiarte, aportaciones voluntarias o semanas cotizadas",
+    "usar inteligencia artificial para presupuesto, contratos o comparar créditos"
+  ],
+  "frescos": [
+    "beneficiarios de tu cuenta bancaria: el dato que evita que tu dinero quede atorado",
+    "el fondo de ahorro de la empresa: qué pasa con él si renuncias o te despiden",
+    "alguien sacó un crédito a tu nombre: cómo darte cuenta y qué hacer",
+    "que no pierdan de vista tu tarjeta en restaurantes y gasolineras (clonación)",
+    "códigos QR falsos pegados en terminales, parquímetros o anuncios",
+    "ahorro para el retiro si trabajas por tu cuenta y no tienes patrón",
+    "prestamistas informales del barrio: cuánto te cuesta de verdad y qué riesgos tiene",
+    "qué revisar antes de firmar un contrato de renta de casa o departamento",
+    "comprar un auto usado sin heredar multas, adeudos o reporte de robo",
+    "cobros por servicios que no contrataste en tu recibo de teléfono o de luz"
+  ]
+}

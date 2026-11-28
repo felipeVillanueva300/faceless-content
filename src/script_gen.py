@@ -14,6 +14,16 @@ VERIFICAR_REESCRIBE = os.environ.get("VERIFICAR_REESCRIBE", "1").strip().lower()
 TEMA_DUP = os.environ.get("TEMA_DUP", "1").strip().lower() in ("1", "true", "yes")
 TEMA_DUP_DIAS = int(os.environ.get("TEMA_DUP_DIAS", "90"))
 
+def _temas_cfg():
+    """temas.json (raíz del repo): 'saturados' (el diario no los toca) y 'frescos' (nunca han salido)."""
+    ruta = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "temas.json")
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
 def _model_ladder():
     lista = os.environ.get("GEMINI_MODELS", "").strip()
     if lista:
@@ -81,6 +91,11 @@ def generate_script(niche: str = "tecnología y finanzas",
     if serie_cola:
         print(f"    ({len(serie_cola)} capítulo(s) de la miniserie en cola: el diario no los toca)")
     evitar = content_plan.avoid_text(avoid, conceptos=conceptos, serie=serie_cola)
+    temas_cfg = _temas_cfg()
+    if temas_cfg.get("saturados") and plan.get("categoria_id") != "serie":
+        evitar += ("\nTEMAS SATURADOS (ya salieron MUCHAS veces y la gente se aburre; PROHIBIDO "
+                   "tocarlos hoy, ni con otras palabras ni otro ejemplo):\n- "
+                   + "\n- ".join(temas_cfg["saturados"]) + "\n")
     cal = content_plan.calendario_linea(plan)
     from src import datos_mx
     datos = datos_mx.datos_actuales()
@@ -117,10 +132,11 @@ FORMATO DE HOY: {plan['formato_nombre']}. {plan['formato_video']}
 Genera UN guion para un video vertical sobre el PILAR y el FORMATO de hoy, con un ángulo
 fresco, concreto y poco obvio. Usa la fecha como semilla: {today.isoformat()}.
 
-DURACIÓN FLEXIBLE (clave): el video dura entre 30 y 60 segundos. NO rellenes para llegar
-a un número. Usa el tiempo que el tema NECESITE para quedar BIEN explicado:
-- Tip rápido de una sola acción -> 30-45s.
-- Concepto, método, comparación, paso a paso o capítulo de serie -> 45-60s. Ahí el
+DURACIÓN FLEXIBLE (clave): el video dura entre 40 y 90 segundos. NO rellenes para llegar
+a un número. Usa el tiempo que el tema NECESITE para quedar BIEN explicado (en esta cuenta,
+los videos de más de 60 segundos con pasos claros son los que más se ven):
+- Tip rápido de una sola acción -> 40-55s.
+- Concepto, método, comparación, paso a paso o capítulo de serie -> 60-90s. Ahí el
   tiempo extra se usa en el ejemplo y en el "dónde / cómo", no en relleno.
 - Prohibido el relleno/preámbulo ("hoy te voy a contar…", "muchos no saben que…"). El
   PRIMER bloque entra directo al valor.
@@ -197,6 +213,12 @@ distintos a propósito: NO copies su tema ni sus palabras, el tema lo pone el PI
 - Callout que pica (háblale directo y con algo en juego): "Si tu aguinaldo se va completo en diciembre, enero te va a pasar la factura."
 - Error/pérdida con la que se identifican: "Ese mensaje del banco que te pide 'confirmar tus datos' no es del banco."
 - Pregunta que incomoda: "¿Sabes en qué Afore está tu ahorro para el retiro? Si no la elegiste, alguien eligió por ti."
+LO QUE MÁS FUNCIONA EN ESTA CUENTA (datos reales): DINERO EN RIESGO AHORA + UNA CANTIDAD
+concreta en el gancho, y luego pasos para actuar. Ej. de forma: "Con un solo código te pueden
+vaciar 8 mil pesos de tu cuenta." Úsala siempre que el tema lo permita (sin exagerar ni
+inventar: la cantidad es un ejemplo creíble o un dato verificado). Los temas de puro trámite
+sin nada en juego son los que menos se ven: si el pilar es de trámite, dale el ángulo de lo
+que pierdes si NO lo haces.
 PROHIBIDO como gancho: enunciar el tema ("Qué es una Afore", "Hoy hablaremos de…",
 "El aguinaldo"). Eso NO engancha. Prohibido el preámbulo.
 PROHIBIDO arrancar con muletillas de video escolar: "¿Sabías que…?", "Muchos no saben…",
@@ -261,8 +283,8 @@ propia escena de fondo, para que la imagen CAMBIE justo cuando la voz llega a es
   mañana", "3 meses". La voz las lee bien y en el subtítulo se entienden al instante.
   Mal: "la regla del cincuenta treinta veinte".
 - Leídos seguidos (hook + bloques), debe sonar natural, como alguien hablando de corrido.
-- Longitud según lo que el tema necesite: ~70-200 palabras entre TODOS los bloques. Si
-  el tema es un método, una comparación o un paso a paso, usa MÍNIMO ~120 palabras: la
+- Longitud según lo que el tema necesite: ~90-210 palabras entre TODOS los bloques. Si
+  el tema es un método, una comparación o un paso a paso, usa MÍNIMO ~140 palabras: la
   gente necesita el ejemplo para entenderlo. Cada
   bloque = UNA idea, sin apurar. El ÚLTIMO bloque cierra con un llamado corto: a seguir
   (ej: 'Sígueme, mañana va otro.') o, si el tema es un FRAUDE, estafa, robo o extorsión y NO
@@ -442,10 +464,16 @@ No uses otros tipos ni omitas claves de estos formatos."""
             ya_salieron = [f"\"{ya}\" ({rep.get('fecha')})"]
             candidatos = [(repetidos.puntaje(data, previos), data, problemas)]
             elegido = None
-            for intento in (2, 3):     # hasta 2 temas más; antes se quedaba con el 1o si el 2o salía igual
+            frescos = [f for f in (_temas_cfg().get("frescos") or [])
+                       if not repetidos.parecido({"title": f, "concepto": ""}, previos)]
+            for intento in (2, 3, 4):  # hasta 3 temas más; el último, de la lista de temas frescos
                 aviso = ("\n\nESTOS TEMAS YA SALIERON: " + "; ".join(ya_salieron) + ". Escribe un "
                          "guion de un tema CLARAMENTE distinto: otro concepto, no el mismo con otras "
                          "palabras, otro ejemplo u otro formato.")
+                if intento >= 3 and frescos:
+                    aviso += ("\nElige UNO de estos temas que NUNCA han salido en la cuenta (el que "
+                              "mejor encaje con el pilar de hoy) y hazlo con datos verificables:\n- "
+                              + "\n- ".join(frescos))
                 try:
                     d2 = _generar(prompt + aviso)
                 except Exception as e:
