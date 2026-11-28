@@ -128,6 +128,8 @@ Te doy 2 cuadros del MISMO clip. Marca "rechazar": true si en CUALQUIERA se ve:
 - cigarros, alcohol (botellas, latas de cerveza, gente brindando o tomando) o anuncios y
   marcas de tabaco, alcohol o apuestas, aunque estén al fondo (ej. un letrero de Marlboro);
 - gente con la cara tapada (pasamontañas, capucha y cubrebocas negro): parece un asalto;
+- pantallas verdes de edición (chroma key: pantalla o fondo verde liso, a veces con marcas de
+  seguimiento o cruces): es material para editar, no una escena terminada.
 - gente sin camisa o con el torso descubierto, en ropa interior, traje de baño, bata o ropa
   de dormir (camisón, pijama), o acostada en la cama con poca ropa: no va con una cuenta de
   finanzas;

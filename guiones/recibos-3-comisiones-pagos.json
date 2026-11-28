@@ -5,27 +5,27 @@
   "beats": [
     {
       "narration": "Parte 3 de 3 de Paga menos en tus recibos. En las tiendas de conveniencia, pagar un servicio casi siempre tiene comisión. Por el recibo de luz, en algunas tiendas se cobran alrededor de 10 pesos.",
-      "scene": "store cashier counter",
-      "scene2": "woman paying at store counter"
+      "scene": "pexels:13736705",
+      "scene2": "pexels:8657621"
     },
     {
       "narration": "La CFE te deja pagar la luz sin costo en su app oficial, CFE Contigo, y varios bancos te dejan pagarla desde su app sin comisión.",
-      "scene": "woman paying with phone app",
+      "scene": "woman using banking app at home",
       "scene2": "pexels:4076741"
     },
     {
       "narration": "Haz lo mismo con el agua, el teléfono o el internet: busca si tu compañía tiene app o página para pagar, o si tu banco lo trae en pago de servicios.",
       "scene": "pexels:5212611",
-      "scene2": "smartphone banking screen"
+      "scene2": "pexels:6613678"
     },
     {
       "narration": "Y si puedes, programa el pago automático desde la app oficial: así no se te pasa la fecha ni pagas recargos por atraso.",
-      "scene": "woman checking phone calendar",
-      "scene2": "relaxed woman on sofa"
+      "scene": "man checking phone on sofa",
+      "scene2": "relaxed woman reading at home"
     },
     {
       "narration": "La tienda déjala para emergencias, y siempre guarda tu ticket. Con esto cierra la serie: revisa tu tarifa de luz, paga el gas a precio justo y deja de pagar comisiones. Guárdala.",
-      "scene": "woman putting receipt in purse",
+      "scene": "woman holding shopping receipt",
       "scene2": "happy family at home"
     }
   ],
