@@ -10,7 +10,7 @@
     },
     {
       "narration": "La CFE te deja pagar la luz sin costo en su app oficial, CFE Contigo, y varios bancos te dejan pagarla desde su app sin comisión.",
-      "scene": "woman using banking app at home",
+      "scene": "pexels:7546660",
       "scene2": "pexels:4076741"
     },
     {
@@ -20,13 +20,13 @@
     },
     {
       "narration": "Y si puedes, programa el pago automático desde la app oficial: así no se te pasa la fecha ni pagas recargos por atraso.",
-      "scene": "man checking phone on sofa",
-      "scene2": "relaxed woman reading at home"
+      "scene": "pexels:10374889",
+      "scene2": "pexels:7026716"
     },
     {
       "narration": "La tienda déjala para emergencias, y siempre guarda tu ticket. Con esto cierra la serie: revisa tu tarifa de luz, paga el gas a precio justo y deja de pagar comisiones. Guárdala.",
-      "scene": "woman holding shopping receipt",
-      "scene2": "happy family at home"
+      "scene": "pexels:13433110",
+      "scene2": "pexels:7492157"
     }
   ],
   "cards": [
@@ -53,5 +53,6 @@
     "nombre": "Paga menos en tus recibos",
     "total": "3",
     "parte": "3"
-  }
+  },
+  "musica": "bg7.mp3"
 }

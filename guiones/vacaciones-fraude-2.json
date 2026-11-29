@@ -5,18 +5,18 @@
   "beats": [
     {
       "narration": "Parte 2 de 2 de Vacaciones sin fraude. Las agencias fantasma anuncian paquetes baratísimos en redes, cobran y desaparecen. Antes de pagar, búscala en el Buró Comercial de Profeco: ahí ves si tiene quejas y si las resuelve.",
-      "scene": "beach resort pool vacation",
-      "scene2": "woman searching on laptop"
+      "scene": "pexels:17892052",
+      "scene2": "pexels:12908869"
     },
     {
       "narration": "Revisa también que tenga un domicilio real, que esté en el Registro Nacional de Turismo, y que te dé contrato y comprobante de pago. Si solo acepta transferencia o depósito en efectivo, mala señal.",
-      "scene": "tourists with luggage at hotel",
-      "scene2": "signing contract at desk"
+      "scene": "pixabay:2338",
+      "scene2": "pexels:7154240"
     },
     {
       "narration": "Con los boletos de autobús pasa igual: las líneas serias no venden por perfiles de Facebook, Instagram ni WhatsApp. Cómpralos en la página oficial o en la taquilla, y escribe tú la dirección; no entres desde un anuncio.",
-      "scene": "bus terminal passengers",
-      "scene2": "hand typing on smartphone"
+      "scene": "pexels:7253210",
+      "scene2": "pexels:15689201"
     },
     {
       "narration": "Y paga con tarjeta de crédito: Profeco lo recomienda porque así es más fácil reclamar si no te dan el servicio. Con un depósito o una transferencia a un desconocido, recuperar tu dinero es mucho más difícil.",
@@ -55,5 +55,6 @@
     "parte": "2"
   },
   "dialogo": true,
-  "tema_fraude": true
+  "tema_fraude": true,
+  "musica": "bg7.mp3"
 }

@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 3 de 5 de Que enero no te agarre. En diciembre y en enero mucha gente empeña para cubrir gastos. Te puede sacar de un apuro, pero también puedes perder lo que dejaste.",
-      "scene": "pawn shop counter",
-      "scene2": "woman holding smartphone worried"
+      "scene": "pexels:8657611",
+      "scene2": "pexels:6000606"
     },
     {
       "narration": "Primero, revisa que la casa de empeño esté en el Registro Público de Casas de Empeño de Profeco, y que su registro esté vigente. Si no aparece, no dejes nada.",
-      "scene": "man checking website on phone",
-      "scene2": "store front shop"
+      "scene": "pexels:5075221",
+      "scene2": "pexels:35040231"
     },
     {
       "narration": "Compara en al menos tres casas cuánto te prestan y el CAT, que es lo que de verdad te cuesta el préstamo al año. Tiene que estar a la vista: en el contrato, en sus anuncios o en su página.",
-      "scene": "comparing prices notebook",
-      "scene2": "jewelry on counter"
+      "scene": "pixabay:1028",
+      "scene2": "pexels:8657611"
     },
     {
       "narration": "Lee en el contrato el plazo, cuánto cuesta cada refrendo, las comisiones y qué pasa si te atrasas. Mucha gente pierde su prenda por no pagar el refrendo a tiempo.",
-      "scene": "reading contract closely",
-      "scene2": "calendar on wall"
+      "scene": "pexels:8731516",
+      "scene2": "pexels:8657611"
     },
     {
       "narration": "Guarda todos tus comprobantes de pago y de refrendo. Si tienes un problema, la queja va con Profeco. Mañana, la parte 4: los pagos de enero que te llegan todos juntos.",
-      "scene": "receipts in hand",
-      "scene2": "woman filing documents"
+      "scene": "pexels:7710751",
+      "scene2": "pexels:8135783"
     }
   ],
   "cards": [
@@ -54,5 +54,6 @@
     "total": "5",
     "parte": "3"
   },
-  "dialogo": true
+  "dialogo": true,
+  "musica": "bg5.mp3"
 }

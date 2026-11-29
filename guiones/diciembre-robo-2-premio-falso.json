@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 2 de 3 de Que no te roben en diciembre. Te llega por llamada, por WhatsApp o en redes: ganaste un sorteo, una rifa o un bono, aunque nunca participaste.",
-      "scene": "woman surprised reading phone",
-      "scene2": "smartphone notification message"
+      "scene": "pexels:4883833",
+      "scene2": "pexels:4883833"
     },
     {
       "narration": "Luego viene el cobro: para liberar el premio tienes que pagar el envío, unos impuestos o una cuota. Pagas, y el premio nunca llega.",
-      "scene": "man paying on phone",
-      "scene2": "empty delivery box"
+      "scene": "pexels:6353330",
+      "scene2": "pexels:6994935"
     },
     {
       "narration": "A veces usan el nombre de un banco, de una tienda o hasta del gobierno, con logos copiados. La CONDUSEF ya alertó de anuncios falsos que dicen que el gobierno avala un bono de los bancos.",
-      "scene": "fake website on laptop",
-      "scene2": "man scrolling social media"
+      "scene": "pexels:4883833",
+      "scene2": "pexels:4883833"
     },
     {
       "narration": "La regla de la CONDUSEF: no respondas a llamadas o mensajes que dicen que ganaste un premio, un viaje o un sorteo, y no des tus datos. Ningún premio de verdad te pide pagar por adelantado.",
-      "scene": "woman deleting message",
-      "scene2": "hand blocking phone call"
+      "scene": "pexels:7709313",
+      "scene2": "pexels:7119842"
     },
     {
       "narration": "Si ya pagaste, guarda los comprobantes y denúncialo con la policía cibernética. Mañana, la última parte: el trabajo fácil que te puede meter en un delito.",
-      "scene": "receipts and phone on table",
-      "scene2": "woman filing report office"
+      "scene": "pexels:7247863",
+      "scene2": "pexels:8298301"
     }
   ],
   "cards": [
@@ -55,5 +55,6 @@
     "parte": "2"
   },
   "dialogo": true,
-  "tema_fraude": true
+  "tema_fraude": true,
+  "musica": "bg8.mp3"
 }

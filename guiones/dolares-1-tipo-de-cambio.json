@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 1 de 2 de Dólares de diciembre. Lo que de verdad le llega a tu familia depende de dos cosas: la comisión por enviar y el tipo de cambio que aplican. Una comisión baja con un tipo de cambio malo te sale más cara.",
-      "scene": "family receiving money transfer",
-      "scene2": "woman counting budget at table"
+      "scene": "pexels:6994973",
+      "scene2": "pexels:6994973"
     },
     {
       "narration": "En un comparativo de Profeco, el mismo envío de 350 dólares desde Chicago entregaba más de 400 pesos de diferencia entre la mejor y la peor opción.",
-      "scene": "man using laptop comparing",
-      "scene2": "smartphone money app"
+      "scene": "pexels:7125835",
+      "scene2": "pexels:34987255"
     },
     {
       "narration": "Antes de enviar, compara en la calculadora Quién es Quién en el Envío de Dinero, de Profeco: pones cuánto mandas y desde qué ciudad, y te dice cuántos pesos llegan con cada empresa.",
-      "scene": "woman typing on laptop",
-      "scene2": "calculator on desk"
+      "scene": "pexels:8873184",
+      "scene2": "pexels:6994973"
     },
     {
       "narration": "Pide siempre el recibo antes de pagar: debe decir cuánto envías, el tipo de cambio, la comisión y cuánto se recibe en México. Y la CONDUSEF recomienda evitar enviar en fin de semana o días festivos.",
-      "scene": "receipt at counter",
-      "scene2": "calendar weekend"
+      "scene": "pexels:6540258",
+      "scene2": "pexels:6994973"
     },
     {
       "narration": "Si puedes, recíbelo en una cuenta en lugar de cargar efectivo en diciembre. Mañana, la parte 2: el impuesto de Estados Unidos que tu familiar puede evitar, legalmente.",
-      "scene": "woman using banking app",
-      "scene2": "family hugging at home"
+      "scene": "pexels:13736547",
+      "scene2": "pexels:9479134"
     }
   ],
   "cards": [
@@ -53,5 +53,6 @@
     "nombre": "Dólares de diciembre",
     "total": "2",
     "parte": "1"
-  }
+  },
+  "musica": "bg5.mp3"
 }

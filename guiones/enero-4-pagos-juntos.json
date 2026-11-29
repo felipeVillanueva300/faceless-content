@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 4 de 5 de Que enero no te agarre. La cuesta de enero no es mala suerte: son pagos que ya sabes que vienen, pero caen todos al mismo tiempo.",
-      "scene": "stressed man paying bills at home",
-      "scene2": "pile of bills on table"
+      "scene": "pexels:6633352",
+      "scene2": "pexels:6633352"
     },
     {
       "narration": "Haz hoy tu lista. El estado de cuenta de la tarjeta con las compras de diciembre. El predial, si tienes casa. El refrendo o la tenencia, si tienes carro. Inscripciones y colegiaturas, si tienes hijos en la escuela.",
-      "scene": "woman writing list at desk",
-      "scene2": "car keys on table"
+      "scene": "pexels:8108611",
+      "scene2": "pexels:6633352"
     },
     {
       "narration": "Algunos de esos pagos te premian si pagas pronto. En 2026, la Ciudad de México dio 8% de descuento por pagar el predial de todo el año en enero, y 5% en febrero. Varios municipios del Estado de México también dieron descuento. Revisa el tuyo.",
-      "scene": "paying bill on smartphone",
-      "scene2": "house exterior neighborhood"
+      "scene": "pexels:7568746",
+      "scene2": "pexels:31965047"
     },
     {
       "narration": "Suma todo y compáralo con lo que apartaste del aguinaldo para enero. Si no alcanza, decide hoy qué se paga primero, en lugar de enterarte cuando ya no hay dinero.",
-      "scene": "calculator and budget notebook",
-      "scene2": "couple reviewing finances"
+      "scene": "pixabay:4952",
+      "scene2": "pexels:7477057"
     },
     {
       "narration": "Y paga primero lo que te cobra intereses o recargos si te atrasas. Mañana, la última parte: cómo llegar a tu primera quincena de enero sin quedarte en ceros.",
-      "scene": "man using banking app",
-      "scene2": "woman relieved at home"
+      "scene": "pexels:5756612",
+      "scene2": "pexels:9039059"
     }
   ],
   "cards": [
@@ -53,5 +53,6 @@
     "nombre": "Que enero no te agarre",
     "total": "5",
     "parte": "4"
-  }
+  },
+  "musica": "bg8.mp3"
 }

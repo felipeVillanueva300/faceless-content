@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 1 de 3 de Que no te roben en diciembre. Empieza con un \"adivina quién soy\", y tú solito le das un nombre. Con eso, el estafador ya es tu sobrino, tu primo o tu compadre que viene de visita.",
-      "scene": "older woman answering phone",
-      "scene2": "worried man on phone call"
+      "scene": "pexels:6414097",
+      "scene2": "pexels:6931573"
     },
     {
       "narration": "Luego llega la emergencia: que lo detuvieron, que le retuvieron los regalos, que necesita dinero para salir. Y te pide que deposites ya, sin decirle a nadie.",
-      "scene": "airport arrivals hall",
-      "scene2": "woman stressed holding phone"
+      "scene": "pixabay:3593",
+      "scene2": "pexels:6670766"
     },
     {
       "narration": "La regla: no adivines nombres, y cuelga. Llama tú a tu familiar a su número de siempre, o pregúntale a alguien más de la familia. Nunca deposites por una llamada así.",
-      "scene": "woman hanging up phone",
-      "scene2": "family talking at home"
+      "scene": "pexels:8717405",
+      "scene2": "pexels:8122968"
     },
     {
       "narration": "Lo mismo si te dicen que tienen a alguien de tu familia: muchas veces es solo una llamada para asustarte. Cuelga, ubica a tu familiar por otro medio y no des ningún dato.",
-      "scene": "man calling family member",
-      "scene2": "close up hand holding phone"
+      "scene": "pexels:4437373",
+      "scene2": "pexels:8946986"
     },
     {
       "narration": "Denúncialo al cero, ocho, nueve, que es anónimo, o al 911 si hay una emergencia. Mañana, la parte 2: el premio que te piden pagar para poder recibirlo.",
-      "scene": "woman dialing phone",
-      "scene2": "family together living room"
+      "scene": "pexels:17388765",
+      "scene2": "pexels:8051377"
     }
   ],
   "cards": [
@@ -55,5 +55,6 @@
     "parte": "1"
   },
   "dialogo": true,
-  "tema_fraude": true
+  "tema_fraude": true,
+  "musica": "bg7.mp3"
 }

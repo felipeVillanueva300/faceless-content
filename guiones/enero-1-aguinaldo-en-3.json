@@ -5,28 +5,28 @@
   "beats": [
     {
       "narration": "Parte 1 de 5 de Que enero no te agarre. El error es gastar el aguinaldo como si fuera dinero extra, cuando enero llega con pagos que ya sabes que vienen.",
-      "scene": "woman counting budget at kitchen table",
-      "scene2": "man looking at bank app"
+      "scene": "pexels:7710747",
+      "scene2": "pexels:7710747"
     },
     {
       "narration": "Antes de gastar, pártelo en tres. Primero, lo que debes y te cobra intereses: la tarjeta, un préstamo, un empeño. Cada peso que abonas ahí deja de generarte intereses.",
-      "scene": "credit card bill on table",
-      "scene2": "calculator and notebook"
+      "scene": "pexels:6406039",
+      "scene2": "pexels:7710753"
     },
     {
       "narration": "Segundo, enero: el predial, la inscripción de la escuela, el refrendo del carro y la comida hasta tu primera quincena. Pásalo hoy a otra cuenta para no tocarlo.",
-      "scene": "school supplies and documents",
-      "scene2": "mobile banking transfer"
+      "scene": "pexels:6176555",
+      "scene2": "pexels:4872944"
     },
     {
       "narration": "Y tercero, lo que sobre, para disfrutar: regalos, cena y salidas, con un tope que no se mueve. Por ejemplo: si te dieron 8 mil, 3 mil a deudas, 3 mil para enero y 2 mil para las fiestas.",
-      "scene": "family christmas dinner",
-      "scene2": "wrapping gifts at home"
+      "scene": "pexels:7710747",
+      "scene2": "pexels:7710747"
     },
     {
       "narration": "Si te piden prestado o te invitan a una tanda, que salga de la parte de las fiestas, nunca de la de enero. Mañana, la parte 2: cómo dar regalos sin empezar el año endeudado.",
-      "scene": "friends talking at table",
-      "scene2": "woman writing in planner"
+      "scene": "pexels:13324075",
+      "scene2": "pexels:5974570"
     }
   ],
   "cards": [
@@ -53,5 +53,6 @@
     "nombre": "Que enero no te agarre",
     "total": "5",
     "parte": "1"
-  }
+  },
+  "musica": "bg8.mp3"
 }

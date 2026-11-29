@@ -5,28 +5,26 @@
   "beats": [
     {
       "narration": "Primero, pasa todo al celular nuevo o haz un respaldo: fotos, contactos y chats. Y abre las apps de tu banco en el nuevo antes de borrar el viejo, para no quedarte sin acceso.",
-      "scene": "woman holding two smartphones",
-      "scene2": "phone data transfer"
+      "scene": "pexels:9558737",
+      "scene2": "pexels:8947128"
     },
     {
       "narration": "Si es iPhone: entra a Configuración, toca tu nombre y Cerrar sesión; así se desactiva Buscar mi iPhone. Luego, en General, Transferir o restablecer, toca Borrar contenido y configuración. Ahí también se borran las tarjetas que tenías guardadas para pagar con el celular.",
-      "scene": "iphone settings screen",
-      "scene2": "hand holding smartphone close up"
+      "scene": "pexels:4631131"
     },
     {
       "narration": "Si es Android: primero quita tu cuenta de Google en Ajustes, en Cuentas, y luego restablece los datos de fábrica. Si no quitas la cuenta, quien lo reciba no lo va a poder usar sin tu contraseña.",
-      "scene": "android phone in hand",
-      "scene2": "man using smartphone at desk"
+      "scene": "pexels:12893564"
     },
     {
       "narration": "Saca tu chip y la memoria micro SD, porque el restablecimiento no borra lo que hay en esa memoria.",
-      "scene": "sim card tray phone",
+      "scene": "removing sim card from smartphone",
       "scene2": "memory card close up"
     },
     {
       "narration": "Y ya con el celular nuevo, anota su IMEI marcando asterisco, gato, cero, seis, gato. Si te lo roban, con ese número lo puedes bloquear. Guarda este video para cuando estrenes.",
-      "scene": "new smartphone unboxing",
-      "scene2": "woman writing in notebook"
+      "scene": "pexels:7191514",
+      "scene2": "pexels:6245720"
     }
   ],
   "cards": [
@@ -49,5 +47,5 @@
   "broll_keywords": "smartphone in hand",
   "categoria": "tecnologia",
   "formato": "Configuración explicada (paso a paso)",
-  "musica": "bg8.mp3"
+  "musica": "bg7.mp3"
 }
