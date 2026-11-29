@@ -2,7 +2,9 @@ import os
 import datetime
 
 COOLDOWN_DIAS = 5
-TECH_CADA_DIAS = 3   
+TECH_CADA_DIAS = 2   # nov 2026: Felipe pide más tecnología (antes 3)
+_TECH_SIN_FRAUDE = True  # el día de tecnología no lo ocupa el pilar de fraudes (ya sale en series)
+#   
 
 # --------------------------------------------------------------------------
 # Pilares (categorias base). El dia que NO es de temporada, se usa esto.
@@ -384,7 +386,7 @@ def _sin_genericas(frase: str) -> str:
 def _pesos_pilares() -> dict:
     """{'tramites': 2, ...} desde la variable PESOS_PILARES ('id=n;id=n'). Default: los pilares
     que mejor funcionaron en nov 2026. PESOS_PILARES=0 o vacío explícito ('-') = todos iguales."""
-    crudo = os.environ.get("PESOS_PILARES", "tramites=3").strip()
+    crudo = os.environ.get("PESOS_PILARES", "tramites=3;tecnologia=2").strip()
     out = {}
     if crudo in ("", "-", "0"):
         return out
@@ -455,7 +457,8 @@ def plan_del_dia(today=None, offset=0):
     disponibles = [p for p in PILARES if p["id"] not in recientes_pilares] or PILARES
 
     if not any(pid in tech_ids for pid in recientes_tech):
-        tech_disp = [p for p in disponibles if p["id"] in tech_ids]
+        tech_disp = [p for p in disponibles if p["id"] in tech_ids
+                     and not (_TECH_SIN_FRAUDE and p["id"] == "fraudes")]
         if tech_disp:
             disponibles = tech_disp
 

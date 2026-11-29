@@ -1,0 +1,53 @@
+{
+  "_como_usar": "Guion FIJO suelto (tecnología). Verificado el 28 nov 2026. Apple (soporte 'Qué hacer antes de vender, regalar o canjear un iPhone'): Configuración > tu nombre > Cerrar sesión (desactiva Buscar y el Bloqueo de activación); General > Transferir o restablecer > Borrar contenido y configuración (borra también las tarjetas de Apple Pay; lo de iCloud no se borra). Android/Google: quitar la cuenta de Google antes de restablecer; si no, quien lo reciba no puede usarlo sin la contraseña (protección del dispositivo); el restablecimiento no borra la tarjeta SD. CONDUSEF: tener anotado el IMEI (*#06#) para bloquear el equipo si te lo roban. rehacer_id: guiones/celular-viejo-antes-de-vender.json",
+  "hook": "Si este diciembre estrenas celular y vas a vender o regalar el viejo, haz esto antes. Si no, se pueden ir con él tus fotos, tus chats y la entrada a tus apps del banco.",
+  "hook_card": "ANTES DE VENDER TU CELULAR",
+  "beats": [
+    {
+      "narration": "Primero, pasa todo al celular nuevo o haz un respaldo: fotos, contactos y chats. Y abre las apps de tu banco en el nuevo antes de borrar el viejo, para no quedarte sin acceso.",
+      "scene": "woman holding two smartphones",
+      "scene2": "phone data transfer"
+    },
+    {
+      "narration": "Si es iPhone: entra a Configuración, toca tu nombre y Cerrar sesión; así se desactiva Buscar mi iPhone. Luego, en General, Transferir o restablecer, toca Borrar contenido y configuración. Ahí también se borran las tarjetas que tenías guardadas para pagar con el celular.",
+      "scene": "iphone settings screen",
+      "scene2": "hand holding smartphone close up"
+    },
+    {
+      "narration": "Si es Android: primero quita tu cuenta de Google en Ajustes, en Cuentas, y luego restablece los datos de fábrica. Si no quitas la cuenta, quien lo reciba no lo va a poder usar sin tu contraseña.",
+      "scene": "android phone in hand",
+      "scene2": "man using smartphone at desk"
+    },
+    {
+      "narration": "Saca tu chip y la memoria micro SD, porque el restablecimiento no borra lo que hay en esa memoria.",
+      "scene": "sim card tray phone",
+      "scene2": "memory card close up"
+    },
+    {
+      "narration": "Y ya con el celular nuevo, anota su IMEI marcando asterisco, gato, cero, seis, gato. Si te lo roban, con ese número lo puedes bloquear. Guarda este video para cuando estrenes.",
+      "scene": "new smartphone unboxing",
+      "scene2": "woman writing in notebook"
+    }
+  ],
+  "cards": [
+    {
+      "big": "CIERRA SESIÓN Y BORRA",
+      "small": "tu cuenta de Apple o de Google, antes de borrar",
+      "beat": 2
+    },
+    {
+      "big": "*#06#",
+      "small": "anota el IMEI de tu celular nuevo",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Antes de vender o regalar tu celular viejo, haz esto",
+  "caption": "Cómo borrar tu celular antes de venderlo o regalarlo (iPhone y Android)\n\n📲 Primero respalda fotos, contactos y chats, y abre las apps de tu banco en el celular nuevo.\n🍎 iPhone: Configuración > tu nombre > Cerrar sesión. Luego General > Transferir o restablecer > Borrar contenido y configuración.\n🤖 Android: quita tu cuenta de Google en Ajustes > Cuentas y luego restablece de fábrica. Si no, quien lo reciba no lo podrá usar.\n💾 Saca el chip y la memoria micro SD: el restablecimiento no la borra.\n🔢 Anota el IMEI del nuevo marcando *#06#: sirve para bloquearlo si te lo roban.\n\n¿Vas a estrenar celular en diciembre? 👇\n\n#finanzaspersonales #dineromexico #celular #tecnologia #seguridaddigital",
+  "concepto": "borrar el celular antes de venderlo",
+  "topic": "celular-viejo-borrar-antes-de-vender-imei",
+  "broll_keywords": "smartphone in hand",
+  "categoria": "tecnologia",
+  "formato": "Configuración explicada (paso a paso)",
+  "musica": "bg8.mp3"
+}
