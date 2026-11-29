@@ -34,7 +34,7 @@
           "formato": "howto",
           "guion": "guiones/recibos-3-comisiones-pagos.json",
           "titulo": "La comisión que pagas cada vez que pagas en la tienda",
-          "id_listo": "daily-20261128-215423"
+          "id_listo": "daily-20261129-010658"
         }
       ],
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
@@ -54,7 +54,7 @@
           "formato": "howto",
           "guion": "guiones/enero-1-aguinaldo-en-3.json",
           "titulo": "Así se te va el aguinaldo en 15 días (y cómo evitarlo)",
-          "id_listo": "daily-20261128-210019"
+          "id_listo": "daily-20261129-011042"
         },
         {
           "concepto": "presupuesto de regalos",
@@ -72,7 +72,7 @@
           "formato": "howto",
           "guion": "guiones/enero-3-empeno.json",
           "titulo": "Lo que debes revisar antes de empeñar algo",
-          "id_listo": "daily-20261128-211019"
+          "id_listo": "daily-20261129-011446"
         },
         {
           "concepto": "pagos de la cuesta de enero",
@@ -81,7 +81,7 @@
           "formato": "howto",
           "guion": "guiones/enero-4-pagos-juntos.json",
           "titulo": "Los pagos de enero que te llegan todos juntos",
-          "id_listo": "daily-20261128-211813"
+          "id_listo": "daily-20261129-011937"
         },
         {
           "concepto": "llegar a la primera quincena de enero",
@@ -119,7 +119,7 @@
           "formato": "howto",
           "guion": "guiones/vacaciones-fraude-2.json",
           "titulo": "El paquete «todo incluido» y los boletos de autobús falsos",
-          "id_listo": "daily-20261128-214308"
+          "id_listo": "daily-20261129-010012"
         }
       ],
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
@@ -140,7 +140,7 @@
           "formato": "comparativa",
           "guion": "guiones/dolares-1-tipo-de-cambio.json",
           "titulo": "Cómo hacer que te llegue más dinero de Estados Unidos",
-          "id_listo": "daily-20261128-212114"
+          "id_listo": "daily-20261129-010415"
         },
         {
           "concepto": "impuesto de 1% a remesas en Estados Unidos",
@@ -149,7 +149,7 @@
           "formato": "dato",
           "guion": "guiones/dolares-2-impuesto-1.json",
           "titulo": "El impuesto de 1% a los envíos de dinero y cómo evitarlo",
-          "id_listo": "daily-20261128-215304"
+          "id_listo": "daily-20261129-010825"
         }
       ]
     },
@@ -169,7 +169,7 @@
           "formato": "historia",
           "guion": "guiones/diciembre-robo-1-pariente.json",
           "titulo": "La llamada del «pariente que viene de visita»",
-          "id_listo": "daily-20261128-213137"
+          "id_listo": "daily-20261129-011249"
         },
         {
           "concepto": "rifas y premios falsos",
@@ -178,7 +178,7 @@
           "formato": "historia",
           "guion": "guiones/diciembre-robo-2-premio-falso.json",
           "titulo": "El premio que te piden pagar para recibirlo",
-          "id_listo": "daily-20261128-213724"
+          "id_listo": "daily-20261129-011730"
         },
         {
           "concepto": "cuentas mula",
