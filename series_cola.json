@@ -2,30 +2,39 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Vacaciones sin fraude",
-      "tema": "cómo no caer en fraudes al rentar casa, comprar paquetes o boletos para las vacaciones de diciembre",
-      "total": 2,
+      "nombre": "Paga menos en tus recibos",
+      "tema": "cómo dejar de pagar de más en la luz, el gas y al pagar tus servicios",
+      "total": 3,
       "siguiente": 0,
       "no_antes_de": "2026-11-29",
       "no_despues_de": "2026-11-30",
       "episodios": [
         {
-          "concepto": "rentas vacacionales falsas",
-          "subtema": "casa de playa que no existe: anticipo por transferencia; pagar solo dentro de la app; contrato y tarjeta de crédito",
+          "concepto": "recibo de luz y tarifa DAC",
+          "subtema": "tu recibo de luz de la CFE: dónde ver cuántos kWh gastas y por qué, si tu consumo promedio de los últimos 12 meses pasa el límite de alto consumo de tu zona, te cambian a la tarifa DAC, que es mucho más cara; qué aparatos gastan más; sin inventar precios ni límites exactos",
           "anterior": "",
-          "formato": "historia",
-          "guion": "guiones/vacaciones-fraude-1.json",
-          "titulo": "La casa de playa que no existe",
-          "id_listo": "daily-20261128-213058"
+          "formato": "dato",
+          "guion": "guiones/recibos-1-tarifa-dac.json",
+          "titulo": "La tarifa DAC que dispara tu recibo de luz",
+          "id_listo": "daily-20261128-210308"
         },
         {
-          "concepto": "agencias fantasma y boletos falsos",
-          "subtema": "agencias fantasma (Buró Comercial de Profeco, RNT, contrato) y boletos de autobús falsos en redes",
+          "concepto": "precio máximo del gas LP",
+          "subtema": "el gas LP tiene precio máximo por región que la Comisión Nacional de Energía publica cada semana: cómo consultarlo para tu municipio antes de comprar y qué hacer si te cobran más o te dan kilos o litros incompletos (queja en Profeco); sin dar precios",
+          "anterior": "Partes 1-3: recibo de luz y tarifa DAC, plan de internet, plan o prepago de celular",
+          "formato": "howto",
+          "guion": "guiones/recibos-2-gas-lp.json",
+          "titulo": "El gas tiene precio máximo (y te deben dar los kilos completos)",
+          "id_listo": "daily-20261128-215009"
+        },
+        {
+          "concepto": "comisiones por pagar servicios",
+          "subtema": "pagar luz, agua o teléfono en una tienda o en un pagaservicios casi siempre cobra comisión por cada pago; desde la app de tu banco o la página del proveedor suele no tener costo; revisa el ticket y el estado de cuenta; sin inventar montos de comisiones",
           "anterior": "",
           "formato": "howto",
-          "guion": "guiones/vacaciones-fraude-2.json",
-          "titulo": "El paquete «todo incluido» y los boletos de autobús falsos",
-          "id_listo": "daily-20261128-214308"
+          "guion": "guiones/recibos-3-comisiones-pagos.json",
+          "titulo": "La comisión que pagas cada vez que pagas en la tienda",
+          "id_listo": "daily-20261128-215423"
         }
       ],
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
@@ -87,39 +96,30 @@
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
     },
     {
-      "nombre": "Paga menos en tus recibos",
-      "tema": "cómo dejar de pagar de más en la luz, el gas y al pagar tus servicios",
-      "total": 3,
+      "nombre": "Vacaciones sin fraude",
+      "tema": "cómo no caer en fraudes al rentar casa, comprar paquetes o boletos para las vacaciones de diciembre",
+      "total": 2,
       "siguiente": 0,
-      "no_antes_de": "2026-12-06",
-      "no_despues_de": "2026-12-10",
+      "no_antes_de": "2026-12-07",
+      "no_despues_de": "2026-12-08",
       "episodios": [
         {
-          "concepto": "recibo de luz y tarifa DAC",
-          "subtema": "tu recibo de luz de la CFE: dónde ver cuántos kWh gastas y por qué, si tu consumo promedio de los últimos 12 meses pasa el límite de alto consumo de tu zona, te cambian a la tarifa DAC, que es mucho más cara; qué aparatos gastan más; sin inventar precios ni límites exactos",
+          "concepto": "rentas vacacionales falsas",
+          "subtema": "casa de playa que no existe: anticipo por transferencia; pagar solo dentro de la app; contrato y tarjeta de crédito",
           "anterior": "",
-          "formato": "dato",
-          "guion": "guiones/recibos-1-tarifa-dac.json",
-          "titulo": "La tarifa DAC que dispara tu recibo de luz",
-          "id_listo": "daily-20261128-210308"
+          "formato": "historia",
+          "guion": "guiones/vacaciones-fraude-1.json",
+          "titulo": "La casa de playa que no existe",
+          "id_listo": "daily-20261128-213058"
         },
         {
-          "concepto": "precio máximo del gas LP",
-          "subtema": "el gas LP tiene precio máximo por región que la Comisión Nacional de Energía publica cada semana: cómo consultarlo para tu municipio antes de comprar y qué hacer si te cobran más o te dan kilos o litros incompletos (queja en Profeco); sin dar precios",
-          "anterior": "Partes 1-3: recibo de luz y tarifa DAC, plan de internet, plan o prepago de celular",
-          "formato": "howto",
-          "guion": "guiones/recibos-2-gas-lp.json",
-          "titulo": "El gas tiene precio máximo (y te deben dar los kilos completos)",
-          "id_listo": "daily-20261128-215009"
-        },
-        {
-          "concepto": "comisiones por pagar servicios",
-          "subtema": "pagar luz, agua o teléfono en una tienda o en un pagaservicios casi siempre cobra comisión por cada pago; desde la app de tu banco o la página del proveedor suele no tener costo; revisa el ticket y el estado de cuenta; sin inventar montos de comisiones",
+          "concepto": "agencias fantasma y boletos falsos",
+          "subtema": "agencias fantasma (Buró Comercial de Profeco, RNT, contrato) y boletos de autobús falsos en redes",
           "anterior": "",
           "formato": "howto",
-          "guion": "guiones/recibos-3-comisiones-pagos.json",
-          "titulo": "La comisión que pagas cada vez que pagas en la tienda",
-          "id_listo": "daily-20261128-215423"
+          "guion": "guiones/vacaciones-fraude-2.json",
+          "titulo": "El paquete «todo incluido» y los boletos de autobús falsos",
+          "id_listo": "daily-20261128-214308"
         }
       ],
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
