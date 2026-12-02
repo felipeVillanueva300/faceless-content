@@ -1,35 +1,53 @@
 {
-  "nombre": "Paga menos en tus recibos",
-  "tema": "cómo dejar de pagar de más en la luz, el gas y al pagar tus servicios",
-  "total": 3,
-  "siguiente": 3,
+  "nombre": "Que enero no te agarre",
+  "tema": "diciembre sin cruda financiera: aguinaldo, regalos y cuesta de enero",
+  "total": 5,
+  "siguiente": 1,
   "episodios": [
     {
-      "concepto": "recibo de luz y tarifa DAC",
-      "subtema": "tu recibo de luz de la CFE: dónde ver cuántos kWh gastas y por qué, si tu consumo promedio de los últimos 12 meses pasa el límite de alto consumo de tu zona, te cambian a la tarifa DAC, que es mucho más cara; qué aparatos gastan más; sin inventar precios ni límites exactos",
-      "anterior": "",
-      "formato": "dato",
-      "guion": "guiones/recibos-1-tarifa-dac.json",
-      "titulo": "La tarifa DAC que dispara tu recibo de luz",
-      "id_listo": "daily-20261128-210308"
-    },
-    {
-      "concepto": "precio máximo del gas LP",
-      "subtema": "el gas LP tiene precio máximo por región que la Comisión Nacional de Energía publica cada semana: cómo consultarlo para tu municipio antes de comprar y qué hacer si te cobran más o te dan kilos o litros incompletos (queja en Profeco); sin dar precios",
-      "anterior": "Partes 1-3: recibo de luz y tarifa DAC, plan de internet, plan o prepago de celular",
-      "formato": "howto",
-      "guion": "guiones/recibos-2-gas-lp.json",
-      "titulo": "El gas tiene precio máximo (y te deben dar los kilos completos)",
-      "id_listo": "daily-20261128-215009"
-    },
-    {
-      "concepto": "comisiones por pagar servicios",
-      "subtema": "pagar luz, agua o teléfono en una tienda o en un pagaservicios casi siempre cobra comisión por cada pago; desde la app de tu banco o la página del proveedor suele no tener costo; revisa el ticket y el estado de cuenta; sin inventar montos de comisiones",
+      "concepto": "plan para el aguinaldo",
+      "subtema": "repartir el aguinaldo en tres partes: deudas con intereses, pagos de enero y fiestas con tope",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/recibos-3-comisiones-pagos.json",
-      "titulo": "La comisión que pagas cada vez que pagas en la tienda",
-      "id_listo": "daily-20261129-010658"
+      "guion": "guiones/enero-1-aguinaldo-en-3.json",
+      "titulo": "Así se te va el aguinaldo en 15 días (y cómo evitarlo)",
+      "id_listo": "daily-20261129-011042"
+    },
+    {
+      "concepto": "presupuesto de regalos",
+      "subtema": "lista con tope por persona, intercambio con monto fijo, Reyes del 6 de enero, tarjeta solo si se liquida",
+      "anterior": "",
+      "formato": "howto",
+      "guion": "guiones/enero-2-regalos-con-tope.json",
+      "titulo": "Regalos sin empezar enero endeudado",
+      "id_listo": "daily-20261128-210509"
+    },
+    {
+      "concepto": "empeñar en diciembre",
+      "subtema": "Registro Público de Casas de Empeño, comparar CAT en 3 casas, refrendo y plazos",
+      "anterior": "",
+      "formato": "howto",
+      "guion": "guiones/enero-3-empeno.json",
+      "titulo": "Lo que debes revisar antes de empeñar algo",
+      "id_listo": "daily-20261129-011446"
+    },
+    {
+      "concepto": "pagos de la cuesta de enero",
+      "subtema": "lista de pagos que llegan juntos y descuento del predial por pago anual en enero",
+      "anterior": "",
+      "formato": "howto",
+      "guion": "guiones/enero-4-pagos-juntos.json",
+      "titulo": "Los pagos de enero que te llegan todos juntos",
+      "id_listo": "daily-20261129-011937"
+    },
+    {
+      "concepto": "llegar a la primera quincena de enero",
+      "subtema": "contar los días entre el último pago de diciembre y el primero de enero y apartar lo básico",
+      "anterior": "",
+      "formato": "howto",
+      "guion": "guiones/enero-5-llegar-a-la-quincena.json",
+      "titulo": "Cómo llegar a tu primera quincena de enero sin quedarte en ceros",
+      "id_listo": "daily-20261128-212507"
     }
   ],
   "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."

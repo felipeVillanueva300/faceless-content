@@ -2,62 +2,6 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Que enero no te agarre",
-      "tema": "diciembre sin cruda financiera: aguinaldo, regalos y cuesta de enero",
-      "total": 5,
-      "siguiente": 0,
-      "no_antes_de": "2026-12-01",
-      "no_despues_de": "2026-12-12",
-      "episodios": [
-        {
-          "concepto": "plan para el aguinaldo",
-          "subtema": "repartir el aguinaldo en tres partes: deudas con intereses, pagos de enero y fiestas con tope",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/enero-1-aguinaldo-en-3.json",
-          "titulo": "Así se te va el aguinaldo en 15 días (y cómo evitarlo)",
-          "id_listo": "daily-20261129-011042"
-        },
-        {
-          "concepto": "presupuesto de regalos",
-          "subtema": "lista con tope por persona, intercambio con monto fijo, Reyes del 6 de enero, tarjeta solo si se liquida",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/enero-2-regalos-con-tope.json",
-          "titulo": "Regalos sin empezar enero endeudado",
-          "id_listo": "daily-20261128-210509"
-        },
-        {
-          "concepto": "empeñar en diciembre",
-          "subtema": "Registro Público de Casas de Empeño, comparar CAT en 3 casas, refrendo y plazos",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/enero-3-empeno.json",
-          "titulo": "Lo que debes revisar antes de empeñar algo",
-          "id_listo": "daily-20261129-011446"
-        },
-        {
-          "concepto": "pagos de la cuesta de enero",
-          "subtema": "lista de pagos que llegan juntos y descuento del predial por pago anual en enero",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/enero-4-pagos-juntos.json",
-          "titulo": "Los pagos de enero que te llegan todos juntos",
-          "id_listo": "daily-20261129-011937"
-        },
-        {
-          "concepto": "llegar a la primera quincena de enero",
-          "subtema": "contar los días entre el último pago de diciembre y el primero de enero y apartar lo básico",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/enero-5-llegar-a-la-quincena.json",
-          "titulo": "Cómo llegar a tu primera quincena de enero sin quedarte en ceros",
-          "id_listo": "daily-20261128-212507"
-        }
-      ],
-      "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
-    },
-    {
       "nombre": "Vacaciones sin fraude",
       "tema": "cómo no caer en fraudes al rentar casa, comprar paquetes o boletos para las vacaciones de diciembre",
       "total": 2,
