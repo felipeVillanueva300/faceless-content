@@ -1,0 +1,58 @@
+{
+  "_como_usar": "Guion FIJO suelto (tecnología, alerta con fecha). Verificado el 4 dic 2026 con el calendario de la CRT (prepago): terminación 8 = 15 dic, terminación 9 = 31 dic 2026; pospago no hace trámite; suspensión dentro de las 72 h posteriores (llamadas, SMS, internet); se reactiva al registrarse; en el portal/app de la compañía con CURP, identificación (INE o pasaporte) y prueba de vida (selfie); folio de confirmación; menores: lo hacen padres o tutores. Solo sirve hasta el 31 dic 2026. rehacer_id: guiones/registro-celular-curp-8-y-9.json",
+  "hook": "Si tu número de celular termina en 8, después del 15 de diciembre te lo pueden suspender. Y si termina en 9, después del 31.",
+  "hook_card": "¿TU NÚMERO TERMINA EN 8?",
+  "beats": [
+    {
+      "narration": "Es el registro obligatorio de las líneas de celular con tu CURP, y ya solo faltan dos terminaciones: la 8, que vence el 15 de diciembre, y la 9, que vence el 31.",
+      "scene": "woman looking worried at smartphone",
+      "scene2": "hand holding smartphone close up"
+    },
+    {
+      "narration": "Aplica a las líneas de prepago. Si tienes plan de renta, tus datos quedaron registrados cuando firmaste el contrato y no tienes que hacer nada.",
+      "scene": "man using smartphone on the street",
+      "scene2": "woman texting on phone at home"
+    },
+    {
+      "narration": "Si no lo haces, en las 72 horas después de tu fecha límite te pueden suspender las llamadas, los mensajes y el internet.",
+      "scene": "frustrated man trying to make a phone call",
+      "scene2": "phone screen turned off on table"
+    },
+    {
+      "narration": "Se hace en la página o en la app oficial de tu compañía. Necesitas tu CURP, una identificación oficial, como tu credencial para votar o tu pasaporte, y una selfie para comprobar que eres tú. Al terminar te mandan un folio: guárdalo.",
+      "scene": "woman taking selfie with smartphone",
+      "scene2": "person filling form on smartphone"
+    },
+    {
+      "narration": "Ojo: hazlo solo desde el sitio oficial, nunca desde un link que te llegue por mensaje. Y si tu hijo tiene celular, el registro lo hacen sus papás.",
+      "scene": "father and teenage son looking at phone",
+      "scene2": "mother helping daughter with smartphone"
+    },
+    {
+      "narration": "Si ya te la suspendieron, tu línea se vuelve a activar en cuanto haces el registro. Compártelo con alguien cuyo número termine en 8 o en 9.",
+      "scene": "friends sharing phone screen",
+      "scene2": "smiling woman talking on phone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "15 DE DICIEMBRE",
+      "small": "si tu número termina en 8 (el 9, el 31)",
+      "beat": 1
+    },
+    {
+      "big": "72 HORAS",
+      "small": "después de tu fecha límite",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "¿Tu número termina en 8 o 9? Registra tu celular con CURP antes de que te lo suspendan",
+  "concepto": "registro obligatorio de líneas de celular con CURP",
+  "topic": "registro-celular-curp-terminacion-8-y-9",
+  "broll_keywords": "smartphone in hand",
+  "categoria": "tecnologia",
+  "formato": "Alerta con fecha límite",
+  "musica": "bg8.mp3",
+  "caption": "¿Tu número termina en 8 o 9? Registra tu celular con CURP antes de que te lo suspendan\n\n📅 Líneas de prepago: las que terminan en 8 vencen el 15 de diciembre; las que terminan en 9, el 31 de diciembre.\n⛔ Si no la registras, en las 72 horas después de tu fecha te pueden suspender llamadas, mensajes e internet.\n📲 Se hace en la página o app oficial de tu compañía: CURP, identificación oficial (credencial para votar o pasaporte) y una selfie. Guarda tu folio.\n✅ Si tienes plan de renta, ya quedaste registrado con tu contrato.\n⚠️ Hazlo solo en el sitio oficial, nunca desde un link que te llegue por mensaje.\n👨‍👧 El celular de tus hijos lo registran sus papás.\n🔁 Si ya te la suspendieron, se reactiva en cuanto haces el registro.\n\nCompártelo con alguien cuyo número termine en 8 o 9 👇\n\n#registrodecelulares #curp #celular #tecnologia #dineromexico"
+}
