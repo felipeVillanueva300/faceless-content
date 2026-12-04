@@ -5,23 +5,28 @@
   "beats": [
     {
       "narration": "Parte 2 de 5 de Que enero no te agarre. En diciembre, lo que más se va a la tarjeta suele ser lo mismo: los juguetes de los niños y algo para la casa, como una pantalla nueva.",
-      "scene": "child opening christmas present at home"
+      "scene": "pexels:5814330",
+      "scene2": "pexels:5814325"
     },
     {
       "narration": "Los juguetes: decide desde hoy cuánto le toca a cada niño, entre Santa y los Reyes, y sácalo de la parte de fiestas de tu aguinaldo. Cómpralos en diciembre y guárdalos, porque el 6 de enero llega antes que tu quincena.",
-      "scene": "toy store shelves with toys"
+      "scene": "pixabay:141768",
+      "scene2": "pexels:3682420"
     },
     {
       "narration": "Antes de comprar, compara. La Profeco revisa cada año los precios de cientos de juguetes en distintas tiendas, en su página Quién es Quién en los Precios, y el mismo juguete puede costar muy distinto de una tienda a otra.",
-      "scene": "mother comparing prices on phone in store aisle"
+      "scene": "woman looking at smartphone in supermarket aisle",
+      "scene2": "toys on shelves in shop"
     },
     {
       "narration": "La pantalla: si la compras a meses, haz la cuenta completa. Una de 9 mil pesos a 12 meses son 750 pesos al mes durante todo un año, y se suman a los pagos de enero.",
-      "scene": "family watching television in living room"
+      "scene": "pexels:8788935",
+      "scene2": "pexels:7981416"
     },
     {
       "narration": "Si esa mensualidad no te cabe junto con el predial y la escuela, mejor espera y júntala para pagarla de contado. Mañana, la parte 3: lo que de verdad cuesta empeñar algo en diciembre.",
-      "scene": "woman writing budget in notebook at home"
+      "scene": "pexels:9198577",
+      "scene2": "pexels:7681164"
     }
   ],
   "cards": [
