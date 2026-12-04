@@ -1,57 +1,53 @@
 {
-  "_como_usar": "28 nov 2026. Regalos con tope por persona, intercambio con monto fijo, Reyes del 6 de enero, tarjeta solo si se liquida completa. Ejemplo aritmético 10 x 400 = 4 mil. Parte 2 de 5. rehacer_id: guiones/enero-2-regalos-con-tope.json",
-  "hook": "Diez regalos de 400 pesos ya son 4 mil, y todavía falta el intercambio y los Reyes. Así das regalos sin empezar enero endeudado.",
-  "hook_card": "10 REGALOS = 4 MIL PESOS",
+  "_como_usar": "3 dic 2026 (rehecho a pedido de Felipe: el intercambio de regalos sonaba a EE.UU.). Juguetes de Santa/Reyes con tope por niño y comprados en diciembre (el 6 de enero llega antes de la quincena), comparar en Quién es Quién en los Precios de Profeco, y la pantalla a meses: 9 mil / 12 = 750 al mes. Parte 2 de 5. rehacer_id: guiones/enero-2-regalos-con-tope.json",
+  "hook": "Los Reyes llegan el 6 de enero, y la primera quincena hasta el 15. Si no apartas ese dinero desde ahora, los juguetes terminan en la tarjeta.",
+  "hook_card": "¿REYES CON TARJETA?",
   "beats": [
     {
-      "narration": "Parte 2 de 5 de Que enero no te agarre. Los regalos se van sumando sin que te des cuenta, y casi siempre terminan en la tarjeta.",
-      "scene": "woman shopping for gifts in store",
-      "scene2": "shopping bags christmas"
+      "narration": "Parte 2 de 5 de Que enero no te agarre. En diciembre, lo que más se va a la tarjeta suele ser lo mismo: los juguetes de los niños y algo para la casa, como una pantalla nueva.",
+      "scene": "child opening christmas present at home"
     },
     {
-      "narration": "Haz una lista con cada persona y ponle un tope a cada una. Súmala: ese total sale de la parte de fiestas de tu aguinaldo, no de la de enero.",
-      "scene": "writing gift list on paper",
-      "scene2": "woman using calculator at home"
+      "narration": "Los juguetes: decide desde hoy cuánto le toca a cada niño, entre Santa y los Reyes, y sácalo de la parte de fiestas de tu aguinaldo. Cómpralos en diciembre y guárdalos, porque el 6 de enero llega antes que tu quincena.",
+      "scene": "toy store shelves with toys"
     },
     {
-      "narration": "En el intercambio, pon el monto desde el principio y respétalo. Y no te olvides de los Reyes del 6 de enero: si hay niños en casa, ese gasto llega justo cuando estás más apretado.",
-      "scene": "office gift exchange",
-      "scene2": "children opening presents"
+      "narration": "Antes de comprar, compara. La Profeco revisa cada año los precios de cientos de juguetes en distintas tiendas, en su página Quién es Quién en los Precios, y el mismo juguete puede costar muy distinto de una tienda a otra.",
+      "scene": "mother comparing prices on phone in store aisle"
     },
     {
-      "narration": "Si vas a pagar con tarjeta, que sea algo que puedas liquidar completo en tu siguiente pago. Juntar varios regalos a meses es empezar el año con una deuda nueva.",
-      "scene": "paying with credit card at store",
-      "scene2": "credit card statement"
+      "narration": "La pantalla: si la compras a meses, haz la cuenta completa. Una de 9 mil pesos a 12 meses son 750 pesos al mes durante todo un año, y se suman a los pagos de enero.",
+      "scene": "family watching television in living room"
     },
     {
-      "narration": "Y compra con tiempo, con tu lista en la mano: las compras de última hora son las que más se salen del presupuesto. Mañana, la parte 3: lo que de verdad cuesta empeñar algo en diciembre.",
-      "scene": "man shopping with list",
-      "scene2": "wrapping gifts at home"
+      "narration": "Si esa mensualidad no te cabe junto con el predial y la escuela, mejor espera y júntala para pagarla de contado. Mañana, la parte 3: lo que de verdad cuesta empeñar algo en diciembre.",
+      "scene": "woman writing budget in notebook at home"
     }
   ],
   "cards": [
     {
-      "big": "TOPE POR PERSONA",
-      "small": "haz la lista antes de comprar",
+      "big": "6 DE ENERO",
+      "small": "llega antes que tu quincena",
       "beat": 2
     },
     {
-      "big": "6 DE ENERO",
-      "small": "los Reyes también cuentan",
-      "beat": 3
+      "big": "750 PESOS AL MES",
+      "small": "una pantalla de 9 mil a 12 meses",
+      "beat": 4
     }
   ],
   "graphics": [],
-  "title": "Que enero no te agarre (2/5): Regalos sin empezar enero endeudado",
-  "caption": "Regalos de Navidad y Reyes sin empezar enero endeudado\n\n🎁 10 regalos de 400 pesos ya son 4 mil, sin contar el intercambio ni los Reyes.\n✅ Lista con cada persona y un tope para cada una. El total sale de la parte de fiestas del aguinaldo, no de la de enero.\n✅ Intercambio con monto fijo.\n👑 Los Reyes del 6 de enero también cuentan.\n💳 Con tarjeta, solo lo que puedas liquidar completo en tu siguiente pago.\n\n¿Cuánto le pones de tope a cada regalo? 👇\n\n📚 Parte 2 de 5 de «Que enero no te agarre». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #navidad #regalos #QueEneroNoTeAgarre",
-  "concepto": "presupuesto de regalos navideños y Reyes",
-  "topic": "enero-regalos-tope-por-persona-reyes",
-  "broll_keywords": "christmas gift shopping",
+  "title": "Que enero no te agarre (2/5): Juguetes de Reyes y pantalla a meses sin endeudarte",
+  "concepto": "juguetes de Santa y Reyes y compras grandes a meses en diciembre",
+  "topic": "enero-juguetes-reyes-pantalla-a-meses",
+  "broll_keywords": "christmas toys shopping",
   "categoria": "serie",
   "formato": "Lo que debes saber",
   "serie": {
     "nombre": "Que enero no te agarre",
     "total": "5",
     "parte": "2"
-  }
+  },
+  "musica": "bg7.mp3",
+  "caption": "Juguetes de Reyes y la pantalla a meses: cómo comprarlos sin empezar enero endeudado\n\n🧸 Juguetes: decide desde hoy cuánto le toca a cada niño (Santa y Reyes) y sácalo de la parte de fiestas del aguinaldo.\n📅 Cómpralos en diciembre y guárdalos: el 6 de enero llega antes que la primera quincena.\n🔎 Compara precios en «Quién es Quién en los Precios» de Profeco: el mismo juguete cambia mucho de tienda a tienda.\n📺 Pantalla a meses: 9 mil a 12 meses = 750 pesos al mes durante un año, encima de los pagos de enero.\n✅ Si no te cabe, espera y júntala para pagarla de contado.\n\n¿Qué compra grande tienes en mente este diciembre? 👇\n\n📚 Parte 2 de 5 de «Que enero no te agarre». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #reyesmagos #navidad #QueEneroNoTeAgarre"
 }
