@@ -1,0 +1,47 @@
+{
+  "_como_usar": "Guion FIJO (corrige daily-20261125-183000, que decía mal que con 90 días aplicaba la devolución en 2 días). Regla vigente desde 2019: si reclamas cargos no reconocidos de las 48 horas previas, el banco abona a más tardar el 2o día hábil bancario; el plazo para reclamar es de 90 días; si en 45 días no te dan dictamen, la reclamación procede (Condusef). Verificado 5 dic 2026. rehacer_id: guiones/cargo-no-reconocido-48-horas.json",
+  "hook": "Si te aparece una compra que tú no hiciste y la reportas en menos de 48 horas, tu banco debe devolverte ese dinero a más tardar al segundo día hábil.",
+  "hook_card": "REPÓRTALO EN 48 HORAS",
+  "beats": [
+    {
+      "narration": "Mucha gente deja pasar días porque cree que su dinero ya se perdió mientras el banco investiga. Y justo el tiempo es lo que más importa.",
+      "scene": "worried man looking phone",
+      "scene2": "mobile banking screen debit"
+    },
+    {
+      "narration": "La regla para cargos no reconocidos dice que, si reclamas movimientos de las últimas 48 horas, el banco debe abonarte a más tardar el segundo día hábil bancario, mientras revisa tu caso.",
+      "scene": "calendar deadline concept",
+      "scene2": "woman typing laptop banking"
+    },
+    {
+      "narration": "Si te das cuenta después, igual puedes reclamar: tienes hasta 90 días desde el cargo, pero ya no aplica esa devolución tan rápida. Y si en 45 días el banco no te da una respuesta, tu reclamación procede.",
+      "scene": "hands clicking banking app",
+      "scene2": "person holding credit card phone"
+    },
+    {
+      "narration": "Entra a la app de tu banco, busca el movimiento y elige no reconozco este cargo, o llama a su línea oficial. Bloquea tu tarjeta y guarda tu número de folio. Sígueme para más consejos que cuidan tu dinero.",
+      "scene": "man writing notepad table"
+    }
+  ],
+  "cards": [
+    {
+      "big": "48 HORAS",
+      "small": "te devuelven a más tardar en 2 días hábiles",
+      "beat": 2
+    },
+    {
+      "big": "90 DÍAS",
+      "small": "para reclamar, pero ya tarda más",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Compra que no hiciste: repórtala en 48 horas y te devuelven en 2 días",
+  "concepto": "plazos para reclamar un cargo no reconocido en tu tarjeta",
+  "topic": "cargo-no-reconocido-48-horas-90-dias",
+  "broll_keywords": "online banking phone debit card laptop",
+  "categoria": "compras_linea",
+  "formato": "El dato que sorprende",
+  "musica": "bg7.mp3",
+  "caption": "Compra que no hiciste en tu tarjeta: repórtala en 48 horas\n\n⏱️ Si reclamas un cargo no reconocido de las últimas 48 horas, el banco debe abonarte a más tardar el segundo día hábil, mientras investiga.\n📅 Si te das cuenta después, tienes hasta 90 días para reclamar, pero la devolución ya no es tan rápida.\n📄 Si en 45 días el banco no te da una respuesta, tu reclamación procede.\n📲 En la app: busca el movimiento → «No reconozco este cargo», bloquea tu tarjeta y guarda tu folio.\n\n¿Revisas tus movimientos seguido? 👇\n\n#finanzaspersonales #dineromexico #cargosnoreconocidos #tarjeta #condusef"
+}
