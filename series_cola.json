@@ -2,41 +2,12 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Vacaciones sin fraude",
-      "tema": "cómo no caer en fraudes al rentar casa, comprar paquetes o boletos para las vacaciones de diciembre",
-      "total": 2,
-      "siguiente": 0,
-      "no_antes_de": "2026-12-07",
-      "no_despues_de": "2026-12-08",
-      "episodios": [
-        {
-          "concepto": "rentas vacacionales falsas",
-          "subtema": "casa de playa que no existe: anticipo por transferencia; pagar solo dentro de la app; contrato y tarjeta de crédito",
-          "anterior": "",
-          "formato": "historia",
-          "guion": "guiones/vacaciones-fraude-1.json",
-          "titulo": "La casa de playa que no existe",
-          "id_listo": "daily-20261128-213058"
-        },
-        {
-          "concepto": "agencias fantasma y boletos falsos",
-          "subtema": "agencias fantasma (Buró Comercial de Profeco, RNT, contrato) y boletos de autobús falsos en redes",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/vacaciones-fraude-2.json",
-          "titulo": "El paquete «todo incluido» y los boletos de autobús falsos",
-          "id_listo": "daily-20261129-010012"
-        }
-      ],
-      "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
-    },
-    {
       "nombre": "Dólares de diciembre",
       "tema": "cómo recibir dinero de Estados Unidos en diciembre sin perder en el camino",
       "total": 2,
       "siguiente": 0,
-      "no_antes_de": "2026-12-09",
-      "no_despues_de": "2026-12-12",
+      "no_antes_de": "2026-12-07",
+      "no_despues_de": "2026-12-10",
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID.",
       "episodios": [
         {
@@ -64,8 +35,8 @@
       "tema": "los engaños de fin de año que no son del banco",
       "total": 3,
       "siguiente": 0,
-      "no_antes_de": "2026-12-11",
-      "no_despues_de": "2026-12-16",
+      "no_antes_de": "2026-12-09",
+      "no_despues_de": "2026-12-14",
       "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID.",
       "episodios": [
         {
@@ -94,6 +65,47 @@
           "guion": "guiones/diciembre-robo-3-cuenta-mula.json",
           "titulo": "El «trabajo fácil» de prestar tu cuenta",
           "id_listo": "daily-20261128-214346"
+        }
+      ]
+    },
+    {
+      "nombre": "Tu auto sin sustos",
+      "tema": "lo que todo conductor en México debe saber de su seguro, un choque, los montachoques y las revisiones de tránsito",
+      "total": 5,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-12",
+      "no_despues_de": "2026-12-18",
+      "_nota": "Aprobada por Felipe el 5 dic 2026 (reemplaza a 'Vacaciones sin fraude'). Enfoque nacional: ejemplos de CDMX/Edomex + carreteras federales, aclarar que cada estado tiene su reglamento, y cerrar cada parte preguntando desde qué estado nos ven. Escribir guiones verificados y pre-renderizar (id_listo) antes del 12 dic. Sin precios inventados.",
+      "episodios": [
+        {
+          "concepto": "seguro de responsabilidad civil obligatorio",
+          "subtema": "el seguro que te pueden pedir en cualquier revisión: responsabilidad civil obligatoria en CDMX, Edomex y carreteras federales (art. 63 Bis); multa en UMA y cómo cancelarla presentando la póliza; qué pasa si cruzas de un estado a otro (ej. Edomex a Puebla) por carretera federal",
+          "anterior": "",
+          "formato": "howto"
+        },
+        {
+          "concepto": "asistencia vial del seguro de auto",
+          "subtema": "lo que ya pagas en tu seguro: grúa, paso de corriente, cambio de llanta, gasolina; revisa en tu póliza cuántos eventos y hasta qué monto o kilómetros cubre (varía por aseguradora); en carretera federal, Ángeles Verdes; sin precios inventados",
+          "anterior": "",
+          "formato": "howto"
+        },
+        {
+          "concepto": "qué hacer en un choque",
+          "subtema": "si te chocan o chocas: qué hacer paso a paso (seguridad, fotos, llamar a tu aseguradora, no negociar en efectivo, esperar al ajustador, qué firmar y qué no)",
+          "anterior": "",
+          "formato": "howto"
+        },
+        {
+          "concepto": "montachoques",
+          "subtema": "montachoques en CDMX y Edomex: cómo operan, señales, qué hacer (quedarte en el auto, 911, aseguradora, verificar al ajustador, no dar dinero) y que ya es delito",
+          "anterior": "",
+          "formato": "error"
+        },
+        {
+          "concepto": "revisión de tránsito",
+          "subtema": "si te detiene una patrulla: quién te puede multar (CDMX: agentes de tránsito autorizados, verificar con Locatel), qué documentos llevar, no dar dinero, pedir la boleta; cada estado tiene su reglamento",
+          "anterior": "",
+          "formato": "howto"
         }
       ]
     },
