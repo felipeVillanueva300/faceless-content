@@ -5,22 +5,23 @@
   "beats": [
     {
       "narration": "Primero, quédate con tu receta y ubica su folio. Sin ese número no puedes reportar nada, y es lo que te van a pedir en cualquier opción.",
-      "scene": "doctor handing prescription to patient",
-      "scene2": "pharmacist checking shelves"
+      "scene": "pills blister pack on table",
+      "scene2": "pexels:7010338"
     },
     {
       "narration": "Después, ve al módulo de Trato Digno de tu clínica. Lo reconoces por el letrero de Trato Digno y Resolutivo. Ahí el personal de orientación gestiona que te entreguen el medicamento otro día o en la farmacia de otra unidad.",
-      "scene": "hospital reception desk",
-      "scene2": "nurse talking to patient in clinic"
+      "scene": "pexels:6998179",
+      "scene2": "pexels:6998327"
     },
     {
       "narration": "Si no se resuelve, repórtalo en la página Receta Completa del gobierno o llamando al cero setenta y nueve. Te piden tu CURP, el folio de la receta, qué medicamentos te faltaron y un teléfono, y te dan un número para darle seguimiento.",
-      "scene": "woman typing on phone at home",
-      "scene2": "man making phone call at home"
+      "scene": "pexels:7550765",
+      "scene2": "pexels:7126547"
     },
     {
       "narration": "Sirve igual para el IMSS, el ISSSTE y el IMSS Bienestar. Tus cuotas ya pagan ese tratamiento: repórtalo antes de pagarlo de tu bolsa. Sígueme para más.",
-      "scene": "senior man taking medicine with water"
+      "scene": "pexels:8375658",
+      "scene2": "pexels:8375760"
     }
   ],
   "cards": [
