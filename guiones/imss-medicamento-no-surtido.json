@@ -1,0 +1,47 @@
+{
+  "_como_usar": "Guion FIJO (corrige el borrador automático daily-20261206-182337, que inventó sello, chaleco, vale y teléfono). Verificado 6 dic 2026: módulos de Trato Digno con Técnicas de Atención y Orientación al Derechohabiente gestionan la entrega otro día o en otra unidad (IMSS boletín 172/2026, 1,095 módulos con distintivo 'Trato Digno y Resolutivo'); plataforma Receta Completa (recetacompleta.gob.mx) y línea 079 piden CURP, folio de la receta, medicamentos faltantes y teléfono; te dan folio de seguimiento; aplica a IMSS, ISSSTE e IMSS-Bienestar. rehacer_id: guiones/imss-medicamento-no-surtido.json",
+  "hook": "Si en la farmacia del IMSS te dicen que no hay tu medicamento, no salgas corriendo a comprarlo con tu dinero. Primero haz esto.",
+  "hook_card": "¿NO HAY TU MEDICINA?",
+  "beats": [
+    {
+      "narration": "Primero, quédate con tu receta y ubica su folio. Sin ese número no puedes reportar nada, y es lo que te van a pedir en cualquier opción.",
+      "scene": "doctor handing prescription to patient",
+      "scene2": "pharmacist checking shelves"
+    },
+    {
+      "narration": "Después, ve al módulo de Trato Digno de tu clínica. Lo reconoces por el letrero de Trato Digno y Resolutivo. Ahí el personal de orientación gestiona que te entreguen el medicamento otro día o en la farmacia de otra unidad.",
+      "scene": "hospital reception desk",
+      "scene2": "nurse talking to patient in clinic"
+    },
+    {
+      "narration": "Si no se resuelve, repórtalo en la página Receta Completa del gobierno o llamando al cero setenta y nueve. Te piden tu CURP, el folio de la receta, qué medicamentos te faltaron y un teléfono, y te dan un número para darle seguimiento.",
+      "scene": "woman typing on phone at home",
+      "scene2": "man making phone call at home"
+    },
+    {
+      "narration": "Sirve igual para el IMSS, el ISSSTE y el IMSS Bienestar. Tus cuotas ya pagan ese tratamiento: repórtalo antes de pagarlo de tu bolsa. Sígueme para más.",
+      "scene": "senior man taking medicine with water"
+    }
+  ],
+  "cards": [
+    {
+      "big": "TRATO DIGNO",
+      "small": "módulo en tu clínica del IMSS",
+      "beat": 2
+    },
+    {
+      "big": "RECETA COMPLETA",
+      "small": "recetacompleta.gob.mx o llama al 079",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Qué hacer si en el IMSS no hay tu medicamento (antes de pagarlo tú)",
+  "concepto": "cómo reportar una receta no surtida en el IMSS, ISSSTE o IMSS Bienestar",
+  "topic": "imss-receta-no-surtida-trato-digno-receta-completa",
+  "broll_keywords": "pharmacy prescription clinic",
+  "categoria": "tramites",
+  "formato": "Paso a paso",
+  "musica": "bg8.mp3",
+  "caption": "Qué hacer si en el IMSS no hay tu medicamento\n\n1️⃣ Quédate con tu receta y ubica su folio: te lo van a pedir.\n2️⃣ Ve al módulo de Trato Digno de tu clínica: ahí gestionan que te lo entreguen otro día o en otra unidad.\n3️⃣ Si no se resuelve, repórtalo en recetacompleta.gob.mx o al 079 con tu CURP, el folio, los medicamentos que faltaron y tu teléfono. Guarda tu número de seguimiento.\n\nAplica para IMSS, ISSSTE e IMSS Bienestar.\n\n¿Te ha tocado que no haya tu medicina? 👇\n\n#imss #medicamentos #derechohabientes #tramitesmexico #dineromexico"
+}
