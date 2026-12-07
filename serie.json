@@ -1,54 +1,27 @@
 {
-  "nombre": "Que enero no te agarre",
-  "tema": "diciembre sin cruda financiera: aguinaldo, regalos y cuesta de enero",
-  "total": 5,
-  "siguiente": 5,
+  "nombre": "Dólares de diciembre",
+  "tema": "cómo recibir dinero de Estados Unidos en diciembre sin perder en el camino",
+  "total": 2,
+  "siguiente": 1,
+  "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID.",
   "episodios": [
     {
-      "concepto": "plan para el aguinaldo",
-      "subtema": "repartir el aguinaldo en tres partes: deudas con intereses, pagos de enero y fiestas con tope",
+      "concepto": "tipo de cambio y comisiones de las remesas",
+      "subtema": "lo que de verdad te llega cuando te mandan dólares: el tipo de cambio que te aplican contra el del día y las comisiones; comparar antes de elegir cómo te lo mandan; recibirlo a tu cuenta",
       "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/enero-1-aguinaldo-en-3.json",
-      "titulo": "Así se te va el aguinaldo en 15 días (y cómo evitarlo)",
-      "id_listo": "daily-20261129-011042"
+      "formato": "comparativa",
+      "guion": "guiones/dolares-1-tipo-de-cambio.json",
+      "titulo": "Cómo hacer que te llegue más dinero de Estados Unidos",
+      "id_listo": "daily-20261129-010415"
     },
     {
-      "concepto": "presupuesto de regalos",
-      "subtema": "lista con tope por persona, intercambio con monto fijo, Reyes del 6 de enero, tarjeta solo si se liquida",
+      "concepto": "impuesto de 1% a remesas en Estados Unidos",
+      "subtema": "desde 2026 Estados Unidos cobra 1% a ciertos envíos de dinero; cuándo aplica y cuándo no, explicado sin inventar",
       "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/enero-2-regalos-con-tope.json",
-      "titulo": "Regalos sin empezar enero endeudado",
-      "id_listo": "daily-20261204-002609"
-    },
-    {
-      "concepto": "empeñar en diciembre",
-      "subtema": "Registro Público de Casas de Empeño, comparar CAT en 3 casas, refrendo y plazos",
-      "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/enero-3-empeno.json",
-      "titulo": "Lo que debes revisar antes de empeñar algo",
-      "id_listo": "daily-20261129-011446"
-    },
-    {
-      "concepto": "pagos de la cuesta de enero",
-      "subtema": "lista de pagos que llegan juntos y descuento del predial por pago anual en enero",
-      "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/enero-4-pagos-juntos.json",
-      "titulo": "Los pagos de enero que te llegan todos juntos",
-      "id_listo": "daily-20261129-011937"
-    },
-    {
-      "concepto": "llegar a la primera quincena de enero",
-      "subtema": "contar los días entre el último pago de diciembre y el primero de enero y apartar lo básico",
-      "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/enero-5-llegar-a-la-quincena.json",
-      "titulo": "Cómo llegar a tu primera quincena de enero sin quedarte en ceros",
-      "id_listo": "daily-20261128-212507"
+      "formato": "dato",
+      "guion": "guiones/dolares-2-impuesto-1.json",
+      "titulo": "El impuesto de 1% a los envíos de dinero y cómo evitarlo",
+      "id_listo": "daily-20261129-010825"
     }
-  ],
-  "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID."
+  ]
 }
