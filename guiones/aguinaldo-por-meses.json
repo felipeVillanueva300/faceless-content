@@ -1,0 +1,52 @@
+{
+  "_como_usar": "Guion FIJO (aguinaldo proporcional por meses, pedido en comentarios). Verificado 6 dic 2026: LFT art. 87 (15 días mínimo, antes del 20 dic, proporcional aunque ya no trabajes ahí; eventuales también, Profedet); 15×días/365: 3 meses≈3.74, 6≈7.48, 9≈11.26 días; ejemplo 300×7.5=2,250; exento ISR 30 UMA 2026 = $3,519.30 (UMA $117.31, LISR art. 93 fr. XIV). Para publicar el 7 dic. rehacer_id: guiones/aguinaldo-por-meses.json",
+  "hook": "¿Llevas menos de un año en tu trabajo? Sí te toca aguinaldo, y te lo deben pagar antes del 20 de diciembre.",
+  "hook_card": "¿LLEVAS MENOS DE UN AÑO?",
+  "beats": [
+    {
+      "narration": "Si trabajas para una empresa o un patrón y no has cumplido el año, te toca la parte proporcional al tiempo que trabajaste, aunque seas eventual y aunque ya no trabajes ahí.",
+      "scene": "young worker stocking shelves in store",
+      "scene2": "woman working at cafe counter"
+    },
+    {
+      "narration": "La cuenta es así: tu salario diario, por 15, por los días que trabajaste en el año, y eso entre 365.",
+      "scene": "woman using calculator at kitchen table",
+      "scene2": "man writing numbers in notebook"
+    },
+    {
+      "narration": "En corto: con 3 meses te tocan casi 4 días de salario. Con 6 meses, 7 días y medio. Con 9 meses, unos 11 días. Y con el año completo, 15.",
+      "scene": "calendar pages turning",
+      "scene2": "warehouse worker scanning boxes"
+    },
+    {
+      "narration": "Por ejemplo: si ganas 300 pesos diarios y llevas 6 meses, son unos 2 mil 250 pesos. Y los primeros 3 mil 519 pesos de tu aguinaldo no pagan ISR.",
+      "scene": "woman smiling looking at phone at home",
+      "scene2": "family decorating christmas tree"
+    },
+    {
+      "narration": "Si no te lo pagan a tiempo, la Profedet te asesora gratis. ¿Cuántos meses llevas en tu trabajo? Comenta y te decimos cuántos días te tocan.",
+      "scene": "man talking on phone at office desk"
+    }
+  ],
+  "cards": [
+    {
+      "big": "CON 6 MESES",
+      "small": "7 días y medio de salario",
+      "beat": 3
+    },
+    {
+      "big": "300 PESOS DIARIOS",
+      "small": "6 meses = unos $2,250",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "¿Llevas menos de un año? Así calculas tu aguinaldo por meses",
+  "concepto": "aguinaldo proporcional si no has cumplido el año",
+  "topic": "aguinaldo-proporcional-por-meses-2026",
+  "broll_keywords": "workers store warehouse christmas",
+  "categoria": "tramites",
+  "formato": "Paso a paso",
+  "musica": "bg5.mp3",
+  "caption": "Si llevas menos de un año, así calculas tu aguinaldo\n\n📌 Salario diario × 15 × días trabajados ÷ 365.\n🗓️ 3 meses: casi 4 días de salario · 6 meses: 7.5 días · 9 meses: unos 11 días · año completo: 15.\n💵 Ejemplo: 300 pesos diarios y 6 meses = unos $2,250.\n✅ Los primeros $3,519.30 no pagan ISR (30 UMA de 2026).\n⏰ Te lo deben pagar antes del 20 de diciembre. Si no, la Profedet te asesora gratis.\n\n¿Cuántos meses llevas? Comenta y te decimos cuántos días te tocan 👇\n\n#aguinaldo #aguinaldo2026 #derechoslaborales #dineromexico #profedet"
+}
