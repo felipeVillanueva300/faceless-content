@@ -5,27 +5,28 @@
   "beats": [
     {
       "narration": "Si trabajas para una empresa o un patrón y no has cumplido el año, te toca la parte proporcional al tiempo que trabajaste, aunque seas eventual y aunque ya no trabajes ahí.",
-      "scene": "young worker stocking shelves in store",
-      "scene2": "woman working at cafe counter"
+      "scene": "cashier scanning products at supermarket",
+      "scene2": "construction worker wearing helmet"
     },
     {
       "narration": "La cuenta es así: tu salario diario, por 15, por los días que trabajaste en el año, y eso entre 365.",
-      "scene": "woman using calculator at kitchen table",
-      "scene2": "man writing numbers in notebook"
+      "scene": "hand using calculator close up",
+      "scene2": "woman writing in notebook at table"
     },
     {
       "narration": "En corto: con 3 meses te tocan casi 4 días de salario. Con 6 meses, 7 días y medio. Con 9 meses, unos 11 días. Y con el año completo, 15.",
-      "scene": "calendar pages turning",
-      "scene2": "warehouse worker scanning boxes"
+      "scene": "pexels:19798259",
+      "scene2": "factory worker on production line"
     },
     {
       "narration": "Por ejemplo: si ganas 300 pesos diarios y llevas 6 meses, son unos 2 mil 250 pesos. Y los primeros 3 mil 519 pesos de tu aguinaldo no pagan ISR.",
-      "scene": "woman smiling looking at phone at home",
-      "scene2": "family decorating christmas tree"
+      "scene": "pexels:6952468",
+      "scene2": "pexels:6271249"
     },
     {
       "narration": "Si no te lo pagan a tiempo, la Profedet te asesora gratis. ¿Cuántos meses llevas en tu trabajo? Comenta y te decimos cuántos días te tocan.",
-      "scene": "man talking on phone at office desk"
+      "scene": "pexels:8347253",
+      "scene2": "pexels:8347248"
     }
   ],
   "cards": [
