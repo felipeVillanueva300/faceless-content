@@ -1,12 +1,12 @@
 {
-  "_como_usar": "Guion FIJO (aguinaldo proporcional por meses, pedido en comentarios). Verificado 6 dic 2026: LFT art. 87 (15 días mínimo, antes del 20 dic, proporcional aunque ya no trabajes ahí; eventuales también, Profedet); 15×días/365: 3 meses≈3.74, 6≈7.48, 9≈11.26 días; ejemplo 300×7.5=2,250; exento ISR 30 UMA 2026 = $3,519.30 (UMA $117.31, LISR art. 93 fr. XIV). Para publicar el 7 dic. Voz: \"no pagan impuestos\" (ISR sonaba raro). rehacer_id: guiones/aguinaldo-por-meses.json",
-  "hook": "¿Llevas menos de un año en tu trabajo? Sí te toca aguinaldo, y te lo deben pagar antes del 20 de diciembre.",
+  "_como_usar": "Guion FIJO (aguinaldo proporcional por meses, pedido en comentarios). Verificado 6 dic 2026: LFT art. 87 (15 días mínimo, antes del 20 dic, proporcional aunque ya no trabajes ahí; eventuales también, Profedet); 15×días/365: 3 meses≈3.74, 6≈7.48, 9≈11.26 días; ejemplo 300×7.5=2,250; exento ISR 30 UMA 2026 = $3,519.30 (UMA $117.31, LISR art. 93 fr. XIV). Para publicar el 7 dic. Gancho: \"También te toca\" (el \"Sí te toca\" sonaba a pregunta). Voz: \"no pagan impuestos\" (ISR sonaba raro). rehacer_id: guiones/aguinaldo-por-meses.json",
+  "hook": "¿Llevas menos de un año en tu trabajo? También te toca aguinaldo, y te lo deben pagar antes del 20 de diciembre.",
   "hook_card": "¿LLEVAS MENOS DE UN AÑO?",
   "beats": [
     {
       "narration": "Si trabajas para una empresa o un patrón y no has cumplido el año, te toca la parte proporcional al tiempo que trabajaste, aunque seas eventual y aunque ya no trabajes ahí.",
-      "scene": "pexels:39890727",
-      "scene2": "pexels:6459961"
+      "scene": "office worker typing on computer",
+      "scene2": "store employee arranging products on shelf"
     },
     {
       "narration": "La cuenta es así: tu salario diario, por 15, por los días que trabajaste en el año, y eso entre 365.",
