@@ -1,25 +1,25 @@
 {
-  "_como_usar": "Guion FIJO (aguinaldo proporcional por meses, pedido en comentarios). Verificado 6 dic 2026: LFT art. 87 (15 días mínimo, antes del 20 dic, proporcional aunque ya no trabajes ahí; eventuales también, Profedet); 15×días/365: 3 meses≈3.74, 6≈7.48, 9≈11.26 días; ejemplo 300×7.5=2,250; exento ISR 30 UMA 2026 = $3,519.30 (UMA $117.31, LISR art. 93 fr. XIV). Para publicar el 7 dic. rehacer_id: guiones/aguinaldo-por-meses.json",
+  "_como_usar": "Guion FIJO (aguinaldo proporcional por meses, pedido en comentarios). Verificado 6 dic 2026: LFT art. 87 (15 días mínimo, antes del 20 dic, proporcional aunque ya no trabajes ahí; eventuales también, Profedet); 15×días/365: 3 meses≈3.74, 6≈7.48, 9≈11.26 días; ejemplo 300×7.5=2,250; exento ISR 30 UMA 2026 = $3,519.30 (UMA $117.31, LISR art. 93 fr. XIV). Para publicar el 7 dic. Voz: \"no pagan impuestos\" (ISR sonaba raro). rehacer_id: guiones/aguinaldo-por-meses.json",
   "hook": "¿Llevas menos de un año en tu trabajo? Sí te toca aguinaldo, y te lo deben pagar antes del 20 de diciembre.",
   "hook_card": "¿LLEVAS MENOS DE UN AÑO?",
   "beats": [
     {
       "narration": "Si trabajas para una empresa o un patrón y no has cumplido el año, te toca la parte proporcional al tiempo que trabajaste, aunque seas eventual y aunque ya no trabajes ahí.",
-      "scene": "cashier scanning products at supermarket",
-      "scene2": "construction worker wearing helmet"
+      "scene": "mechanic working on car engine",
+      "scene2": "waiter serving food in restaurant"
     },
     {
       "narration": "La cuenta es así: tu salario diario, por 15, por los días que trabajaste en el año, y eso entre 365.",
-      "scene": "hand using calculator close up",
-      "scene2": "woman writing in notebook at table"
+      "scene": "pexels:7260659",
+      "scene2": "young woman thinking at desk"
     },
     {
       "narration": "En corto: con 3 meses te tocan casi 4 días de salario. Con 6 meses, 7 días y medio. Con 9 meses, unos 11 días. Y con el año completo, 15.",
       "scene": "pexels:19798259",
-      "scene2": "factory worker on production line"
+      "scene2": "pexels:38190426"
     },
     {
-      "narration": "Por ejemplo: si ganas 300 pesos diarios y llevas 6 meses, son unos 2 mil 250 pesos. Y los primeros 3 mil 519 pesos de tu aguinaldo no pagan ISR.",
+      "narration": "Por ejemplo: si ganas 300 pesos diarios y llevas 6 meses, son unos 2 mil 250 pesos. Y los primeros 3 mil 519 pesos de tu aguinaldo no pagan impuestos.",
       "scene": "pexels:6952468",
       "scene2": "pexels:6271249"
     },
