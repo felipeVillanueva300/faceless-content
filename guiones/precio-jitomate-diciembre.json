@@ -5,47 +5,47 @@
   "beats": [
     {
       "narration": "Y en algunas tiendas ya pasa de 100. ¿Por qué?",
-      "scene": "fresh tomatoes at market stall",
-      "scene2": "woman choosing tomatoes at market"
+      "scene": "pexels:31331231",
+      "scene2": "pile of red tomatoes at grocery store"
     },
     {
       "narration": "Según el INEGI, es la subida más fuerte desde 1996. Y son tres razones.",
-      "scene": "tomatoes close up in crate",
-      "scene2": "vegetable vendor at outdoor market"
+      "scene": "pexels:37165550",
+      "scene2": "red tomatoes on market table"
     },
     {
       "narration": "Uno: las heladas de finales de noviembre dañaron cultivos a cielo abierto. Hay menos cosecha.",
-      "scene": "frost on plants in field",
+      "scene": "frost covered leaves close up",
       "scene2": "farmer walking in vegetable field"
     },
     {
       "narration": "Dos: en esta época el Bajío casi no produce. Buena parte viene de Sinaloa, y el flete hasta tu mercado cuesta más.",
-      "scene": "truck driving on highway",
+      "scene": "pixabay:8359",
       "scene2": "workers loading boxes into truck"
     },
     {
       "narration": "Tres: en Sinaloa sembraron menos este ciclo, en parte por el arancel que Estados Unidos le puso al jitomate mexicano.",
-      "scene": "tomato greenhouse rows",
-      "scene2": "farm worker harvesting tomatoes"
+      "scene": "pexels:33445271",
+      "scene2": "pexels:33445432"
     },
     {
       "narration": "Mucha gente culpa a la exportación. Sí compite por el producto, pero el fondo del problema es que este año hay menos jitomate.",
-      "scene": "shipping containers at port",
-      "scene2": "man thinking looking at vegetables"
+      "scene": "pixabay:23215",
+      "scene2": "pexels:16830190"
     },
     {
       "narration": "¿Cuándo baja? Nadie da fecha: depende del clima y de qué tan rápido entre la nueva cosecha.",
-      "scene": "cloudy sky over farmland",
+      "scene": "pexels:12204757",
       "scene2": "woman shopping vegetables in supermarket"
     },
     {
       "narration": "Mientras, compara: en el tianguis o la Central suele salir más barato que en el súper, y para salsas y guisos te sirve el jitomate maduro o de segunda.",
-      "scene": "woman cooking salsa in kitchen",
-      "scene2": "chopping tomatoes on cutting board"
+      "scene": "pexels:39765951",
+      "scene2": "pexels:6286096"
     },
     {
       "narration": "¿A cuánto lo compraste tú, y en qué estado? Cuéntanos en comentarios.",
-      "scene": "woman typing message on phone smiling"
+      "scene": "pixabay:168343"
     }
   ],
   "cards": [
