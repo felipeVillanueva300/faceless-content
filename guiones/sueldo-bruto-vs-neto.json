@@ -4,24 +4,24 @@
   "hook_card": "SI GANAS 10 MIL, NO GANAS 10 MIL",
   "beats": [
     {
-      "narration": "Esos 10 mil son tu sueldo bruto. Antes de pagarte, tu patrón te descuenta impuestos y tu cuota del Seguro Social.",
+      "narration": "Esos 10 mil son tu sueldo bruto.",
       "scene": "pexels:6099811",
       "scene2": "pexels:27155328"
     },
     {
-      "narration": "Lo que cae en tu cuenta es tu sueldo neto, lo que de verdad te llega.",
-      "scene": "pexels:6898096",
-      "scene2": "smiling woman looking at smartphone at home"
+      "narration": "Antes de pagarte, tu patrón te descuenta impuestos y tu cuota del Seguro Social. Lo que cae en tu cuenta es tu sueldo neto, lo que de verdad te llega.",
+      "scene": "accountant working on laptop",
+      "scene2": "pexels:6898096"
     },
     {
       "narration": "Con 10 mil al mes y prestaciones de ley, este año te descuentan unos 450 pesos: te llegan como 9 mil 550.",
       "scene": "pexels:5301816",
-      "scene2": "calculator and documents on desk"
+      "scene2": "person using calculator at kitchen table"
     },
     {
       "narration": "Y eso porque, a ese nivel, el subsidio al empleo te baja el impuesto.",
-      "scene": "office worker reviewing papers at desk",
-      "scene2": "accountant working on laptop"
+      "scene": "businesswoman reading report in office",
+      "scene2": "pexels:6100897"
     },
     {
       "narration": "Pero entre más ganas, más te quitan. Si ganas 20 mil, te llegan como 17 mil: casi 3 mil pesos menos cada mes.",
