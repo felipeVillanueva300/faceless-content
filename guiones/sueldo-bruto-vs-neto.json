@@ -1,0 +1,52 @@
+{
+  "_como_usar": "Guion FIJO (idea del asistente de Meta, 7 dic 2026, con números corregidos: Meta decía 1,200 de descuento con 10 mil). Cálculo 2026, mensual, prestaciones de ley (factor 1.0493): tarifa art. 96 (Anexo 8 RMF 2026: 7,168.52 / 420.95 / 10.88%; 17,533.65 / 1,856.84 / 21.36%), subsidio al empleo 535.65 hasta 11,492.66, cuota obrera IMSS 2.375% del SBC + 0.40% del excedente de 3 UMA (117.31). 10,000 → ISR 193 + IMSS 249 = 442 → neto ≈ 9,557. 20,000 → ISR 2,384 + IMSS 540 = 2,923 → neto ≈ 17,077. Sin 'ISR' en la voz (sonaba raro). rehacer_id: guiones/sueldo-bruto-vs-neto.json",
+  "hook": "Si ganas 10 mil pesos al mes, no ganas 10 mil. ¿Haces tu presupuesto con el bruto o con el neto?",
+  "hook_card": "SI GANAS 10 MIL, NO GANAS 10 MIL",
+  "beats": [
+    {
+      "narration": "Esos 10 mil son tu sueldo bruto. Antes de pagarte, tu patrón te descuenta impuestos y tu cuota del IMSS. Lo que cae en tu cuenta es tu sueldo neto, lo que de verdad te llega.",
+      "scene": "woman reading documents at kitchen table",
+      "scene2": "man looking at phone surprised"
+    },
+    {
+      "narration": "Con 10 mil al mes y prestaciones de ley, este año te descuentan unos 450 pesos: te llegan como 9 mil 550. Y eso porque, a ese nivel, el subsidio al empleo te baja el impuesto.",
+      "scene": "hand writing numbers on paper",
+      "scene2": "person using banking app on phone"
+    },
+    {
+      "narration": "Pero entre más ganas, más te quitan. Si ganas 20 mil, te llegan como 17 mil: casi 3 mil pesos menos cada mes.",
+      "scene": "young professional working at laptop in office",
+      "scene2": "worried man looking at laptop at home"
+    },
+    {
+      "narration": "Búscalo en tu recibo de nómina, en la línea que dice neto a pagar. Si tienes crédito Infonavit o fondo de ahorro, ahí también te descuentan. Ese neto es tu número real, y con ese haces tu presupuesto.",
+      "scene": "person holding receipt paper close up",
+      "scene2": "woman writing budget in notebook"
+    },
+    {
+      "narration": "¿Cuánto te llega a ti de verdad? Revisa tu recibo y cuéntanos en comentarios cuánto te descuentan.",
+      "scene": "woman typing message on phone smiling"
+    }
+  ],
+  "cards": [
+    {
+      "big": "SUELDO NETO",
+      "small": "lo que de verdad te llega",
+      "beat": 1
+    },
+    {
+      "big": "20 MIL",
+      "small": "te llegan como 17 mil",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Si ganas 10 mil, no ganas 10 mil: sueldo bruto vs neto",
+  "concepto": "diferencia entre sueldo bruto y neto y cuánto te descuentan",
+  "topic": "sueldo-bruto-vs-neto-2026",
+  "broll_keywords": "payslip office worker budget",
+  "categoria": "tramites",
+  "formato": "El dato que sorprende",
+  "musica": "bg7.mp3",
+  "caption": "Si ganas 10 mil, no te llegan 10 mil: sueldo bruto vs neto\n\n💼 Bruto: lo que dice tu contrato. Neto: lo que cae en tu cuenta.\n📉 10 mil brutos al mes → te llegan como $9,550 (ISR con subsidio al empleo + cuota del IMSS, 2026).\n📉 20 mil brutos → te llegan como $17,000: casi 3 mil menos.\n🧾 En tu recibo búscalo como «Neto a pagar». El crédito Infonavit o el fondo de ahorro descuentan más.\n✅ Haz tu presupuesto con el neto, no con el bruto.\n\nCálculo aproximado con prestaciones de ley 2026.\n\n¿Cuánto te descuentan a ti? 👇\n\n#finanzaspersonales #dineromexico #nomina #sueldo #presupuesto"
+}
