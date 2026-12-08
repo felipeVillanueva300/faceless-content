@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Guion FIJO (8 dic 2026). Fuentes: El Financiero 2 dic (Central de Abasto CDMX 1 dic: bola 18→70 $/kg, saladette 13.33→58.33, heladas + demanda de exportación); INEGI 1a quincena nov: +98.12% anual, el mayor aumento desde 1996 (GCMA/Uniradio); GCMA: clima adverso dañó cultivos a cielo abierto; CAADES: menos hectáreas en Sinaloa (otoño-invierno), en parte por la cuota compensatoria de EE. UU. de 17.09% (jul 2025); Canacintra: el Bajío casi no produce en esta temporada, viene de Sinaloa (fletes); Profeco (Quién es Quién): máximo 109.50 $/kg en CDMX 3 dic; más barato en SuperISSSTE, Central de Abasto y tianguis que en supermercados. Sin fecha oficial de baja. rehacer_id: guiones/precio-jitomate-diciembre.json",
+  "hook": "Hace un año, el kilo de jitomate costaba 18 pesos en la Central de Abasto. Hoy, 70 o más.",
+  "hook_card": "DE 18 A 70 PESOS EL KILO",
+  "beats": [
+    {
+      "narration": "Y en algunas tiendas ya pasa de 100. ¿Por qué?",
+      "scene": "fresh tomatoes at market stall",
+      "scene2": "woman choosing tomatoes at market"
+    },
+    {
+      "narration": "Según el INEGI, es la subida más fuerte desde 1996. Y son tres razones.",
+      "scene": "tomatoes close up in crate",
+      "scene2": "vegetable vendor at outdoor market"
+    },
+    {
+      "narration": "Uno: las heladas de finales de noviembre dañaron cultivos a cielo abierto. Hay menos cosecha.",
+      "scene": "frost on plants in field",
+      "scene2": "farmer walking in vegetable field"
+    },
+    {
+      "narration": "Dos: en esta época el Bajío casi no produce. Buena parte viene de Sinaloa, y el flete hasta tu mercado cuesta más.",
+      "scene": "truck driving on highway",
+      "scene2": "workers loading boxes into truck"
+    },
+    {
+      "narration": "Tres: en Sinaloa sembraron menos este ciclo, en parte por el arancel que Estados Unidos le puso al jitomate mexicano.",
+      "scene": "tomato greenhouse rows",
+      "scene2": "farm worker harvesting tomatoes"
+    },
+    {
+      "narration": "Mucha gente culpa a la exportación. Sí compite por el producto, pero el fondo del problema es que este año hay menos jitomate.",
+      "scene": "shipping containers at port",
+      "scene2": "man thinking looking at vegetables"
+    },
+    {
+      "narration": "¿Cuándo baja? Nadie da fecha: depende del clima y de qué tan rápido entre la nueva cosecha.",
+      "scene": "cloudy sky over farmland",
+      "scene2": "woman shopping vegetables in supermarket"
+    },
+    {
+      "narration": "Mientras, compara: en el tianguis o la Central suele salir más barato que en el súper, y para salsas y guisos te sirve el jitomate maduro o de segunda.",
+      "scene": "woman cooking salsa in kitchen",
+      "scene2": "chopping tomatoes on cutting board"
+    },
+    {
+      "narration": "¿A cuánto lo compraste tú, y en qué estado? Cuéntanos en comentarios.",
+      "scene": "woman typing message on phone smiling"
+    }
+  ],
+  "cards": [
+    {
+      "big": "DESDE 1996",
+      "small": "la subida más fuerte",
+      "beat": 2
+    },
+    {
+      "big": "SINALOA",
+      "small": "sembraron menos",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "¿Por qué el jitomate pasó de 18 a 70 pesos el kilo?",
+  "concepto": "por qué subió tanto el precio del jitomate en diciembre",
+  "topic": "precio-jitomate-diciembre-2026",
+  "broll_keywords": "tomatoes market farm",
+  "categoria": "noticias",
+  "formato": "El dato que sorprende",
+  "musica": "bg8.mp3",
+  "caption": "¿Por qué el jitomate pasó de 18 a 70 pesos el kilo? 🍅\n\n📈 Central de Abasto CDMX: el kilo de jitomate bola pasó de $18 (dic 2025) a $70 (1 dic 2026). En algunas tiendas ya rebasa los $100.\n❄️ Heladas de finales de noviembre: dañaron cultivos a cielo abierto.\n🚚 En esta época el Bajío casi no produce: buena parte viene de Sinaloa y el flete cuesta más.\n🌱 Sinaloa sembró menos este ciclo, en parte por el arancel de EE. UU. al jitomate mexicano.\n🇺🇸 La exportación compite por el producto, pero el fondo es que hay menos jitomate.\n🛒 Compara: en tianguis y la Central suele salir más barato que en el súper. Revisa «Quién es Quién en los Precios» de Profeco.\n\nDatos: INEGI, El Financiero, Profeco, productores de Sinaloa.\n\n¿A cuánto lo compraste tú y en qué estado? 👇\n\n#jitomate #preciosmexico #inflacion #finanzaspersonales #dineromexico"
+}
