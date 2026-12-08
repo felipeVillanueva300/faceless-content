@@ -1,0 +1,57 @@
+{
+  "_como_usar": "Guion FIJO (8 dic 2026) que rehace 'Cómo quitar las comisiones ocultas de tu cuenta de débito' (daily-20261207-182621, recomendaba solo Nu). Fuentes Banxico: art. 48 Bis 2 LIC y Circular 22/2010 obligan a todo banco que recibe depósitos a la vista de personas físicas a ofrecer Cuenta Básica de Nómina y Cuenta Básica para el Público en General, sin comisiones por apertura y mantenimiento; la de nómina no pide monto de apertura ni saldo promedio mínimo; la del público en general puede pedir saldo mínimo y, si no se mantiene 3 meses, el banco puede cerrarla. Portabilidad de nómina: prohibido cobrar comisión. Lista por banco: banxico.org.mx/CuentasBasicas. Quejas: Condusef. rehacer_id: guiones/cuenta-basica-sin-comisiones.json",
+  "hook": "¿Tu banco te cobra por no tener el saldo mínimo? Pídele una cuenta que, por ley, no te puede cobrar por tenerla.",
+  "hook_card": "TU BANCO TE COBRA POR NO TENER SALDO",
+  "beats": [
+    {
+      "narration": "Esa comisión sale en tu estado de cuenta como manejo de cuenta o saldo mínimo.",
+      "scene": "worried woman reading phone at home",
+      "scene2": "man frowning at laptop screen"
+    },
+    {
+      "narration": "Pero todos los bancos que reciben depósitos, como BBVA, Banamex, Banorte, BanCoppel o Santander, están obligados a ofrecerte una cuenta básica.",
+      "scene": "customer talking to bank teller",
+      "scene2": "woman walking on city street with phone"
+    },
+    {
+      "narration": "Se llama cuenta básica: abrirla y mantenerla no te cuesta. Y si es de nómina, tampoco te piden saldo mínimo.",
+      "scene": "smiling woman using smartphone",
+      "scene2": "young man paying with card at store"
+    },
+    {
+      "narration": "Pídela por su nombre en tu banco. En la página del Banco de México viene cómo se llama en cada uno.",
+      "scene": "woman using laptop at kitchen table",
+      "scene2": "person typing on laptop close up"
+    },
+    {
+      "narration": "Y si tu nómina cae en una cuenta que te cobra, puedes cambiarla a otro banco sin costo con la portabilidad de nómina. Si te ponen trabas, quéjate en Condusef.",
+      "scene": "office worker smiling at desk",
+      "scene2": "couple reviewing finances at home"
+    },
+    {
+      "narration": "¿Cuánto te cobra tu banco al mes? Cuéntanos en comentarios.",
+      "scene": "woman typing message on phone smiling"
+    }
+  ],
+  "cards": [
+    {
+      "big": "CUENTA BÁSICA",
+      "small": "abrirla y mantenerla: $0",
+      "beat": 3
+    },
+    {
+      "big": "PORTABILIDAD",
+      "small": "cambiar tu nómina es gratis",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Tu banco no te puede cobrar por esta cuenta: la cuenta básica",
+  "concepto": "cuenta básica sin comisiones y portabilidad de nómina",
+  "topic": "cuenta-basica-sin-comisiones",
+  "broll_keywords": "bank account phone fees",
+  "categoria": "tramites",
+  "formato": "Lo que te toca",
+  "musica": "bg5.mp3",
+  "caption": "¿Tu banco te cobra por no tener el saldo mínimo? Pide la cuenta básica 🏦\n\n✅ Todos los bancos que reciben depósitos (BBVA, Banamex, Banorte, BanCoppel, Santander…) están obligados por ley a ofrecer una cuenta básica.\n💸 Abrirla y mantenerla no tiene comisión.\n💼 La cuenta básica de nómina no pide saldo mínimo.\n🔁 Cambiar tu nómina a otro banco (portabilidad) es gratis.\n📋 En la página de Banxico, «Cuentas bancarias básicas», viene cómo se llama en cada banco. Si te ponen trabas: Condusef.\n\nOjo: son cuentas con servicios básicos y límites; pregunta las condiciones en tu banco.\n\n¿Cuánto te cobra tu banco al mes? 👇\n\n#finanzaspersonales #dineromexico #comisionesbancarias #cuentabasica #banxico"
+}
