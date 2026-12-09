@@ -5,47 +5,46 @@
   "beats": [
     {
       "narration": "Parte 3 de 5 de Tu auto sin sustos.",
-      "scene": "two cars minor collision on street",
-      "scene2": "damaged car bumper close up"
+      "scene": "pexels:12753260",
+      "scene2": "dented car door"
     },
     {
       "narration": "Primero, tu seguridad: prende las intermitentes y pon tus triángulos. Si hay heridos, llama al 911.",
-      "scene": "car hazard lights blinking at night",
-      "scene2": "warning triangle on road"
+      "scene": "pexels:32124594"
     },
     {
       "narration": "Y no muevas a un herido, salvo que corra peligro ahí donde está.",
-      "scene": "ambulance driving at night",
-      "scene2": "paramedics walking to ambulance"
+      "scene": "pexels:10161809"
     },
     {
       "narration": "Después, llama a tu aseguradora antes de discutir o arreglarte con nadie. Pide y anota tu número de siniestro.",
-      "scene": "man talking on phone next to car",
-      "scene2": "woman writing notes in notebook"
+      "scene": "pexels:5636178",
+      "scene2": "pexels:6781906"
     },
     {
       "narration": "Toma fotos de los autos, las placas, los daños y el lugar. Y no abandones tu auto hasta que llegue el ajustador.",
-      "scene": "person taking photo of car with phone",
-      "scene2": "car scratches close up"
+      "scene": "pexels:7108923",
+      "scene2": "pexels:4863264"
     },
     {
       "narration": "En la Ciudad de México, si solo hay daños y los autos sí pueden moverse, el reglamento te pide orillarlos para liberar el tránsito.",
-      "scene": "city traffic jam at dusk",
-      "scene2": "car parking on side of street"
+      "scene": "busy avenue traffic in latin american city",
+      "scene2": "pexels:40049443"
     },
     {
       "narration": "No firmes nada que no entiendas, ni aceptes culpas por presión. El ajustador te da el pase al taller y, si hace falta, el pase médico.",
-      "scene": "man reading paper document in car",
+      "scene": "insurance adjuster inspecting car",
       "scene2": "mechanic working in car repair shop"
     },
     {
       "narration": "Si no hay acuerdo, en la Ciudad de México el caso pasa al juez cívico. Y si no te convence tu aseguradora, puedes quejarte ante la CONDUSEF.",
-      "scene": "people talking at office counter",
-      "scene2": "woman on phone at desk"
+      "scene": "pexels:7491320",
+      "scene2": "customer service agent with headset"
     },
     {
       "narration": "Cada estado tiene su reglamento. ¿Desde cuál nos ves? Mañana, parte 4: los montachoques.",
-      "scene": "woman typing on smartphone"
+      "scene": "pexels:7252525",
+      "scene2": "pexels:17586685"
     }
   ],
   "cards": [

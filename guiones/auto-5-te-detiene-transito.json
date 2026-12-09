@@ -5,47 +5,48 @@
   "beats": [
     {
       "narration": "Parte 5 de 5 de Tu auto sin sustos.",
-      "scene": "police car lights at night",
-      "scene2": "car stopped on roadside"
+      "scene": "flashing emergency lights at night",
+      "scene2": "pexels:32698818"
     },
     {
       "narration": "En la Ciudad de México, el agente se tiene que identificar con su nombre y su número de placa, y decirte qué artículo violaste.",
-      "scene": "traffic officer directing cars",
-      "scene2": "man showing id badge"
+      "scene": "pexels:7714291",
+      "scene2": "police officer writing ticket"
     },
     {
       "narration": "Te puede pedir licencia, tarjeta de circulación y póliza de seguro, y te las tiene que regresar.",
-      "scene": "driver handing documents through car window",
-      "scene2": "hands holding printed document"
+      "scene": "pexels:7362635",
+      "scene2": "driver license card close up"
     },
     {
       "narration": "La excepción: si tu auto trae placas de otro estado, ahí sí te pueden retener la licencia, la tarjeta o la placa de adelante.",
-      "scene": "car license plate close up",
-      "scene2": "cars parked on city street"
+      "scene": "pexels:37672719",
+      "scene2": "pexels:39268159"
     },
     {
       "narration": "La multa no se le paga en efectivo al agente: se paga en la Tesorería, en línea, o con su terminal electrónica.",
-      "scene": "person paying with card terminal",
-      "scene2": "person using laptop at home"
+      "scene": "pexels:8830801",
+      "scene2": "pexels:8421355"
     },
     {
       "narration": "Y si la pagas dentro de los primeros 30 días, tiene 50% de descuento.",
-      "scene": "calendar on desk close up",
+      "scene": "pexels:19798260",
       "scene2": "woman smiling looking at phone"
     },
     {
       "narration": "¿Dudas del agente? Verifícalo con Locatel. En el Estado de México, desde noviembre de 2025, solo las agentes mujeres pueden poner multas.",
-      "scene": "woman talking on phone at desk",
-      "scene2": "female police officer"
+      "scene": "call center operator headset",
+      "scene2": "female police officer standing"
     },
     {
       "narration": "En carretera federal revisa la Guardia Nacional, y tu boleta debe traer el nombre, grado y firma de quien te multa.",
-      "scene": "highway through mountains aerial",
-      "scene2": "hand signing paper form"
+      "scene": "pexels:29760616",
+      "scene2": "pixabay:8256"
     },
     {
       "narration": "Cada estado tiene su reglamento. ¿De qué estado quieres que revisemos las reglas? Escríbelo en comentarios.",
-      "scene": "woman typing on smartphone"
+      "scene": "pexels:5252438",
+      "scene2": "pexels:6000606"
     }
   ],
   "cards": [
