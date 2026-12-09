@@ -20,13 +20,13 @@
     },
     {
       "narration": "Y tus contactos: en Ajustes, Google, busca Sincronización de los Contactos de Google y activa la copia.",
-      "scene": "man scrolling smartphone on sofa",
+      "scene": "pexels:6031853",
       "scene2": "pexels:6611949"
     },
     {
       "narration": "Y en el iPhone, activa Fotos en iCloud. Ojo: iCloud trae solo 5 gigas gratis.",
-      "scene": "iphone photos app gallery",
-      "scene2": "person using phone at cafe"
+      "scene": "pexels:6443842",
+      "scene2": "pexels:6272899"
     },
     {
       "narration": "Si no te alcanza, pásalas por cable a una computadora: es gratis.",
@@ -35,7 +35,7 @@
     },
     {
       "narration": "Y tus chats: en WhatsApp, Ajustes, Chats, Copia de seguridad.",
-      "scene": "young woman texting on bus",
+      "scene": "pexels:8947147",
       "scene2": "young man using smartphone at home"
     },
     {
