@@ -1,0 +1,71 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Salario mínimo 2027 (anuncio del 7 dic 2026; Conasami 'Salario mínimo aumenta 10.5% en 2027 y alcanza 10,588 pesos mensuales'; Presidencia: '348.12 pesos el general y 462.91 en frontera'), vigente desde el 1 ene 2027 — confirmar publicación en el DOF antes de publicar el video. Jornada máxima 46 h desde el 1 ene 2027 sin reducir sueldos ni prestaciones (DOF 1 may 2026, transitorios 2o y 7o). IMSS (boletín 632/2025): dar de baja en diciembre para recontratar en enero es una 'práctica totalmente irregular'. Vigencia de derechos en la página o app del IMSS. Parte 4 de 4. rehacer_id: guiones/arranca-4-primer-recibo.json",
+  "hook": "Tu primera quincena de 2027 llega con cambios. Revisa estas 3 cosas en tu recibo.",
+  "hook_card": "REVISA TU PRIMER RECIBO DE 2027",
+  "beats": [
+    {
+      "narration": "Parte 4 de 4 de Arranca 2027.",
+      "scene": "man reading payslip at desk",
+      "scene2": "woman checking phone at office"
+    },
+    {
+      "narration": "Uno: si ganas el salario mínimo, desde el 1 de enero no puede ser menos de 348 pesos con 12 centavos al día.",
+      "scene": "factory worker at assembly line",
+      "scene2": "cashier working at grocery store"
+    },
+    {
+      "narration": "En la frontera norte, 462 pesos con 91 centavos. Al mes, en el resto del país, unos 10 mil 588 pesos.",
+      "scene": "border city street traffic",
+      "scene2": "workers walking into factory"
+    },
+    {
+      "narration": "Dos: tu semana laboral máxima ya es de 46 horas, y por eso no te pueden bajar el sueldo ni tus prestaciones.",
+      "scene": "office clock on wall",
+      "scene2": "team working in office"
+    },
+    {
+      "narration": "Tres: que sigas dado de alta en el Seguro Social.",
+      "scene": "doctor clinic waiting room"
+    },
+    {
+      "narration": "Según el IMSS, dar de baja en diciembre para recontratar en enero es una práctica irregular.",
+      "scene": "hospital reception desk",
+      "scene2": "employees leaving office building"
+    },
+    {
+      "narration": "Revisa tu vigencia en la página o la app del IMSS. Si algo no cuadra, pide asesoría gratis en la Profedet.",
+      "scene": "woman using smartphone at home office",
+      "scene2": "man using laptop at night"
+    },
+    {
+      "narration": "¿Qué cambió en tu recibo? Cuéntanos. Y mañana arranca la serie Sal de deudas.",
+      "scene": "young man smiling reading phone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "348 PESOS",
+      "small": "con 12 centavos al día: salario mínimo 2027",
+      "beat": 2
+    },
+    {
+      "big": "46 HORAS",
+      "small": "a la semana, sin bajar tu sueldo",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Arranca 2027 (4/4): 3 cosas que debes revisar en tu primer recibo de 2027",
+  "caption": "Tu primer recibo de 2027: revisa estas 3 cosas 👇\n\n1️⃣ Salario mínimo 2027 desde el 1 de enero: $348.12 al día en la zona general (unos $10,588 al mes) y $462.91 en la Zona Libre de la Frontera Norte.\n2️⃣ La semana laboral máxima ya es de 46 horas, y no te pueden bajar el sueldo ni las prestaciones.\n3️⃣ Que sigas dado de alta en el IMSS: según el IMSS, dar de baja en diciembre para recontratar en enero es una práctica irregular. Revisa tu vigencia en la página o la app del IMSS.\n☎️ Si algo no cuadra: Profedet o la procuraduría del trabajo de tu estado (asesoría gratis).\n\n¿Qué cambió en tu recibo? 👇\n\n📚 Parte 4 de 4 de «Arranca 2027». ¿Te faltó alguna? Están en el perfil.\n\n#finanzaspersonales #dineromexico #ahorro #trabajo #Arranca2027",
+  "concepto": "qué revisar en el primer recibo de nómina de 2027",
+  "topic": "arranca-primer-recibo-2027-salario-minimo-46-horas-imss",
+  "broll_keywords": "payslip worker office",
+  "categoria": "serie",
+  "formato": "Alerta con fecha límite",
+  "serie": {
+    "nombre": "Arranca 2027",
+    "total": "4",
+    "parte": "4"
+  },
+  "musica": "bg8.mp3"
+}

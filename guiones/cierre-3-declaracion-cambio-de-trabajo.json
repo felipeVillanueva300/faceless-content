@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. LISR art. 98 fr. III: el asalariado está obligado a presentar declaración anual cuando a) obtenga otros ingresos acumulables, b) avise al patrón que la presentará, c) 'dejen de prestar servicios antes del 31 de diciembre ... o ... a dos o más empleadores en forma simultánea', d) ingresos del extranjero, e) 'ingresos anuales ... que excedan de $400,000.00'. Art. 97: el patrón hace el cálculo anual solo si trabajaste con él todo el año. Art. 150: se presenta en abril del año siguiente. Parte 3 de 4. rehacer_id: guiones/cierre-3-declaracion-cambio-de-trabajo.json",
+  "hook": "Si este año cambiaste de trabajo, en abril estás obligado a presentar tu declaración anual.",
+  "hook_card": "¿CAMBIASTE DE TRABAJO EN 2026?",
+  "beats": [
+    {
+      "narration": "Parte 3 de 4 de Cierra el año.",
+      "scene": "man carrying box leaving office",
+      "scene2": "woman starting new job office"
+    },
+    {
+      "narration": "Lo dice la ley del impuesto sobre la renta: si dejaste un trabajo antes del 31 de diciembre, tienes que presentar tu declaración anual.",
+      "scene": "office worker packing desk",
+      "scene2": "man shaking hands at job interview"
+    },
+    {
+      "narration": "Lo mismo si tuviste dos patrones al mismo tiempo, o si ganaste más de 400 mil pesos en el año.",
+      "scene": "busy professional working two laptops",
+      "scene2": "woman working late at office"
+    },
+    {
+      "narration": "¿Por qué? Cada patrón te calculó el impuesto por su lado, y nadie hizo el ajuste del año completo.",
+      "scene": "accountant reviewing papers",
+      "scene2": "person using calculator with documents"
+    },
+    {
+      "narration": "Al juntar todo, te puede salir saldo a favor, o una diferencia por pagar.",
+      "scene": "young man reading letter at home",
+      "scene2": "woman checking laptop at kitchen table"
+    },
+    {
+      "narration": "Se presenta en abril, en la página del SAT, con tu RFC y tu contraseña o tu firma electrónica.",
+      "scene": "person typing password on laptop",
+      "scene2": "hands typing on laptop keyboard"
+    },
+    {
+      "narration": "Desde ahora, junta tus recibos de nómina de cada trabajo, y tus facturas de gastos médicos, como vimos en la parte 1.",
+      "scene": "folder with organized documents",
+      "scene2": "woman organizing papers on desk"
+    },
+    {
+      "narration": "¿Cambiaste de trabajo este año? Mañana, la última parte: tu fondo de emergencia para 2027.",
+      "scene": "young woman smiling with laptop at cafe"
+    }
+  ],
+  "cards": [
+    {
+      "big": "DECLARACIÓN ANUAL",
+      "small": "si dejaste un trabajo antes del 31 de diciembre",
+      "beat": 2
+    },
+    {
+      "big": "400 MIL PESOS",
+      "small": "o más en el año: también declaras",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Cierra el año (3/4): Si cambiaste de trabajo en 2026, en abril te toca declarar",
+  "caption": "¿Cambiaste de trabajo en 2026? En abril te toca declarar 👇\n\n📜 Ley del ISR (art. 98): estás obligado a presentar declaración anual si dejaste un trabajo antes del 31 de diciembre, si tuviste dos patrones al mismo tiempo, si ganaste más de $400,000 en el año o si tuviste otros ingresos además del sueldo.\n🧮 Cada patrón calculó tu impuesto por su lado; nadie hizo el ajuste del año completo.\n💰 Al juntar todo te puede salir saldo a favor o una diferencia por pagar.\n💻 Se presenta en abril de 2027 en la página del SAT, con RFC y contraseña o e.firma.\n📂 Junta tus recibos de nómina de cada trabajo y tus facturas deducibles.\n\n¿Cambiaste de trabajo este año? 👇\n\n📚 Parte 3 de 4 de «Cierra el año». Sígueme para la parte 4.\n\n#finanzaspersonales #dineromexico #SAT #ahorro #CierraElAño",
+  "concepto": "declaración anual obligatoria si cambiaste de trabajo",
+  "topic": "cierre-declaracion-anual-obligatoria-cambio-de-trabajo",
+  "broll_keywords": "office job change tax",
+  "categoria": "serie",
+  "formato": "Alerta con fecha límite",
+  "serie": {
+    "nombre": "Cierra el año",
+    "total": "4",
+    "parte": "3"
+  },
+  "musica": "bg8.mp3"
+}

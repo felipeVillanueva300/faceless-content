@@ -1,0 +1,78 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (¿Clonaron tu tarjeta de crédito?): 'No pierdas de vista tu tarjeta al realizar pagos' y 'pide que te lleven la terminal a tu mesa o bien paga directamente en caja'; reclamar en la UNE del banco, 'hasta 90 días naturales contados a partir de la fecha en que se realizó el cargo'. CONDUSEF (vía UnoTV, 20 mar 2026): revisar que la terminal no tenga elementos extraños y activar notificaciones. CONDUSEF (tarjetas virtuales): la tarjeta digital se puede activar y desactivar. Profeco: pagos sin contacto con teléfono o reloj. Parte 2 de 4. rehacer_id: guiones/cierre-2-clonacion.json",
+  "hook": "En la cena de fin de año, tu tarjeta puede regresar clonada.",
+  "hook_card": "QUE NO SE LLEVEN TU TARJETA",
+  "beats": [
+    {
+      "narration": "Parte 2 de 4 de Cierra el año.",
+      "scene": "waiter in restaurant at night",
+      "scene2": "friends having dinner in restaurant"
+    },
+    {
+      "narration": "La regla de la CONDUSEF es simple: no pierdas de vista tu tarjeta cuando pagas.",
+      "scene": "hand holding credit card at table",
+      "scene2": "customer handing card to waiter"
+    },
+    {
+      "narration": "En el restaurante, pide que te traigan la terminal a la mesa, o paga directo en la caja.",
+      "scene": "waiter bringing card machine to table",
+      "scene2": "cashier at restaurant counter"
+    },
+    {
+      "narration": "En la gasolinera, pide que te cobren frente a ti, sin que tu tarjeta se vaya a otro lado.",
+      "scene": "gas station attendant fueling car",
+      "scene2": "car at gas station pump"
+    },
+    {
+      "narration": "Revisa que la terminal no tenga piezas raras o sueltas.",
+      "scene": "close up card payment terminal",
+      "scene2": "hand inserting card in terminal"
+    },
+    {
+      "narration": "Y activa las notificaciones de tu banco: así ves cada cargo al momento.",
+      "scene": "phone notification on screen",
+      "scene2": "man checking phone in car"
+    },
+    {
+      "narration": "Si puedes, paga con el celular o con tu tarjeta digital, que puedes apagar cuando quieras.",
+      "scene": "paying with smartphone contactless",
+      "scene2": "woman using banking app"
+    },
+    {
+      "narration": "¿Ves un cargo que no hiciste? Repórtalo a tu banco de inmediato. Tienes hasta 90 días para reclamarlo.",
+      "scene": "worried man looking at phone at night",
+      "scene2": "woman calling bank on phone"
+    },
+    {
+      "narration": "¿Te ha pasado? Mañana, parte 3: si cambiaste de trabajo este año, en abril te toca declarar.",
+      "scene": "couple toasting at dinner table"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NO PIERDAS DE VISTA",
+      "small": "tu tarjeta cuando pagas",
+      "beat": 2
+    },
+    {
+      "big": "90 DÍAS",
+      "small": "para reclamar un cargo",
+      "beat": 8
+    }
+  ],
+  "graphics": [],
+  "title": "Cierra el año (2/4): Que no te clonen la tarjeta en restaurantes y gasolineras",
+  "caption": "Que no te clonen la tarjeta en las cenas de fin de año 👇\n\n👀 CONDUSEF: no pierdas de vista tu tarjeta cuando pagas.\n🍽️ En el restaurante, pide la terminal a la mesa o paga directo en caja.\n⛽ En la gasolinera, que te cobren frente a ti.\n🔍 Revisa que la terminal no tenga piezas raras o sueltas.\n🔔 Activa las notificaciones de tu banco.\n📱 Paga con el celular o con tu tarjeta digital (la apagas cuando quieras).\n⚠️ ¿Un cargo que no hiciste? Repórtalo de inmediato: tienes hasta 90 días para reclamarlo.\n\n¿Te ha pasado? 👇\n\n📚 Parte 2 de 4 de «Cierra el año». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #SAT #ahorro #CierraElAño",
+  "concepto": "evitar la clonación de tarjetas en restaurantes y gasolineras",
+  "topic": "cierre-clonacion-tarjeta-restaurantes-gasolineras",
+  "broll_keywords": "restaurant card payment",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Cierra el año",
+    "total": "4",
+    "parte": "2"
+  },
+  "tema_fraude": true,
+  "musica": "bg7.mp3"
+}

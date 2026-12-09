@@ -1,0 +1,73 @@
+{
+  "_como_usar": "Video DIARIO (no es de serie) para el 17 o 18 dic 2026. Verificado el 9 dic 2026. SSPC, unidad de policía cibernética (alerta del 20 dic 2025, vía Ovaciones y Enfoque Monterrey): fraudes con 'boletos de viaje ... supuestos descuentos exclusivos'; desconfiar de quien solo acepta 'depósitos o transferencias', de perfiles recientes, y verificar el sitio oficial; reportar al banco y denunciar con la policía cibernética del estado. Canapat (Aguascalientes, 18 abr 2026): venta por redes con pago a cuenta de particular o en tienda de conveniencia, la víctima se entera en la central; comprar solo en sitio oficial, taquilla o puntos autorizados. Ómnibus de México (vía Luz Noticias, 9 jul 2026): 'ninguna línea comercial seria comercializa boletos' por redes; páginas clonadas con promociones de hasta 50%; piden depósito a cuenta personal y bloquean. Sin nombrar marcas. rehacer_id: guiones/boletos-autobus-falsos.json",
+  "hook": "Boletos de autobús a mitad de precio en Facebook, para ir a ver a tu familia: así es el fraude.",
+  "hook_card": "BOLETOS DE AUTOBÚS A MITAD DE PRECIO",
+  "beats": [
+    {
+      "narration": "Las autoridades alertan por este engaño en temporada de viajes.",
+      "scene": "bus terminal with travelers",
+      "scene2": "people boarding intercity bus"
+    },
+    {
+      "narration": "Ves una página que parece de una línea de autobuses, con descuentos de hasta 50%.",
+      "scene": "scrolling social media on phone",
+      "scene2": "woman looking at phone surprised"
+    },
+    {
+      "narration": "Te piden pagar por transferencia o depósito a la cuenta de una persona, o en una tienda de conveniencia.",
+      "scene": "woman making bank transfer on phone",
+      "scene2": "convenience store counter"
+    },
+    {
+      "narration": "Pagas, te bloquean, y te das cuenta hasta que llegas a la central con tu maleta.",
+      "scene": "traveler with suitcase at bus station",
+      "scene2": "worried man at ticket counter"
+    },
+    {
+      "narration": "Una línea de autobuses lo dijo claro: las líneas serias no venden boletos por redes sociales.",
+      "scene": "intercity bus on highway",
+      "scene2": "bus driver at steering wheel"
+    },
+    {
+      "narration": "Compra solo en la taquilla, en la página oficial o en la app oficial. Escribe tú la dirección; no le des clic a un anuncio.",
+      "scene": "ticket office at bus terminal",
+      "scene2": "man typing website address on laptop"
+    },
+    {
+      "narration": "Y desconfía si solo aceptan transferencia a una persona, o si el perfil es nuevo.",
+      "scene": "man thinking looking at phone",
+      "scene2": "hand scrolling phone feed"
+    },
+    {
+      "narration": "Si ya pagaste, llama de inmediato a tu banco, y denuncia ante la policía cibernética de tu estado o la fiscalía.",
+      "scene": "woman calling on phone worried",
+      "scene2": "police station entrance"
+    },
+    {
+      "narration": "Mándaselo a quien viaje en estas fechas. ¿A qué estado vas a ver a tu familia?",
+      "scene": "family hugging at bus station"
+    }
+  ],
+  "cards": [
+    {
+      "big": "HASTA 50%",
+      "small": "de descuento: la carnada",
+      "beat": 2
+    },
+    {
+      "big": "TAQUILLA",
+      "small": "página o app oficial",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Boletos de autobús a mitad de precio en redes: así es el fraude",
+  "caption": "¿Boletos de autobús a mitad de precio en Facebook? Así es el fraude 👇\n\n🚌 Páginas que parecen de una línea de autobuses, con descuentos de hasta 50%.\n💸 Te piden transferencia o depósito a la cuenta de una persona, o pago en tienda de conveniencia. Pagas, te bloquean y te enteras en la central.\n❌ Las líneas serias no venden boletos por redes sociales.\n✅ Compra solo en taquilla, página o app oficial. Escribe tú la dirección; no le des clic a anuncios.\n🚩 Desconfía si solo aceptan transferencia a una persona o si el perfil es nuevo.\n🆘 Si ya pagaste: llama de inmediato a tu banco y denuncia ante la policía cibernética de tu estado o la fiscalía.\n\nMándaselo a quien viaje estas fechas. ¿A qué estado vas? 👇\n\n#fraude #dineromexico #viajes #navidad #autobus",
+  "concepto": "boletos de autobús falsos vendidos en redes sociales",
+  "topic": "boletos-autobus-falsos-redes-sociales-diciembre",
+  "broll_keywords": "bus station travel phone",
+  "categoria": "compras_linea",
+  "formato": "Historia con lección",
+  "tema_fraude": true,
+  "musica": "bg7.mp3"
+}

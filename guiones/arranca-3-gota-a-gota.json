@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. SSC CDMX (alerta del 29 nov 2026, vía Récord): préstamos gota a gota con 'intereses aparentemente accesibles', cobros con 'cuotas diarias o semanales' y después 'amenazas, intimidaciones y llamadas telefónicas de acoso'; recomendaciones: no entregar fotos de identificación ni comprobante de domicilio, no enviar fotos del interior de tu casa o negocio, verificar al prestamista en el SIPRES o en el Buró de Entidades Financieras de CONDUSEF, no confrontar a los cobradores. SSPC (14 ene 2026): verificar que la institución esté registrada ante la CONDUSEF. SIPRES: revisar que la entidad esté 'en operación'. 089 denuncia anónima, 911 emergencias. Parte 3 de 4. rehacer_id: guiones/arranca-3-gota-a-gota.json",
+  "hook": "Cuando falta dinero en enero, aparecen préstamos fáciles: sin papeles, sin buró y con cobros diarios.",
+  "hook_card": "PRÉSTAMOS GOTA A GOTA",
+  "beats": [
+    {
+      "narration": "Parte 3 de 4 de Arranca 2027.",
+      "scene": "worried man counting coins",
+      "scene2": "woman stressed looking at papers on table"
+    },
+    {
+      "narration": "La policía de la Ciudad de México alertó por los préstamos gota a gota.",
+      "scene": "man on motorcycle in neighborhood street"
+    },
+    {
+      "narration": "Te ofrecen un interés que parece accesible, y te cobran cuotas diarias o semanales.",
+      "scene": "small shop owner at counter",
+      "scene2": "man knocking on door"
+    },
+    {
+      "narration": "Si te atrasas, vienen las amenazas, la intimidación y las llamadas de acoso.",
+      "scene": "scared woman receiving phone call",
+      "scene2": "man looking out window at night"
+    },
+    {
+      "narration": "Por eso, no le des a nadie fotos de tu identificación, de tu comprobante de domicilio, ni de tu casa o tu negocio.",
+      "scene": "hand holding id card",
+      "scene2": "woman taking photo with phone at home"
+    },
+    {
+      "narration": "Antes de pedir prestado, revisa que la empresa esté registrada en el SIPRES de la CONDUSEF, y que diga que está en operación.",
+      "scene": "person typing on laptop at night",
+      "scene2": "woman reading on laptop at kitchen"
+    },
+    {
+      "narration": "Y si ya te están amenazando, no confrontes a los cobradores: denuncia.",
+      "scene": "police officer talking with woman",
+      "scene2": "man calling on phone worried"
+    },
+    {
+      "narration": "Al cero, ocho, nueve, que es anónimo, o al 911 si hay una emergencia.",
+      "scene": "emergency phone call close up",
+      "scene2": "phone keypad close up"
+    },
+    {
+      "narration": "Mañana, la última parte. Y el 4 de enero empieza la serie Sal de deudas.",
+      "scene": "notebook with plan for new year"
+    }
+  ],
+  "cards": [
+    {
+      "big": "CUOTAS DIARIAS",
+      "small": "o semanales: así empieza",
+      "beat": 3
+    },
+    {
+      "big": "SIPRES",
+      "small": "revisa a quién le pides prestado",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Arranca 2027 (3/4): Préstamos gota a gota, cómo operan y cómo protegerte",
+  "caption": "Préstamos gota a gota: así operan 👇\n\n💸 La policía de la CDMX alertó: te ofrecen un interés que parece accesible y te cobran cuotas diarias o semanales.\n⚠️ Si te atrasas: amenazas, intimidación y llamadas de acoso.\n🪪 No des fotos de tu identificación, comprobante de domicilio, ni de tu casa o negocio.\n🔎 Antes de pedir prestado, revisa que la empresa esté registrada en el SIPRES de la CONDUSEF y que diga «en operación».\n🆘 Si ya te amenazan, no confrontes: denuncia al 089 (anónimo) o al 911 si hay emergencia.\n\n📌 El 4 de enero empieza la serie «Sal de deudas».\n\n📚 Parte 3 de 4 de «Arranca 2027». Sígueme para la parte 4.\n\n#finanzaspersonales #dineromexico #ahorro #trabajo #Arranca2027",
+  "concepto": "préstamos gota a gota: cómo operan y cómo protegerte",
+  "topic": "arranca-prestamos-gota-a-gota-ssc-sipres",
+  "broll_keywords": "loan shark threat phone",
+  "categoria": "serie",
+  "formato": "El error que te cuesta",
+  "serie": {
+    "nombre": "Arranca 2027",
+    "total": "4",
+    "parte": "3"
+  },
+  "tema_fraude": true,
+  "musica": "bg7.mp3"
+}

@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. LFT art. 76 (mínimo 12 días desde el primer año), art. 80 (prima vacacional no menor de 25%), art. 81 ('deberán concederse ... dentro de los seis meses siguientes' al año cumplido; el patrón entrega constancia anual con antigüedad y periodo de vacaciones), art. 79 ('Las vacaciones no podrán compensarse con una remuneración'; si la relación termina antes del año, se paga la parte proporcional). Prescripción de acciones: un año (art. 516; desde cuándo corre para vacaciones no se afirma). Parte 2 de 4. rehacer_id: guiones/arranca-2-vacaciones-pendientes.json",
+  "hook": "¿Te quedaron vacaciones sin tomar en 2026? No se borran el 1 de enero.",
+  "hook_card": "¿VACACIONES SIN TOMAR?",
+  "beats": [
+    {
+      "narration": "Parte 2 de 4 de Arranca 2027.",
+      "scene": "office worker looking out window",
+      "scene2": "woman packing suitcase"
+    },
+    {
+      "narration": "Tus vacaciones no van por año de calendario, sino por cada año que cumples en tu trabajo.",
+      "scene": "office anniversary celebration cake",
+      "scene2": "employees working in office"
+    },
+    {
+      "narration": "Y la ley dice que tu patrón te las tiene que dar dentro de los 6 meses siguientes a tu aniversario.",
+      "scene": "calendar pages turning",
+      "scene2": "manager talking with employee"
+    },
+    {
+      "narration": "Tampoco te las pueden cambiar por dinero mientras sigas en el trabajo. Solo te pagan las proporcionales si te vas.",
+      "scene": "man reading paper document at desk",
+      "scene2": "woman leaving office with box"
+    },
+    {
+      "narration": "Cada año, tu patrón te debe dar una constancia con tu antigüedad y tus días de vacaciones.",
+      "scene": "hands holding printed document",
+      "scene2": "hr manager handing paper to employee"
+    },
+    {
+      "narration": "Desde el primer año te tocan por lo menos 12 días, con una prima de por lo menos 25%.",
+      "scene": "family at the beach",
+      "scene2": "couple traveling by car"
+    },
+    {
+      "narration": "No las acumules: para reclamar las que no te dieron hay plazo. Si te las niegan, pide asesoría gratis en la Profedet.",
+      "scene": "woman talking on phone at desk",
+      "scene2": "people waiting in government office"
+    },
+    {
+      "narration": "¿Cuántos días te quedaron? Mañana, parte 3: los préstamos gota a gota.",
+      "scene": "man relaxing in hammock"
+    }
+  ],
+  "cards": [
+    {
+      "big": "6 MESES",
+      "small": "después de tu aniversario",
+      "beat": 3
+    },
+    {
+      "big": "12 DÍAS",
+      "small": "desde el primer año",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Arranca 2027 (2/4): Vacaciones que no tomaste en 2026, ¿se pierden?",
+  "caption": "¿Te quedaron vacaciones sin tomar? 👇\n\n📅 Las vacaciones van por cada año que cumples en tu trabajo, no por año de calendario.\n⏳ Tu patrón te las debe dar dentro de los 6 meses siguientes a tu aniversario (LFT art. 81).\n🚫 No te las pueden cambiar por dinero mientras sigas trabajando; solo te pagan las proporcionales si te vas (art. 79).\n📄 Cada año te deben dar una constancia con tu antigüedad y tus días de vacaciones.\n🏖️ Desde el primer año: por lo menos 12 días y prima vacacional de por lo menos 25%.\n☎️ No las acumules: reclamar tiene plazo. Si te las niegan, asesoría gratis en Profedet.\n\n¿Cuántos días te quedaron? 👇\n\n📚 Parte 2 de 4 de «Arranca 2027». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #ahorro #trabajo #Arranca2027",
+  "concepto": "vacaciones no tomadas: plazo y derechos",
+  "topic": "arranca-vacaciones-no-tomadas-art-81-lft",
+  "broll_keywords": "vacation office worker",
+  "categoria": "serie",
+  "formato": "El error que te cuesta",
+  "serie": {
+    "nombre": "Arranca 2027",
+    "total": "4",
+    "parte": "2"
+  },
+  "musica": "bg5.mp3"
+}

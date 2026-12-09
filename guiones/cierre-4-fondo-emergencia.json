@@ -1,0 +1,76 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (Proteja su Dinero, mar 2022): fondo de emergencia 'de tres a seis meses de tus gastos', en una cuenta 'a la que puedas acceder en el momento que lo requieras'. IPAB (vía CONDUSEF): garantiza 'hasta por 400 mil Unidades de Inversión ... por persona física o moral y por Banco' (cuentas de nómina, ahorro y depósitos a plazo; no fondos de inversión ni casas de bolsa). Sofipos: hasta 25 mil UDIS. UDI al 9 dic 2026 = 8.977573 (Banxico, DOF): 400 mil UDIS ≈ $3,591,029; 25 mil UDIS ≈ $224,439. Ejemplo: gastos de 10 mil al mes -> meta de 30 a 60 mil. Parte 4 de 4. rehacer_id: guiones/cierre-4-fondo-emergencia.json",
+  "hook": "Tu mejor propósito de 2027: tener dinero para cuando algo sale mal.",
+  "hook_card": "TU FONDO DE EMERGENCIA",
+  "beats": [
+    {
+      "narration": "Parte 4 de 4 de Cierra el año.",
+      "scene": "woman writing goals in notebook",
+      "scene2": "new year planner on desk"
+    },
+    {
+      "narration": "La CONDUSEF recomienda juntar de 3 a 6 meses de tus gastos, para emergencias como perder el trabajo o enfermarte.",
+      "scene": "worried man sitting on sofa",
+      "scene2": "family doctor visit"
+    },
+    {
+      "narration": "Si gastas 10 mil al mes, la meta es de 30 a 60 mil pesos. Empieza poco a poco.",
+      "scene": "piggy bank on table",
+      "scene2": "hands putting coins in jar"
+    },
+    {
+      "narration": "Guárdalo aparte de tu cuenta de gastos, en un lugar donde lo puedas sacar el mismo día.",
+      "scene": "woman using banking app at home",
+      "scene2": "man checking savings on laptop"
+    },
+    {
+      "narration": "Y que esté protegido: en un banco, el IPAB cubre hasta 400 mil UDIS por persona y por banco.",
+      "scene": "bank building exterior",
+      "scene2": "safe deposit vault door"
+    },
+    {
+      "narration": "Hoy, eso es más de 3 millones y medio de pesos.",
+      "scene": "bank teller serving customer"
+    },
+    {
+      "narration": "En una Sofipo autorizada la protección es menor: hasta 25 mil UDIS, unos 224 mil pesos.",
+      "scene": "person reading financial documents",
+      "scene2": "calculator and notebook on desk"
+    },
+    {
+      "narration": "No lo inviertas en algo que pueda bajar de valor, ni lo prestes. Es solo para emergencias.",
+      "scene": "man thinking at window",
+      "scene2": "woman closing laptop"
+    },
+    {
+      "narration": "¿Ya tienes el tuyo? Mañana empieza una serie nueva: Arranca 2027.",
+      "scene": "new year fireworks over city"
+    }
+  ],
+  "cards": [
+    {
+      "big": "3 A 6 MESES",
+      "small": "de tus gastos",
+      "beat": 2
+    },
+    {
+      "big": "400 MIL UDIS",
+      "small": "protección del IPAB por banco",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Cierra el año (4/4): Tu fondo de emergencia, el propósito que sí importa en 2027",
+  "caption": "Tu propósito de 2027: un fondo de emergencia 👇\n\n🛟 CONDUSEF recomienda juntar de 3 a 6 meses de tus gastos.\n🧮 Si gastas $10,000 al mes, la meta es de $30,000 a $60,000. Empieza poco a poco.\n🏦 Guárdalo aparte de tu cuenta de gastos, donde lo puedas sacar el mismo día.\n🛡️ En un banco, el IPAB protege hasta 400 mil UDIS por persona y por banco (más de $3.5 millones). En una Sofipo autorizada, hasta 25 mil UDIS (unos $224,000).\n🚫 No lo inviertas en algo que pueda bajar de valor ni lo prestes.\n\n¿Ya tienes el tuyo? 👇\n\n📚 Parte 4 de 4 de «Cierra el año». ¿Te faltó alguna? Están en el perfil.\n\n#finanzaspersonales #dineromexico #SAT #ahorro #CierraElAño",
+  "concepto": "fondo de emergencia: cuánto y dónde guardarlo",
+  "topic": "cierre-fondo-de-emergencia-condusef-ipab",
+  "broll_keywords": "savings emergency fund",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Cierra el año",
+    "total": "4",
+    "parte": "4"
+  },
+  "musica": "bg7.mp3"
+}

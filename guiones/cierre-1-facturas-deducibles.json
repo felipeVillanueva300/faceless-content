@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. LISR art. 151 (deducciones personales: honorarios médicos, dentales, psicología y nutrición, gastos hospitalarios, lentes ópticos graduados hasta $2,500, gastos funerarios, primas de gastos médicos, intereses reales hipotecarios, donativos, aportaciones complementarias de retiro, transporte escolar); tope global: lo menor entre 5 UMA anuales ($213,973.20 en 2026; UMA anual $42,794.64) y 15% de los ingresos totales. SAT (minisitio Deducciones personales): pago con transferencia, tarjeta de crédito, débito o de servicio, o cheque nominativo, desde una cuenta a tu nombre; no en efectivo; CFDI a tu RFC con el uso correcto (D01). Colegiaturas por decreto con topes por nivel. SAT (respuesta pública, citada por El Cronista 20 dic 2025 y El Financiero 2024): 'Puedes solicitar la factura durante el ejercicio en el cual se llevó a cabo la operación'. Declaración anual 2026: abril de 2027 (LISR art. 150). Parte 1 de 4. rehacer_id: guiones/cierre-1-facturas-deducibles.json",
+  "hook": "¿Fuiste al doctor o al dentista este año? Esa factura te puede regresar dinero.",
+  "hook_card": "PIDE TU FACTURA ANTES DEL 31",
+  "beats": [
+    {
+      "narration": "Parte 1 de 4 de Cierra el año.",
+      "scene": "doctor talking with patient in clinic",
+      "scene2": "dentist examining patient"
+    },
+    {
+      "narration": "En tu declaración anual puedes deducir consultas médicas, dentista, psicólogo, nutriólogo, hospital y lentes graduados.",
+      "scene": "optometrist eye exam",
+      "scene2": "psychologist session with client"
+    },
+    {
+      "narration": "También colegiaturas y tu seguro de gastos médicos. Con eso te puede salir saldo a favor.",
+      "scene": "children walking to school with backpacks",
+      "scene2": "family reviewing papers at kitchen table"
+    },
+    {
+      "narration": "Dos condiciones: en gastos médicos, que pagues con tarjeta, transferencia o cheque, no en efectivo.",
+      "scene": "paying with card at clinic reception",
+      "scene2": "woman paying with phone at counter"
+    },
+    {
+      "narration": "Y que la factura salga a tu RFC, con el uso de gastos médicos.",
+      "scene": "receptionist printing invoice",
+      "scene2": "man reading receipt at desk"
+    },
+    {
+      "narration": "El SAT ha dicho que puedes pedir la factura durante el mismo año de la compra. Lo de diciembre, pídelo antes del 31.",
+      "scene": "december calendar on wall",
+      "scene2": "woman typing on laptop at night"
+    },
+    {
+      "narration": "Hay tope: lo menor entre el 15% de lo que ganas en el año y unos 214 mil pesos.",
+      "scene": "person using calculator with documents",
+      "scene2": "accountant working at desk"
+    },
+    {
+      "narration": "La declaración de 2026 se presenta en abril de 2027. Guarda tus facturas desde hoy.",
+      "scene": "folder with organized documents",
+      "scene2": "hands filing papers in binder"
+    },
+    {
+      "narration": "¿Tuviste gastos médicos este año? Mañana, parte 2: la clonación en restaurantes y gasolineras.",
+      "scene": "woman smiling at phone in kitchen"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NO EN EFECTIVO",
+      "small": "paga con tarjeta, transferencia o cheque",
+      "beat": 4
+    },
+    {
+      "big": "ANTES DEL 31",
+      "small": "pide las facturas de diciembre",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Cierra el año (1/4): Pide tus facturas de gastos médicos antes del 31",
+  "caption": "Facturas que te pueden regresar dinero (pídelas antes del 31) 👇\n\n🩺 Deducibles en tu declaración anual: consultas médicas, dentista, psicólogo, nutriólogo, hospital, lentes graduados (hasta $2,500), seguro de gastos médicos y colegiaturas (con tope por nivel).\n💳 En gastos médicos: paga con tarjeta, transferencia o cheque desde tu cuenta. En efectivo no se deduce.\n🧾 La factura a tu RFC, con el uso de CFDI de gastos médicos.\n📅 El SAT ha dicho que puedes pedir la factura durante el mismo año de la compra: lo de diciembre, antes del 31.\n📊 Tope: lo menor entre 15% de tus ingresos del año y 5 UMA anuales (unos $214,000).\n🗓️ La declaración de 2026 se presenta en abril de 2027.\n\n¿Tuviste gastos médicos este año? 👇\n\n📚 Parte 1 de 4 de «Cierra el año». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #SAT #ahorro #CierraElAño",
+  "concepto": "facturas de gastos médicos deducibles para la declaración anual",
+  "topic": "cierre-facturas-deducciones-personales-gastos-medicos-2026",
+  "broll_keywords": "doctor invoice tax",
+  "categoria": "serie",
+  "formato": "Alerta con fecha límite",
+  "serie": {
+    "nombre": "Cierra el año",
+    "total": "4",
+    "parte": "1"
+  },
+  "musica": "bg5.mp3"
+}

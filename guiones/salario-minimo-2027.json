@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Video DIARIO (no es de serie). Verificado el 9 dic 2026. Anuncio del 7 dic 2026 en la conferencia de la Presidenta; Conasami: 'Salario mínimo aumenta 10.5% en 2027 y alcanza 10,588 pesos mensuales' (acuerdo unánime); Presidencia: 'en 2027 será de 348.12 pesos el general y 462.91 en frontera'. 2026: $315.04 y $440.87. Frontera +5%. Mensual: diario x 365/12. 7.4 millones de trabajadores según la STPS (Expansión, El Contribuyente). Vigente desde el 1 ene 2027; al 9 dic aún no estaba en el DOF (debe publicarse a más tardar el último día hábil de diciembre). LISR art. 96: no se retiene ISR a quien en el mes solo percibe un salario mínimo general. Si ganas más del mínimo, el aumento no es automático (ver video del 15 nov). rehacer_id: guiones/salario-minimo-2027.json",
+  "hook": "Es oficial: desde el 1 de enero, el salario mínimo sube a 348 pesos con 12 centavos al día.",
+  "hook_card": "SALARIO MÍNIMO 2027: $348.12",
+  "beats": [
+    {
+      "narration": "Hoy es de 315 pesos. Sube 10.5%.",
+      "scene": "workers walking into factory",
+      "scene2": "construction worker at site"
+    },
+    {
+      "narration": "Al mes, son unos 10 mil 588 pesos.",
+      "scene": "person using calculator with documents",
+      "scene2": "woman reviewing payslip"
+    },
+    {
+      "narration": "En la zona libre de la frontera norte sube 5%: de 440 a 462 pesos con 91 centavos al día.",
+      "scene": "border city street traffic",
+      "scene2": "factory workers at shift"
+    },
+    {
+      "narration": "Lo acordaron por unanimidad patrones, trabajadores y gobierno en la Comisión de los Salarios Mínimos.",
+      "scene": "business meeting at conference table",
+      "scene2": "handshake in office"
+    },
+    {
+      "narration": "Según la Secretaría del Trabajo, beneficia a unos 7.4 millones de trabajadores.",
+      "scene": "cashier working at grocery store",
+      "scene2": "warehouse worker carrying boxes"
+    },
+    {
+      "narration": "Si ganas el mínimo, desde la primera quincena de enero tu patrón no te puede pagar menos.",
+      "scene": "man reading payslip at desk",
+      "scene2": "woman checking phone at office"
+    },
+    {
+      "narration": "Y si solo ganas el mínimo, por ley no te retienen impuesto sobre la renta.",
+      "scene": "accountant working at desk",
+      "scene2": "hands holding printed document"
+    },
+    {
+      "narration": "Si ganas más del mínimo, el aumento no es automático: depende de tu patrón o de tu contrato.",
+      "scene": "manager talking with employee",
+      "scene2": "team meeting in office"
+    },
+    {
+      "narration": "Revisa tu recibo en enero. ¿Ganas el mínimo? Cuéntanos de qué estado nos ves.",
+      "scene": "young worker smiling at phone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "$348.12",
+      "small": "al día desde el 1 de enero de 2027",
+      "beat": 1
+    },
+    {
+      "big": "10 MIL 588",
+      "small": "pesos al mes",
+      "beat": 2
+    }
+  ],
+  "graphics": [],
+  "title": "Salario mínimo 2027: sube a $348.12 al día, esto cambia para ti",
+  "caption": "Salario mínimo 2027: sube 10.5% 👇\n\n💵 Zona general: de $315.04 a $348.12 al día (unos $10,588 al mes).\n🌵 Zona Libre de la Frontera Norte: sube 5%, de $440.87 a $462.91 al día.\n🤝 Acuerdo unánime en la Comisión Nacional de los Salarios Mínimos. Según la STPS, beneficia a 7.4 millones de trabajadores.\n📅 Vigente desde el 1 de enero de 2027.\n🧾 Si solo ganas el mínimo, no te retienen ISR.\n❗ Si ganas más del mínimo, el aumento no es automático: depende de tu patrón o tu contrato.\n\n¿Ganas el mínimo? ¿De qué estado nos ves? 👇\n\n#salariominimo #dineromexico #trabajo #finanzaspersonales #2027",
+  "concepto": "salario mínimo 2027 y qué cambia",
+  "topic": "salario-minimo-2027-348-12-diarios",
+  "broll_keywords": "workers factory payslip",
+  "categoria": "tramites",
+  "formato": "Alerta con fecha límite",
+  "musica": "bg5.mp3"
+}

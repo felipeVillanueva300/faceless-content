@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Cálculo propio (9 dic 2026): reto de 24 quincenas subiendo 50 cada quincena: 50 x (1+2+...+24) = 50 x 300 = 15,000; la última quincena = 24 x 50 = 1,200. Con 20: 20 x 300 = 6,000 (última 480). Sin cifras externas. Parte 1 de 4. rehacer_id: guiones/arranca-1-reto-quincenas.json",
+  "hook": "Si empiezas con 50 pesos en tu primera quincena de enero, en diciembre puedes tener 15 mil.",
+  "hook_card": "RETO DE 24 QUINCENAS",
+  "beats": [
+    {
+      "narration": "Parte 1 de 4 de Arranca 2027.",
+      "scene": "new year planner on desk",
+      "scene2": "woman writing in planner"
+    },
+    {
+      "narration": "Es el reto de las 24 quincenas. La primera apartas 50 pesos, la segunda 100, la tercera 150: cada quincena, 50 más.",
+      "scene": "hands putting coins in jar",
+      "scene2": "piggy bank on table"
+    },
+    {
+      "narration": "La última quincena del año, la de diciembre, apartas mil 200, justo cuando llega el aguinaldo.",
+      "scene": "christmas gift boxes",
+      "scene2": "family christmas tree"
+    },
+    {
+      "narration": "Sumando todo, juntas 15 mil pesos en el año.",
+      "scene": "glass jar full of coins",
+      "scene2": "woman smiling with savings jar"
+    },
+    {
+      "narration": "¿Se te hace mucho? Hazlo con 20: empiezas con 20, subes 20 cada quincena, y al final juntas 6 mil.",
+      "scene": "person using calculator with documents",
+      "scene2": "hands writing numbers in notebook"
+    },
+    {
+      "narration": "El truco: apártalo el mismo día que te pagan, antes de gastar, en una cuenta aparte.",
+      "scene": "woman using banking app at home",
+      "scene2": "man transferring on phone"
+    },
+    {
+      "narration": "Y si una quincena no puedes, no lo dejes: pon lo que puedas y sigue.",
+      "scene": "man thinking at window",
+      "scene2": "woman relaxing at home"
+    },
+    {
+      "narration": "¿Le entras al reto? Dinos con cuánto empiezas. Mañana, parte 2: las vacaciones que no tomaste.",
+      "scene": "friends celebrating new year"
+    }
+  ],
+  "cards": [
+    {
+      "big": "15 MIL PESOS",
+      "small": "en el año, subiendo 50 cada quincena",
+      "beat": 4
+    },
+    {
+      "big": "6 MIL",
+      "small": "si empiezas con 20",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Arranca 2027 (1/4): El reto de las 24 quincenas para juntar 15 mil",
+  "caption": "Reto de las 24 quincenas para 2027 👇\n\n🪙 Quincena 1: $50. Quincena 2: $100. Quincena 3: $150... cada quincena, $50 más.\n🎁 La última, en diciembre: $1,200 (justo con el aguinaldo).\n💰 Total del año: $15,000.\n🔁 ¿Mucho? Hazlo con $20 y subes $20 cada quincena: juntas $6,000.\n✅ Apártalo el día que te pagan, antes de gastar, en una cuenta aparte. Si una quincena no puedes, pon lo que puedas y sigue.\n\n¿Con cuánto empiezas? 👇\n\n📚 Parte 1 de 4 de «Arranca 2027». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #ahorro #trabajo #Arranca2027",
+  "concepto": "reto de ahorro de 24 quincenas",
+  "topic": "arranca-reto-ahorro-24-quincenas-2027",
+  "broll_keywords": "saving coins jar new year",
+  "categoria": "serie",
+  "formato": "El dato que sorprende",
+  "serie": {
+    "nombre": "Arranca 2027",
+    "total": "4",
+    "parte": "1"
+  },
+  "musica": "bg8.mp3"
+}
