@@ -2,44 +2,6 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Que no te roben en diciembre",
-      "tema": "los engaños de fin de año que no son del banco",
-      "total": 3,
-      "siguiente": 0,
-      "no_antes_de": "2026-12-09",
-      "no_despues_de": "2026-12-14",
-      "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID.",
-      "episodios": [
-        {
-          "concepto": "extorsión telefónica",
-          "subtema": "la llamada de «tenemos a tu familiar» o del supuesto grupo criminal: cuelga, no des datos, ubica a tu familiar y repórtalo; fuentes oficiales",
-          "anterior": "",
-          "formato": "historia",
-          "guion": "guiones/diciembre-robo-1-pariente.json",
-          "titulo": "La llamada del «pariente que viene de visita»",
-          "id_listo": "daily-20261129-011249"
-        },
-        {
-          "concepto": "rifas y premios falsos",
-          "subtema": "«ganaste un premio, solo paga el envío o los impuestos»: nadie te cobra por darte un premio",
-          "anterior": "",
-          "formato": "historia",
-          "guion": "guiones/diciembre-robo-2-premio-falso.json",
-          "titulo": "El premio que te piden pagar para recibirlo",
-          "id_listo": "daily-20261129-011730"
-        },
-        {
-          "concepto": "cuentas mula",
-          "subtema": "te ofrecen dinero por prestar tu cuenta o recibir depósitos: puedes terminar involucrado en un delito y con tu cuenta bloqueada",
-          "anterior": "",
-          "formato": "dato",
-          "guion": "guiones/diciembre-robo-3-cuenta-mula.json",
-          "titulo": "El «trabajo fácil» de prestar tu cuenta",
-          "id_listo": "daily-20261128-214346"
-        }
-      ]
-    },
-    {
       "nombre": "Tu auto sin sustos",
       "tema": "lo que todo conductor en México debe saber de su seguro, un choque, los montachoques y las revisiones de tránsito",
       "total": 5,

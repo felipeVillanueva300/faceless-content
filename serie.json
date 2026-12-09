@@ -1,27 +1,36 @@
 {
-  "nombre": "Dólares de diciembre",
-  "tema": "cómo recibir dinero de Estados Unidos en diciembre sin perder en el camino",
-  "total": 2,
-  "siguiente": 2,
-  "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID. | 7 dic: Felipe decidió no publicar Dólares de diciembre (tema poco común para la mayoría; mejor abordarlo desde otra perspectiva). Se marca como terminada.",
+  "nombre": "Que no te roben en diciembre",
+  "tema": "los engaños de fin de año que no son del banco",
+  "total": 3,
+  "siguiente": 1,
+  "_nota": "Episodios pre-renderizados y revisados el 28 nov 2026 (imagen + transcripción). La tarde solo manda el recordatorio con el ID.",
   "episodios": [
     {
-      "concepto": "tipo de cambio y comisiones de las remesas",
-      "subtema": "lo que de verdad te llega cuando te mandan dólares: el tipo de cambio que te aplican contra el del día y las comisiones; comparar antes de elegir cómo te lo mandan; recibirlo a tu cuenta",
+      "concepto": "extorsión telefónica",
+      "subtema": "la llamada de «tenemos a tu familiar» o del supuesto grupo criminal: cuelga, no des datos, ubica a tu familiar y repórtalo; fuentes oficiales",
       "anterior": "",
-      "formato": "comparativa",
-      "guion": "guiones/dolares-1-tipo-de-cambio.json",
-      "titulo": "Cómo hacer que te llegue más dinero de Estados Unidos",
-      "id_listo": "daily-20261129-010415"
+      "formato": "historia",
+      "guion": "guiones/diciembre-robo-1-pariente.json",
+      "titulo": "La llamada del «pariente que viene de visita»",
+      "id_listo": "daily-20261129-011249"
     },
     {
-      "concepto": "impuesto de 1% a remesas en Estados Unidos",
-      "subtema": "desde 2026 Estados Unidos cobra 1% a ciertos envíos de dinero; cuándo aplica y cuándo no, explicado sin inventar",
+      "concepto": "rifas y premios falsos",
+      "subtema": "«ganaste un premio, solo paga el envío o los impuestos»: nadie te cobra por darte un premio",
+      "anterior": "",
+      "formato": "historia",
+      "guion": "guiones/diciembre-robo-2-premio-falso.json",
+      "titulo": "El premio que te piden pagar para recibirlo",
+      "id_listo": "daily-20261129-011730"
+    },
+    {
+      "concepto": "cuentas mula",
+      "subtema": "te ofrecen dinero por prestar tu cuenta o recibir depósitos: puedes terminar involucrado en un delito y con tu cuenta bloqueada",
       "anterior": "",
       "formato": "dato",
-      "guion": "guiones/dolares-2-impuesto-1.json",
-      "titulo": "El impuesto de 1% a los envíos de dinero y cómo evitarlo",
-      "id_listo": "daily-20261129-010825"
+      "guion": "guiones/diciembre-robo-3-cuenta-mula.json",
+      "titulo": "El «trabajo fácil» de prestar tu cuenta",
+      "id_listo": "daily-20261128-214346"
     }
   ]
 }
