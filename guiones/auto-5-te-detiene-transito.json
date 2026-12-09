@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Reglamento de Tránsito CDMX art. 59-II (el agente se identifica con nombre y número de placa, señala el artículo, entrega copia de la boleta; solicita licencia, tarjeta de circulación y póliza y las devuelve), art. 62 (pago en Tesorería, centros autorizados y medios electrónicos, o con el agente solo si trae equipo electrónico portátil; con placas de otra entidad puede retener licencia o tarjeta, o retirar la placa delantera). Descuento de 50% si pagas en los 30 días naturales siguientes (GOCDMX 10 ago 2023; Expansión 30 oct 2026; no aplica a parquímetros ni a la 'araña'). Locatel 55 5658 1111 para verificar. Edomex (reforma vigente desde 25 nov 2025, art. 3 Bis): solo las agentes de tránsito mujeres pueden imponer sanciones (pantalón azul, camisola blanca con distintivo naranja); 50% si pagas en 15 días (SEMOV). Carretera federal: Guardia Nacional, la boleta debe traer nombre, grado, número de expediente, adscripción y firma (Reglamento de Tránsito en Carreteras Federales art. 205, DOF 25 may 2026). Parte 5 de 5. rehacer_id: guiones/auto-5-te-detiene-transito.json",
+  "hook": "Si te detiene una patrulla, nunca le des dinero al agente. Esto sí le puedes pedir.",
+  "hook_card": "¿TE DETUVO TRÁNSITO?",
+  "beats": [
+    {
+      "narration": "Parte 5 de 5 de Tu auto sin sustos.",
+      "scene": "police car lights at night",
+      "scene2": "car stopped on roadside"
+    },
+    {
+      "narration": "En la Ciudad de México, el agente se tiene que identificar con su nombre y su número de placa, y decirte qué artículo violaste.",
+      "scene": "traffic officer directing cars",
+      "scene2": "man showing id badge"
+    },
+    {
+      "narration": "Te puede pedir licencia, tarjeta de circulación y póliza de seguro, y te las tiene que regresar.",
+      "scene": "driver handing documents through car window",
+      "scene2": "hands holding printed document"
+    },
+    {
+      "narration": "La excepción: si tu auto trae placas de otro estado, ahí sí te pueden retener la licencia, la tarjeta o la placa de adelante.",
+      "scene": "car license plate close up",
+      "scene2": "cars parked on city street"
+    },
+    {
+      "narration": "La multa no se le paga en efectivo al agente: se paga en la Tesorería, en línea, o con su terminal electrónica.",
+      "scene": "person paying with card terminal",
+      "scene2": "person using laptop at home"
+    },
+    {
+      "narration": "Y si la pagas dentro de los primeros 30 días, tiene 50% de descuento.",
+      "scene": "calendar on desk close up",
+      "scene2": "woman smiling looking at phone"
+    },
+    {
+      "narration": "¿Dudas del agente? Verifícalo con Locatel. En el Estado de México, desde noviembre de 2025, solo las agentes mujeres pueden poner multas.",
+      "scene": "woman talking on phone at desk",
+      "scene2": "female police officer"
+    },
+    {
+      "narration": "En carretera federal revisa la Guardia Nacional, y tu boleta debe traer el nombre, grado y firma de quien te multa.",
+      "scene": "highway through mountains aerial",
+      "scene2": "hand signing paper form"
+    },
+    {
+      "narration": "Cada estado tiene su reglamento. ¿De qué estado quieres que revisemos las reglas? Escríbelo en comentarios.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NÚMERO DE PLACA",
+      "small": "pídele que se identifique",
+      "beat": 2
+    },
+    {
+      "big": "50% DE DESCUENTO",
+      "small": "en CDMX, si pagas en 30 días",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Tu auto sin sustos (5/5): Si te detiene una patrulla, esto puedes pedir",
+  "caption": "Si te detiene tránsito, esto debes saber 👇\n\n👮 CDMX: el agente se identifica con su nombre y número de placa y te dice qué artículo violaste.\n📄 Te puede pedir licencia, tarjeta de circulación y póliza, y te las tiene que regresar. Excepción: si traes placas de otro estado, puede retener la licencia, la tarjeta o la placa delantera.\n💳 La multa no se paga en efectivo al agente: en Tesorería, en línea o con su terminal electrónica. En CDMX, 50% de descuento si pagas en los primeros 30 días.\n📞 ¿Dudas del agente? Verifícalo con Locatel (55 5658 1111).\n🚺 Edomex: desde noviembre de 2025 solo las agentes de tránsito mujeres pueden multar.\n🛣️ Carretera federal: revisa la Guardia Nacional; la boleta debe traer nombre, grado y firma.\n\nCada estado tiene su reglamento. ¿De cuál quieres que revisemos las reglas? 👇\n\n📚 Parte 5 de 5 de «Tu auto sin sustos». ¿Te faltó alguna? Están en el perfil.\n\n#finanzaspersonales #dineromexico #transito #auto #TuAutoSinSustos",
+  "concepto": "qué hacer si te detiene tránsito",
+  "topic": "auto-revision-de-transito-agente-placa-multa-descuento",
+  "broll_keywords": "traffic police car driver",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Tu auto sin sustos",
+    "total": "5",
+    "parte": "5"
+  },
+  "musica": "bg8.mp3"
+}

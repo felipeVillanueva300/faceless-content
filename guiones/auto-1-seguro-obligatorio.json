@@ -1,0 +1,82 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Federal: Ley de Caminos, Puentes y Autotransporte Federal art. 63 Bis (todo vehículo en vías, caminos y puentes federales debe tener seguro que garantice a terceros daños en bienes y personas) y art. 74 Bis fr. II (multa de 20 a 40 días de salario mínimo, hoy UMA: $2,346-$4,692 con UMA 2026 = $117.31; 'El propietario del vehículo tendrá 45 días naturales para la contratación de la póliza de seguro, misma que al presentarla ante la autoridad recaudatoria ... le será cancelada la infracción'). Revisa la Guardia Nacional (DOF 25 may 2026, Reglamento de Tránsito en Carreteras Federales). CDMX: Reglamento de Tránsito art. 46 (póliza de responsabilidad civil vigente; multa 20, 30 o 40 UMA; 45 días naturales para cancelarla presentando la póliza ante Seguridad Ciudadana). Edomex: Reglamento de Tránsito art. 90 Bis; reforma Gaceta 10 nov 2025 (vigor 25 nov 2025): 16/18/20 UMA ($1,877-$2,346); sin procedimiento de cancelación confirmado. Parte 1 de 5. rehacer_id: guiones/auto-1-seguro-obligatorio.json",
+  "hook": "Manejar sin seguro te puede costar hasta 4 mil 700 pesos de multa.",
+  "hook_card": "SIN SEGURO, HASTA $4,700 DE MULTA",
+  "beats": [
+    {
+      "narration": "Parte 1 de 5 de Tu auto sin sustos: el seguro de responsabilidad civil.",
+      "scene": "car driving on busy city avenue",
+      "scene2": "driver hands on steering wheel"
+    },
+    {
+      "narration": "Es el que paga los daños que le hagas a otros: a su auto, a sus cosas o a su persona.",
+      "scene": "two cars minor collision on street",
+      "scene2": "damaged car bumper close up"
+    },
+    {
+      "narration": "No cubre tu propio auto, pero es lo mínimo que te pide la ley en muchos lugares.",
+      "scene": "man reading paper document in car",
+      "scene2": "woman signing papers at desk"
+    },
+    {
+      "narration": "En la Ciudad de México lo exige el reglamento de tránsito. Si no lo traes, la multa va de 2 mil 300 a 4 mil 700 pesos.",
+      "scene": "city traffic jam at dusk",
+      "scene2": "traffic officer directing cars"
+    },
+    {
+      "narration": "Pero tienes 45 días para presentar tu póliza vigente ante Seguridad Ciudadana, y te cancelan la multa.",
+      "scene": "hands holding printed document",
+      "scene2": "calendar on desk close up"
+    },
+    {
+      "narration": "En el Estado de México también es obligatorio. Ahí la multa va de mil 900 a 2 mil 300 pesos.",
+      "scene": "suburban road with cars",
+      "scene2": "woman driving car looking at road"
+    },
+    {
+      "narration": "Y en cualquier carretera o autopista federal lo pide la ley federal. Ahí revisa la Guardia Nacional.",
+      "scene": "highway through mountains aerial",
+      "scene2": "cars on highway at sunset"
+    },
+    {
+      "narration": "La multa es de 2 mil 300 a 4 mil 700 pesos, pero tienes 45 días para contratar tu póliza, presentarla y que te la cancelen.",
+      "scene": "person using laptop at home",
+      "scene2": "man talking on phone at desk"
+    },
+    {
+      "narration": "Si vas del Estado de México a Puebla por la federal, en la carretera aplica la ley federal, y en cada ciudad, su propio reglamento.",
+      "scene": "road trip car on open highway",
+      "scene2": "highway road sign"
+    },
+    {
+      "narration": "¿Desde qué estado nos ves? Dinos en comentarios y revisamos tus reglas. Mañana, parte 2: la asistencia vial que ya pagas.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "45 DÍAS",
+      "small": "para presentar tu póliza y cancelar la multa",
+      "beat": 5
+    },
+    {
+      "big": "GUARDIA NACIONAL",
+      "small": "revisa en carreteras federales",
+      "beat": 7
+    }
+  ],
+  "graphics": [],
+  "title": "Tu auto sin sustos (1/5): El seguro que te pueden pedir en cualquier revisión",
+  "caption": "¿Manejas sin seguro? Esto te puede costar 👇\n\n🚗 El seguro de responsabilidad civil paga los daños que le hagas a otros (a su auto, sus cosas o su persona). No cubre tu auto.\n🏙️ CDMX: obligatorio por el Reglamento de Tránsito. Multa de 20 a 40 UMA (unos $2,300 a $4,700). Tienes 45 días para presentar tu póliza vigente ante Seguridad Ciudadana y te la cancelan.\n🏘️ Estado de México: también obligatorio. Multa de 16 a 20 UMA (unos $1,900 a $2,300).\n🛣️ Carreteras y autopistas federales: lo exige la ley federal y revisa la Guardia Nacional. Multa de 20 a 40 UMA, con 45 días para contratar la póliza y presentarla para que te la cancelen.\n📍 Cada estado tiene su propio reglamento.\n\n¿Desde qué estado nos ves? Dinos y revisamos tus reglas 👇\n\n📚 Parte 1 de 5 de «Tu auto sin sustos». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #seguro #auto #TuAutoSinSustos",
+  "concepto": "seguro de responsabilidad civil obligatorio para autos",
+  "topic": "auto-seguro-responsabilidad-civil-obligatorio-cdmx-edomex-federal",
+  "broll_keywords": "car driving traffic highway",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Tu auto sin sustos",
+    "total": "5",
+    "parte": "1"
+  },
+  "musica": "bg7.mp3"
+}

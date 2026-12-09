@@ -1,0 +1,78 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. SSC CDMX (vía Expansión, 11 nov 2026, guía para identificar montachoques): buscan autos sin seguro, operan en grupo con falsos testigos y un auto que bloquea, frenan de golpe, presionan para arreglarse rápido y llevarte a un cajero o a un taller; qué hacer: permanecer dentro del vehículo y mantener la calma, llamar de inmediato a la aseguradora, verificar la credencial del ajustador, no entregar dinero, no ir a cajeros, no entregar llaves ni documentos, 911. Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión (DOF 28 nov 2025): art. 18 fr. II agrava la extorsión cuando 'se emplee violencia física o moral para exigir el cobro de un daño, derivado de un hecho de tránsito provocado de manera intencional'. NO decir que es delito local en CDMX o Edomex (reformas aprobadas pero sin publicación confirmada). Parte 4 de 5. rehacer_id: guiones/auto-4-montachoques.json",
+  "hook": "Frenan de golpe frente a ti, te chocan a propósito y te exigen dinero ahí mismo.",
+  "hook_card": "MONTACHOQUES",
+  "beats": [
+    {
+      "narration": "Parte 4 de 5 de Tu auto sin sustos: los montachoques.",
+      "scene": "car brake lights in traffic",
+      "scene2": "two cars minor collision on street"
+    },
+    {
+      "narration": "Según la policía de la Ciudad de México, buscan autos sin seguro, y trabajan en grupo: falsos testigos y hasta otro auto que te cierra el paso.",
+      "scene": "group of men standing on street",
+      "scene2": "car blocking another car on road"
+    },
+    {
+      "narration": "Te presionan para arreglarte rápido, y te quieren llevar a un cajero o a un taller que ellos conocen.",
+      "scene": "angry man shouting at driver",
+      "scene2": "atm machine on street at night"
+    },
+    {
+      "narration": "Qué hacer: quédate dentro de tu auto, con los seguros puestos, y mantén la calma.",
+      "scene": "driver locking car door",
+      "scene2": "woman sitting calm inside car"
+    },
+    {
+      "narration": "Llama a tu aseguradora y al 911. Cuando llegue el ajustador, pídele su credencial y verifica que sea de tu aseguradora.",
+      "scene": "woman calling on phone inside car",
+      "scene2": "man showing id badge"
+    },
+    {
+      "narration": "No des dinero, no vayas a ningún cajero y no entregues tus llaves ni tus papeles.",
+      "scene": "hand holding car keys",
+      "scene2": "man shaking head saying no"
+    },
+    {
+      "narration": "Tener tu seguro vigente es tu mejor defensa, porque buscan a quien no lo trae.",
+      "scene": "man reading paper document in car",
+      "scene2": "car driving on busy city avenue"
+    },
+    {
+      "narration": "Y desde 2025, la ley general contra la extorsión castiga más fuerte cuando usan violencia o amenazas para cobrarte un choque provocado.",
+      "scene": "judge gavel on wooden desk",
+      "scene2": "police car lights at night"
+    },
+    {
+      "narration": "¿En tu estado también pasa? Cuéntanos desde dónde nos ves. Mañana, la última parte: si te detiene una patrulla.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "QUÉDATE DENTRO",
+      "small": "con los seguros puestos",
+      "beat": 4
+    },
+    {
+      "big": "NO DES DINERO",
+      "small": "ni vayas a ningún cajero",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Tu auto sin sustos (4/5): Montachoques, cómo operan y qué hacer",
+  "caption": "Montachoques: así operan y así te defiendes 👇\n\n🚗 Según la policía de la CDMX, buscan autos sin seguro y trabajan en grupo: falsos testigos y hasta otro auto que te cierra el paso. Frenan de golpe, te chocan y te presionan para «arreglarte» rápido, en un cajero o en un taller que ellos conocen.\n🔒 Quédate dentro de tu auto con los seguros puestos y mantén la calma.\n📞 Llama a tu aseguradora y al 911. Pídele su credencial al ajustador y verifica que sea de tu aseguradora.\n🚫 No des dinero, no vayas a cajeros y no entregues llaves ni papeles.\n✅ Tu seguro vigente es tu mejor defensa.\n⚖️ Desde noviembre de 2025, la Ley General contra la Extorsión castiga más fuerte la violencia o amenazas para cobrar un choque provocado.\n\n¿En tu estado también pasa? 👇\n\n📚 Parte 4 de 5 de «Tu auto sin sustos». Sígueme para la parte 5.\n\n#finanzaspersonales #dineromexico #montachoques #auto #TuAutoSinSustos",
+  "concepto": "montachoques: cómo operan y qué hacer",
+  "topic": "auto-montachoques-como-operan-que-hacer-ley-extorsion",
+  "broll_keywords": "car accident street driver",
+  "categoria": "serie",
+  "formato": "El error que te cuesta",
+  "serie": {
+    "nombre": "Tu auto sin sustos",
+    "total": "5",
+    "parte": "4"
+  },
+  "tema_fraude": true,
+  "musica": "bg7.mp3"
+}

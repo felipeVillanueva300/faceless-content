@@ -1,0 +1,82 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (Quién es Quién en seguros de auto, sep 2025): la asistencia vial incluye 'grúa, envío de gasolina, cerrajero' y 'apoyo para el cambio de llanta de refacción, paso de corriente y auxilio mecánico'; los límites se revisan en la póliza (sin precios: Felipe rechazó el borrador con precios de grúa). Ángeles Verdes: 078 o su app, asistencia mecánica gratuita en carreteras (SRE/Sectur). CAPUFE: 074, solo autopistas de cuota; grúa a la zona segura más cercana por descompostura, falla mecánica o falta de combustible, gratis, 24 h (gob.mx, Servicios carreteros 2024); seguro de usuario con el ticket de peaje para daños atribuibles a la autopista (baches, animales, objetos). Parte 2 de 5. rehacer_id: guiones/auto-2-asistencia-vial.json",
+  "hook": "Antes de pagarle a una grúa, revisa tu póliza: a lo mejor ya la pagaste.",
+  "hook_card": "¿GRÚA? REVISA TU PÓLIZA",
+  "beats": [
+    {
+      "narration": "Parte 2 de 5 de Tu auto sin sustos.",
+      "scene": "tow truck on road",
+      "scene2": "car with hazard lights on roadside"
+    },
+    {
+      "narration": "Muchos seguros de auto traen asistencia vial: grúa, paso de corriente, cambio de llanta, envío de gasolina y cerrajero.",
+      "scene": "jumper cables car battery",
+      "scene2": "man changing car tire"
+    },
+    {
+      "narration": "Lo que cambia es el límite: cuántos servicios al año, y hasta cuántos kilómetros o pesos.",
+      "scene": "man reading paper document in car",
+      "scene2": "person checking smartphone in car"
+    },
+    {
+      "narration": "Eso depende de tu aseguradora y viene en tu póliza. Guarda hoy en tu celular el teléfono de asistencia.",
+      "scene": "woman saving contact on phone",
+      "scene2": "hand holding smartphone in car"
+    },
+    {
+      "narration": "Si viajas por carretera federal, están los Ángeles Verdes: marcas al cero, siete, ocho, y te dan asistencia mecánica gratis.",
+      "scene": "mechanic checking car engine on roadside",
+      "scene2": "highway through mountains aerial"
+    },
+    {
+      "narration": "En las autopistas de cuota de CAPUFE, el número es el cero, siete, cuatro.",
+      "scene": "toll road highway traffic",
+      "scene2": "cars driving on highway"
+    },
+    {
+      "narration": "Si te quedas varado por una falla o sin gasolina, te llevan gratis con grúa a la zona segura más cercana.",
+      "scene": "car broken down on highway shoulder",
+      "scene2": "tow truck loading car"
+    },
+    {
+      "narration": "Y guarda tu ticket de la caseta: trae un seguro para daños que cause la autopista, como un bache o un objeto en el camino.",
+      "scene": "pothole on asphalt road",
+      "scene2": "hand holding paper receipt"
+    },
+    {
+      "narration": "¿Desde qué estado nos ves? Dinos en comentarios. Mañana, parte 3: qué hacer si chocas.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "ASISTENCIA VIAL",
+      "small": "grúa, corriente, llanta, gasolina",
+      "beat": 2
+    },
+    {
+      "big": "078",
+      "small": "Ángeles Verdes en carreteras federales",
+      "beat": 5
+    },
+    {
+      "big": "074",
+      "small": "autopistas de cuota de CAPUFE",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Tu auto sin sustos (2/5): La asistencia vial que ya pagas en tu seguro",
+  "caption": "¿Se te ponchó una llanta o te quedaste sin batería? Antes de pagar, revisa esto 👇\n\n🛠️ Muchos seguros de auto incluyen asistencia vial: grúa, paso de corriente, cambio de llanta, envío de gasolina y cerrajero.\n📄 El límite (cuántos servicios al año, kilómetros o monto) depende de tu aseguradora: está en tu póliza. Guarda hoy su teléfono de asistencia.\n🟢 Carreteras federales: Ángeles Verdes, 078, asistencia mecánica gratis.\n🛣️ Autopistas de cuota de CAPUFE: 074. Si te quedas varado por falla o sin gasolina, te llevan con grúa a la zona segura más cercana sin costo.\n🎫 Guarda tu ticket de caseta: incluye un seguro por daños que cause la autopista (baches, objetos en el camino).\n\n¿Desde qué estado nos ves? 👇\n\n📚 Parte 2 de 5 de «Tu auto sin sustos». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #seguro #auto #TuAutoSinSustos",
+  "concepto": "asistencia vial del seguro de auto y apoyo gratuito en carreteras",
+  "topic": "auto-asistencia-vial-poliza-angeles-verdes-078-capufe-074",
+  "broll_keywords": "tow truck roadside assistance car",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Tu auto sin sustos",
+    "total": "5",
+    "parte": "2"
+  },
+  "musica": "bg5.mp3"
+}

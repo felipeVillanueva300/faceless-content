@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Reglamento de Tránsito CDMX art. 54 (detenerse, encender intermitentes y colocar señalamientos, llamar a la aseguradora; si solo hay daños, los autos pueden circular y nadie está alcoholizado, 'las partes moverán sus vehículos con el fin de liberar el tránsito'), art. 58-III (sin acuerdo, al Juez Cívico), arts. 53 y 55 (con lesionados: avisar a emergencias, permanecer, no mover lesionados salvo peligro). CONDUSEF (Proteja su Dinero 229): 'Primero debes llamar a la aseguradora', no abandonar el auto hasta que llegue el ajustador; si no estás conforme, segunda opinión y queja en CONDUSEF; evitar acuerdos con los involucrados. Ajustador: número de siniestro, orden de admisión al taller, pase médico (proceso de ajuste AXA, guía BBVA). Parte 3 de 5. rehacer_id: guiones/auto-3-si-chocas.json",
+  "hook": "Si chocas, no te arregles en efectivo antes de hacer esto.",
+  "hook_card": "SI CHOCAS, HAZ ESTO",
+  "beats": [
+    {
+      "narration": "Parte 3 de 5 de Tu auto sin sustos.",
+      "scene": "two cars minor collision on street",
+      "scene2": "damaged car bumper close up"
+    },
+    {
+      "narration": "Primero, tu seguridad: prende las intermitentes y pon tus triángulos. Si hay heridos, llama al 911.",
+      "scene": "car hazard lights blinking at night",
+      "scene2": "warning triangle on road"
+    },
+    {
+      "narration": "Y no muevas a un herido, salvo que corra peligro ahí donde está.",
+      "scene": "ambulance driving at night",
+      "scene2": "paramedics walking to ambulance"
+    },
+    {
+      "narration": "Después, llama a tu aseguradora antes de discutir o arreglarte con nadie. Pide y anota tu número de siniestro.",
+      "scene": "man talking on phone next to car",
+      "scene2": "woman writing notes in notebook"
+    },
+    {
+      "narration": "Toma fotos de los autos, las placas, los daños y el lugar. Y no abandones tu auto hasta que llegue el ajustador.",
+      "scene": "person taking photo of car with phone",
+      "scene2": "car scratches close up"
+    },
+    {
+      "narration": "En la Ciudad de México, si solo hay daños y los autos sí pueden moverse, el reglamento te pide orillarlos para liberar el tránsito.",
+      "scene": "city traffic jam at dusk",
+      "scene2": "car parking on side of street"
+    },
+    {
+      "narration": "No firmes nada que no entiendas, ni aceptes culpas por presión. El ajustador te da el pase al taller y, si hace falta, el pase médico.",
+      "scene": "man reading paper document in car",
+      "scene2": "mechanic working in car repair shop"
+    },
+    {
+      "narration": "Si no hay acuerdo, en la Ciudad de México el caso pasa al juez cívico. Y si no te convence tu aseguradora, puedes quejarte ante la CONDUSEF.",
+      "scene": "people talking at office counter",
+      "scene2": "woman on phone at desk"
+    },
+    {
+      "narration": "Cada estado tiene su reglamento. ¿Desde cuál nos ves? Mañana, parte 4: los montachoques.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "NÚMERO DE SINIESTRO",
+      "small": "pídelo y anótalo",
+      "beat": 4
+    },
+    {
+      "big": "NO FIRMES",
+      "small": "nada que no entiendas",
+      "beat": 7
+    }
+  ],
+  "graphics": [],
+  "title": "Tu auto sin sustos (3/5): Qué hacer si chocas, paso a paso",
+  "caption": "Si chocas, haz esto (y en este orden) 👇\n\n⚠️ Tu seguridad primero: intermitentes y triángulos. Si hay heridos, 911, y no los muevas salvo que corran peligro.\n📞 Llama a tu aseguradora antes de discutir o arreglarte con nadie. Anota tu número de siniestro.\n📸 Fotos de los autos, placas, daños y el lugar. No abandones tu auto hasta que llegue el ajustador.\n🏙️ En CDMX, si solo hay daños y los autos pueden moverse, el reglamento pide orillarlos para liberar el tránsito.\n✍️ No firmes nada que no entiendas ni aceptes culpas por presión. El ajustador te da el pase al taller y, si hace falta, el pase médico.\n⚖️ Sin acuerdo, en CDMX el caso pasa al juez cívico. Si tu aseguradora no te convence, queja en CONDUSEF.\n\nCada estado tiene su reglamento. ¿Desde cuál nos ves? 👇\n\n📚 Parte 3 de 5 de «Tu auto sin sustos». Sígueme para la parte 4.\n\n#finanzaspersonales #dineromexico #seguro #auto #TuAutoSinSustos",
+  "concepto": "qué hacer en un choque paso a paso",
+  "topic": "auto-que-hacer-en-un-choque-aseguradora-ajustador",
+  "broll_keywords": "car accident insurance phone",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Tu auto sin sustos",
+    "total": "5",
+    "parte": "3"
+  },
+  "musica": "bg8.mp3"
+}
