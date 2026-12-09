@@ -129,7 +129,7 @@
           "formato": "howto",
           "guion": "guiones/celular-1-antes-del-robo.json",
           "titulo": "Haz esto hoy, antes de que te roben el celular",
-          "id_listo": ""
+          "id_listo": "daily-20261209-233800"
         },
         {
           "concepto": "liberar espacio del celular sin pagar almacenamiento",
@@ -138,7 +138,7 @@
           "formato": "howto",
           "guion": "guiones/celular-2-liberar-espacio.json",
           "titulo": "Libera espacio en tu celular sin pagar más nube",
-          "id_listo": ""
+          "id_listo": "daily-20261209-232720"
         },
         {
           "concepto": "configurar el celular de papás o abuelos",
@@ -147,7 +147,7 @@
           "formato": "howto",
           "guion": "guiones/celular-3-papas.json",
           "titulo": "5 cosas para configurarle el celular a tus papás",
-          "id_listo": ""
+          "id_listo": "daily-20261209-233841"
         },
         {
           "concepto": "respaldar fotos, contactos y chats del celular gratis",
@@ -156,7 +156,7 @@
           "formato": "howto",
           "guion": "guiones/celular-4-respaldar-fotos.json",
           "titulo": "Respalda las fotos de Navidad gratis",
-          "id_listo": ""
+          "id_listo": "daily-20261209-233743"
         },
         {
           "concepto": "qué hacer si te roban el celular",
@@ -165,7 +165,7 @@
           "formato": "howto",
           "guion": "guiones/celular-5-si-te-lo-roban.json",
           "titulo": "Te robaron el celular, haz esto en los primeros minutos",
-          "id_listo": ""
+          "id_listo": "daily-20261209-232750"
         }
       ]
     },
