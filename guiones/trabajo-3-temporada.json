@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Ley del Seguro Social art. 12 fr. I (sujetos al régimen obligatorio quienes trabajan en forma permanente o eventual) y art. 15 fr. I (alta en plazos no mayores de 5 días hábiles). LFT art. 87 (aguinaldo proporcional), art. 79 (si la relación termina antes del año, vacaciones proporcionales), art. 71 (prima dominical de 25% por lo menos), arts. 24-25 (contrato por escrito con salario, jornada, duración), art. 75 (festivos, parte 4). Vigencia de derechos: página o app del IMSS. Parte 3 de 5. rehacer_id: guiones/trabajo-3-temporada.json",
+  "hook": "¿Entraste a trabajar solo por diciembre? Aunque sea por unas semanas, tienes derechos.",
+  "hook_card": "TRABAJO DE TEMPORADA",
+  "beats": [
+    {
+      "narration": "Parte 3 de 5 de Diciembre en tu trabajo.",
+      "scene": "store employee arranging shelves",
+      "scene2": "warehouse worker carrying boxes"
+    },
+    {
+      "narration": "Tiendas, paquetería, almacenes: en diciembre contratan a mucha gente por unas semanas. Esto te toca.",
+      "scene": "delivery worker loading van",
+      "scene2": "cashier working at supermarket"
+    },
+    {
+      "narration": "Uno: el Seguro Social. Aunque seas eventual, tu patrón te tiene que dar de alta, a más tardar en 5 días hábiles.",
+      "scene": "doctor talking with patient",
+      "scene2": "hospital hallway"
+    },
+    {
+      "narration": "Con eso tienes servicio médico, y estás cubierto si te accidentas trabajando.",
+      "scene": "worker wearing safety helmet",
+      "scene2": "nurse helping patient"
+    },
+    {
+      "narration": "Dos: aguinaldo proporcional. Si trabajaste un mes, te toca la parte de ese mes. Y al salir, tus vacaciones proporcionales.",
+      "scene": "person using calculator at kitchen table",
+      "scene2": "woman looking at calendar"
+    },
+    {
+      "narration": "Tres: si trabajas en domingo, te toca una prima dominical de por lo menos 25% de tu salario.",
+      "scene": "retail worker helping customer",
+      "scene2": "busy shopping mall"
+    },
+    {
+      "narration": "Pide tu contrato por escrito: ahí dice cuánto te pagan, tu horario y hasta cuándo.",
+      "scene": "man signing document",
+      "scene2": "hands holding printed document"
+    },
+    {
+      "narration": "Revisa si ya te dieron de alta consultando tu vigencia en la página o la app del IMSS.",
+      "scene": "woman using smartphone at home",
+      "scene2": "person using laptop at home"
+    },
+    {
+      "narration": "¿Te contrataron por temporada? Cuéntanos de qué. Mañana, parte 4: si trabajas el 25 o el 1.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "5 DÍAS HÁBILES",
+      "small": "para darte de alta en el IMSS",
+      "beat": 3
+    },
+    {
+      "big": "PRIMA DOMINICAL",
+      "small": "de por lo menos 25%",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Diciembre en tu trabajo (3/5): Trabajo de temporada, lo que te toca aunque sea por unas semanas",
+  "caption": "¿Trabajo solo por diciembre? Esto te toca por ley 👇\n\n🏥 Seguro Social: aunque seas eventual, tu patrón debe darte de alta en el IMSS a más tardar en 5 días hábiles.\n🎁 Aguinaldo proporcional al tiempo trabajado, y al salir, vacaciones proporcionales.\n📅 Si trabajas en domingo: prima dominical de por lo menos 25%.\n📝 Contrato por escrito: salario, horario y duración.\n🔎 Revisa tu vigencia de derechos en la página o la app del IMSS.\n\n¿De qué te contrataron? 👇\n\n📚 Parte 3 de 5 de «Diciembre en tu trabajo». Sígueme para la parte 4.\n\n#finanzaspersonales #dineromexico #derechoslaborales #trabajo #DiciembreEnTuTrabajo",
+  "concepto": "derechos de los trabajadores de temporada o eventuales",
+  "topic": "trabajo-temporada-eventual-imss-aguinaldo-proporcional",
+  "broll_keywords": "seasonal worker store",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Diciembre en tu trabajo",
+    "total": "5",
+    "parte": "3"
+  },
+  "musica": "bg8.mp3"
+}

@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Google: bloqueo de pantalla, 'se recomienda un PIN de 6 dígitos' (support.google.com/android/answer/9079129). Android 'Localizador' (antes Encontrar mi dispositivo): Ajustes → Seguridad → Localizador; ubicación activada (support.google.com/android/answer/3467281). Protección antirrobo / Bloqueo antirrobo: Android 10+, Ajustes → Google → Todos los servicios → Protección antirrobo; bloquea la pantalla si detecta que te lo arrebatan (support.google.com/android/answer/15146908); el nombre cambia por país y versión: por eso se dice 'busca robo en Ajustes'. iPhone: Configuración → [tu nombre] → Encontrar → Buscar mi iPhone (support.apple.com/es-la/102648); 'Protección del dispositivo en caso de robo', iOS 17.3+, Configuración → Face ID y código (support.apple.com/es-lamr/120340). IMEI: marcar *#06# (CONDUSEF revista 269). Parte 1 de 5. rehacer_id: guiones/celular-1-antes-del-robo.json",
+  "hook": "Haz esto hoy en tu celular: antes de que te lo roben, no después.",
+  "hook_card": "HAZLO ANTES DE QUE TE LO ROBEN",
+  "beats": [
+    {
+      "narration": "Parte 1 de 5 de Tu celular a salvo.",
+      "scene": "hand holding smartphone on street",
+      "scene2": "crowded street market at night"
+    },
+    {
+      "narration": "Uno: ponle un PIN de 6 dígitos. Un patrón fácil o tu fecha de cumpleaños se adivinan.",
+      "scene": "person unlocking smartphone with pin",
+      "scene2": "close up phone lock screen"
+    },
+    {
+      "narration": "Dos: activa la función para encontrarlo. En Android se llama Localizador: está en Ajustes, en Seguridad.",
+      "scene": "person using smartphone map app",
+      "scene2": "hand scrolling phone settings"
+    },
+    {
+      "narration": "En iPhone se llama Encontrar: entra a Configuración, toca tu nombre y activa Buscar mi iPhone.",
+      "scene": "woman holding iphone",
+      "scene2": "person tapping phone screen"
+    },
+    {
+      "narration": "Tres: en Android, busca la palabra robo en Ajustes y activa la protección antirrobo.",
+      "scene": "man using phone on bus",
+      "scene2": "close up hands typing on phone"
+    },
+    {
+      "narration": "Si alguien te lo arrebata de la mano, la pantalla se bloquea sola.",
+      "scene": "thief snatching phone on street",
+      "scene2": "woman walking with phone in city"
+    },
+    {
+      "narration": "En iPhone, activa Protección del dispositivo en caso de robo, en Face ID y código.",
+      "scene": "person using face unlock on phone",
+      "scene2": "woman looking at phone screen"
+    },
+    {
+      "narration": "Cuatro: anota en un papel el IMEI de tu celular. Marca asterisco, gato, cero, seis, gato, y te aparece.",
+      "scene": "hand writing in notebook",
+      "scene2": "person dialing on phone keypad"
+    },
+    {
+      "narration": "Lo vas a necesitar para bloquearlo si te lo roban. Mañana, parte 2: libera espacio sin pagar más.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "PIN DE 6 DÍGITOS",
+      "small": "no un patrón fácil ni tu cumpleaños",
+      "beat": 2
+    },
+    {
+      "big": "IMEI",
+      "small": "márcalo con *#06# y anótalo",
+      "beat": 8
+    }
+  ],
+  "graphics": [],
+  "title": "Tu celular a salvo (1/5): Haz esto hoy, antes de que te roben el celular",
+  "caption": "Prepara tu celular HOY, por si te lo roban 👇\n\n🔒 PIN de 6 dígitos (no un patrón fácil ni tu cumpleaños).\n📍 Android: Ajustes → Seguridad → Localizador. iPhone: Configuración → tu nombre → Encontrar → Buscar mi iPhone.\n🛡️ Android 10 o más nuevo: busca «robo» en Ajustes y activa la protección antirrobo (si te lo arrebatan, la pantalla se bloquea sola). iPhone (iOS 17.3+): Configuración → Face ID y código → Protección del dispositivo en caso de robo.\n🔢 Marca *#06#, anota tu IMEI en papel y guárdalo: lo necesitas para bloquear el equipo.\n\nLos nombres pueden variar según tu modelo. ¿Ya lo tenías activado? 👇\n\n📚 Parte 1 de 5 de «Tu celular a salvo». Sígueme para la parte 2.\n\n#tecnologia #celular #seguridaddigital #dineromexico #TuCelularASalvo",
+  "concepto": "preparar el celular por si te lo roban",
+  "topic": "celular-prevenir-robo-localizador-antirrobo-imei",
+  "broll_keywords": "smartphone security lock",
+  "categoria": "serie",
+  "formato": "Configuración explicada (paso a paso)",
+  "serie": {
+    "nombre": "Tu celular a salvo",
+    "total": "5",
+    "parte": "1"
+  },
+  "musica": "bg7.mp3"
+}

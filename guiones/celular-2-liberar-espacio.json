@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. WhatsApp: Ajustes → Almacenamiento y datos → Administrar almacenamiento; Descarga automática (Infobae may 2026, Yucatán nov 2026; la ayuda oficial bloqueó el acceso automático). Files de Google: menú → Limpiar (support.google.com/files/answer/9713869). Xiaomi: app Seguridad → Limpiador (mi.com/mx, KA-729194). Google Fotos: 'Libera espacio en este dispositivo' borra del teléfono lo que ya tiene copia (support.google.com/photos/answer/6128843). iPhone: Configuración → General → Almacenamiento del iPhone, con recomendaciones (support.apple.com/es-lamr/108429). Parte 2 de 5. rehacer_id: guiones/celular-2-liberar-espacio.json",
+  "hook": "¿Celular lleno justo antes de las fotos de Navidad? Libera espacio sin pagar un peso.",
+  "hook_card": "CELULAR LLENO: LIBÉRALO GRATIS",
+  "beats": [
+    {
+      "narration": "Parte 2 de 5 de Tu celular a salvo.",
+      "scene": "frustrated woman looking at phone",
+      "scene2": "hand holding smartphone"
+    },
+    {
+      "narration": "Empieza por WhatsApp, que guarda todo lo que te mandan. Entra a Ajustes, Almacenamiento y datos, Administrar almacenamiento.",
+      "scene": "person scrolling chat app on phone",
+      "scene2": "close up thumb scrolling phone"
+    },
+    {
+      "narration": "Ahí ves los archivos más pesados y los chats con más videos. Borra lo que ya no necesitas.",
+      "scene": "woman deleting photos on phone",
+      "scene2": "person tapping phone screen"
+    },
+    {
+      "narration": "Y apaga la descarga automática, para que no se guarden solas las fotos y videos de los grupos.",
+      "scene": "group chat on phone screen",
+      "scene2": "man using phone on couch"
+    },
+    {
+      "narration": "En Android, abre la app Files de Google y toca Limpiar. En un Xiaomi también está el Limpiador, en la app Seguridad.",
+      "scene": "hand scrolling phone settings",
+      "scene2": "young man using smartphone at home"
+    },
+    {
+      "narration": "Si ya tienes copia en Google Fotos, usa Liberar espacio: borra del celular las fotos que ya están respaldadas.",
+      "scene": "photo gallery on smartphone",
+      "scene2": "woman looking at photos on phone"
+    },
+    {
+      "narration": "En iPhone, entra a Configuración, General, Almacenamiento: te dice qué apps pesan más y te da recomendaciones.",
+      "scene": "woman holding iphone",
+      "scene2": "person using phone at cafe"
+    },
+    {
+      "narration": "Ojo: antes de borrar fotos, revisa que tengan copia. De eso trata la parte 4.",
+      "scene": "family taking selfie at christmas",
+      "scene2": "hand holding smartphone"
+    },
+    {
+      "narration": "¿Cuánto espacio liberaste? Cuéntanos. Mañana, parte 3: configúrale el celular a tus papás.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "WHATSAPP",
+      "small": "Administrar almacenamiento",
+      "beat": 2
+    },
+    {
+      "big": "LIMPIAR",
+      "small": "en Files de Google",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Tu celular a salvo (2/5): Libera espacio en tu celular sin pagar más nube",
+  "caption": "Celular lleno antes de las fotos de Navidad? Libéralo gratis 👇\n\n💬 WhatsApp: Ajustes → Almacenamiento y datos → Administrar almacenamiento. Borra archivos pesados y apaga la descarga automática.\n🧹 Android: app Files de Google → Limpiar. Xiaomi: app Seguridad → Limpiador.\n🖼️ Google Fotos: «Liberar espacio» borra del celular lo que ya tiene copia.\n🍎 iPhone: Configuración → General → Almacenamiento del iPhone (te dice qué pesa más).\n⚠️ Antes de borrar fotos, revisa que tengan copia.\n\nLos menús pueden variar según tu modelo. ¿Cuánto liberaste? 👇\n\n📚 Parte 2 de 5 de «Tu celular a salvo». Sígueme para la parte 3.\n\n#tecnologia #celular #seguridaddigital #dineromexico #TuCelularASalvo",
+  "concepto": "liberar espacio del celular sin pagar almacenamiento",
+  "topic": "celular-liberar-espacio-whatsapp-files-google-fotos",
+  "broll_keywords": "smartphone storage full",
+  "categoria": "serie",
+  "formato": "Configuración explicada (paso a paso)",
+  "serie": {
+    "nombre": "Tu celular a salvo",
+    "total": "5",
+    "parte": "2"
+  },
+  "musica": "bg5.mp3"
+}

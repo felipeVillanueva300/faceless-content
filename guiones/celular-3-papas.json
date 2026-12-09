@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. WhatsApp verificación en dos pasos: Ajustes → Cuenta → Verificación en dos pasos (PIN de 6 dígitos; Crónica ene 2025). App Teléfono de Google: Configuración → Identificador de llamada y spam → Filtrar llamadas de spam (support.google.com/phoneapp/answer/3459196). iPhone: Configuración → Apps → Teléfono → Filtrar números desconocidos (support.apple.com/es-lamr/111106). Tamaño de fuente: Android Accesibilidad / buscar 'Tamaño de fuente' (support.google.com/accessibility/android/answer/11183305). Información de emergencia: Android Información médica y Contactos de emergencia, 'Mostrar con dispositivo bloqueado' (support.google.com/android/answer/9319337; la ruta cambia en Xiaomi/Samsung); iPhone: app Salud → Ficha médica, 'Mostrar en pantalla bloqueada' (support.apple.com/es-lamr/105072). Actualizaciones: Configuración → Sistema → Actualizaciones de software. Parte 3 de 5. rehacer_id: guiones/celular-3-papas.json",
+  "hook": "¿Hoy ves a tus papás o a tus abuelos? Configúrales esto en su celular.",
+  "hook_card": "CONFIGÚRALE EL CELULAR A TUS PAPÁS",
+  "beats": [
+    {
+      "narration": "Parte 3 de 5 de Tu celular a salvo.",
+      "scene": "grandmother using smartphone with grandson",
+      "scene2": "family christmas dinner"
+    },
+    {
+      "narration": "Uno: la verificación en dos pasos de WhatsApp, en Ajustes, Cuenta. Así nadie se queda con su cuenta aunque les saquen el código.",
+      "scene": "senior man looking at phone",
+      "scene2": "close up hands typing on phone"
+    },
+    {
+      "narration": "Dos: que no les entren las llamadas de spam. En la app Teléfono de Google, activa Filtrar llamadas de spam.",
+      "scene": "elderly woman answering phone call",
+      "scene2": "phone ringing on table"
+    },
+    {
+      "narration": "En iPhone, en Configuración, Apps, Teléfono, busca Filtrar números desconocidos.",
+      "scene": "woman holding iphone",
+      "scene2": "person tapping phone screen"
+    },
+    {
+      "narration": "Tres: la letra más grande. Busca Tamaño de fuente en los ajustes.",
+      "scene": "senior woman reading phone with glasses",
+      "scene2": "grandfather smiling at phone"
+    },
+    {
+      "narration": "Cuatro: sus datos de emergencia, como alergias y a quién llamar, visibles aunque el celular esté bloqueado.",
+      "scene": "paramedics walking to ambulance",
+      "scene2": "elderly couple at home"
+    },
+    {
+      "narration": "En iPhone es la Ficha médica, en la app Salud. En Android, busca emergencia en Ajustes.",
+      "scene": "person using phone at cafe",
+      "scene2": "hand scrolling phone settings"
+    },
+    {
+      "narration": "Y cinco: instala las actualizaciones pendientes, que traen mejoras de seguridad.",
+      "scene": "phone software update screen",
+      "scene2": "young woman helping grandmother with phone"
+    },
+    {
+      "narration": "¿Ya se los configuraste? Mañana, parte 4: respalda las fotos de esta noche.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "DOS PASOS",
+      "small": "verificación de WhatsApp",
+      "beat": 2
+    },
+    {
+      "big": "DATOS DE EMERGENCIA",
+      "small": "visibles con el celular bloqueado",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Tu celular a salvo (3/5): 5 cosas para configurarle el celular a tus papás",
+  "caption": "Si hoy ves a tus papás o abuelos, configúrales esto 👇\n\n🔐 WhatsApp: Ajustes → Cuenta → Verificación en dos pasos.\n📵 Llamadas de spam: app Teléfono de Google → Configuración → Identificador de llamada y spam → Filtrar llamadas de spam. iPhone: Configuración → Apps → Teléfono → Filtrar números desconocidos.\n🔠 Letra más grande: busca «Tamaño de fuente» en Ajustes.\n🆘 Datos de emergencia visibles con el celular bloqueado: iPhone, app Salud → Ficha médica. Android: busca «emergencia» en Ajustes.\n⬆️ Instala las actualizaciones pendientes.\n\nLos menús pueden variar según el modelo. ¿Ya se los configuraste? 👇\n\n📚 Parte 3 de 5 de «Tu celular a salvo». Sígueme para la parte 4.\n\n#tecnologia #celular #seguridaddigital #dineromexico #TuCelularASalvo",
+  "concepto": "configurar el celular de papás o abuelos",
+  "topic": "celular-configurar-papas-abuelos-spam-emergencia-letra",
+  "broll_keywords": "grandparents smartphone family",
+  "categoria": "serie",
+  "formato": "Configuración explicada (paso a paso)",
+  "serie": {
+    "nombre": "Tu celular a salvo",
+    "total": "5",
+    "parte": "3"
+  },
+  "musica": "bg8.mp3"
+}

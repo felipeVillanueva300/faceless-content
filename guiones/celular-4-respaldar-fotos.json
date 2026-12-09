@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Google Fotos: foto de perfil → Configuración → Copia de seguridad (support.google.com/photos/answer/6193313). 'Cada Cuenta de Google incluye hasta 15 GB de almacenamiento compartido entre Gmail, Google Drive y Google Fotos' (support.google.com/drive/answer/9312312). Contactos: Ajustes → Google → Todos los servicios → Sincronización de los Contactos de Google (support.google.com/contacts/answer/9423168; varía por marca). iCloud: 5 GB gratis (support.apple.com/es-lamr/108922); Fotos en iCloud. Copia por cable a una computadora (support.apple.com/es-lamr/120267). WhatsApp: Ajustes → Chats → Copia de seguridad (fuente secundaria). Parte 4 de 5. rehacer_id: guiones/celular-4-respaldar-fotos.json",
+  "hook": "Si pierdes el celular, ¿se van con él las fotos de anoche? Respáldalas gratis.",
+  "hook_card": "RESPALDA TUS FOTOS GRATIS",
+  "beats": [
+    {
+      "narration": "Parte 4 de 5 de Tu celular a salvo.",
+      "scene": "family taking selfie at christmas",
+      "scene2": "christmas dinner table with family"
+    },
+    {
+      "narration": "En Android, abre Google Fotos, toca tu foto de perfil y activa la Copia de seguridad.",
+      "scene": "photo gallery on smartphone",
+      "scene2": "close up thumb scrolling phone"
+    },
+    {
+      "narration": "Tu cuenta de Google trae 15 gigas gratis, compartidos con Gmail y Drive.",
+      "scene": "woman looking at photos on phone",
+      "scene2": "hand holding smartphone"
+    },
+    {
+      "narration": "Y tus contactos: en Ajustes, Google, busca Sincronización de los Contactos de Google y activa la copia.",
+      "scene": "hand scrolling phone settings",
+      "scene2": "person tapping phone screen"
+    },
+    {
+      "narration": "En iPhone, activa Fotos en iCloud. Ojo: iCloud trae solo 5 gigas gratis.",
+      "scene": "woman holding iphone",
+      "scene2": "person using phone at cafe"
+    },
+    {
+      "narration": "Si no te alcanza, pásalas por cable a una computadora: es gratis.",
+      "scene": "phone connected to laptop with cable",
+      "scene2": "person using laptop at home"
+    },
+    {
+      "narration": "Y tus chats: en WhatsApp, Ajustes, Chats, Copia de seguridad.",
+      "scene": "person scrolling chat app on phone",
+      "scene2": "young man using smartphone at home"
+    },
+    {
+      "narration": "Así, si se te pierde el celular, tus recuerdos no se van con él. Mañana, la última parte: qué hacer si te lo roban.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "15 GIGAS GRATIS",
+      "small": "en tu cuenta de Google",
+      "beat": 3
+    },
+    {
+      "big": "5 GIGAS GRATIS",
+      "small": "en iCloud",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Tu celular a salvo (4/5): Respalda las fotos de Navidad gratis",
+  "caption": "Respalda hoy las fotos de Navidad (gratis) 👇\n\n📸 Android: Google Fotos → tu foto de perfil → Copia de seguridad. Tu cuenta de Google trae 15 GB gratis, compartidos con Gmail y Drive.\n👥 Contactos: Ajustes → Google → Sincronización de los Contactos de Google.\n🍎 iPhone: Fotos en iCloud (5 GB gratis).\n💻 ¿No te alcanza? Pásalas por cable a una computadora.\n💬 WhatsApp: Ajustes → Chats → Copia de seguridad.\n\nLos menús pueden variar según tu modelo. ¿Ya las respaldaste? 👇\n\n📚 Parte 4 de 5 de «Tu celular a salvo». Sígueme para la parte 5.\n\n#tecnologia #celular #seguridaddigital #dineromexico #TuCelularASalvo",
+  "concepto": "respaldar fotos, contactos y chats del celular gratis",
+  "topic": "celular-respaldar-fotos-contactos-google-icloud",
+  "broll_keywords": "family photos smartphone backup",
+  "categoria": "serie",
+  "formato": "Configuración explicada (paso a paso)",
+  "serie": {
+    "nombre": "Tu celular a salvo",
+    "total": "5",
+    "parte": "4"
+  },
+  "musica": "bg7.mp3"
+}

@@ -1,0 +1,78 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. Apple: marcar como perdido en Encontrar/iCloud, avisar a la compañía, cambiar contraseña, denunciar (support.apple.com/es-lamr/120837). Google: google.com/android/find, marcar como perdido o borrar (support.google.com/accounts/answer/6160491). CONDUSEF (Me robaron el celular): pedir al banco el bloqueo de tarjetas, cambiar contraseñas de correo y redes (se restablecen por SMS), avisar a familia y amigos para que no los engañen, denuncia ante el MP porque el banco o la aseguradora la pueden pedir. CRT (vía EL CEO, 16 jun 2026): levantar acta y avisar al operador para bloquear el IMEI; con la línea ligada a la CURP 'No es necesario desvincular la línea', se tramita una nueva SIM y conservas tu número. Parte 5 de 5. rehacer_id: guiones/celular-5-si-te-lo-roban.json",
+  "hook": "Te robaron el celular. Lo que hagas en los primeros minutos protege tu dinero.",
+  "hook_card": "TE ROBARON EL CELULAR: HAZ ESTO",
+  "beats": [
+    {
+      "narration": "Parte 5 de 5 de Tu celular a salvo.",
+      "scene": "worried woman on city street",
+      "scene2": "crowded street market at night"
+    },
+    {
+      "narration": "Uno: desde otro celular o una computadora, márcalo como perdido: en Android con el Localizador de Google, y en iPhone con Encontrar.",
+      "scene": "person using laptop at home",
+      "scene2": "person using smartphone map app"
+    },
+    {
+      "narration": "Dos: llama a tu banco para bloquear tus tarjetas y el acceso a tu app.",
+      "scene": "man talking on phone at desk",
+      "scene2": "woman calling on phone"
+    },
+    {
+      "narration": "Tres: llama a tu compañía, suspende la línea y pide que bloqueen el IMEI del equipo.",
+      "scene": "woman talking on phone at desk",
+      "scene2": "hand writing in notebook"
+    },
+    {
+      "narration": "Con tu línea registrada a tu CURP no tienes que darla de baja: pides una SIM nueva y conservas tu número.",
+      "scene": "sim card close up",
+      "scene2": "person inserting sim card in phone"
+    },
+    {
+      "narration": "Cuatro: cambia la contraseña de tu correo y de tus redes, porque se pueden recuperar por mensaje.",
+      "scene": "person typing password on laptop",
+      "scene2": "close up hands typing on keyboard"
+    },
+    {
+      "narration": "Cinco: avisa a tu familia, para que nadie les pida dinero haciéndose pasar por ti.",
+      "scene": "family group chat on phone",
+      "scene2": "senior man looking at phone"
+    },
+    {
+      "narration": "Y levanta tu denuncia ante el Ministerio Público: te la pueden pedir tu banco o tu aseguradora.",
+      "scene": "people waiting in government office",
+      "scene2": "hands holding printed document"
+    },
+    {
+      "narration": "Guárdalo por si un día lo necesitas. ¿Te ha pasado? Cuéntanos.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "TUS TARJETAS",
+      "small": "llama a tu banco para bloquearlas",
+      "beat": 3
+    },
+    {
+      "big": "EL IMEI",
+      "small": "pide que lo bloqueen",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Tu celular a salvo (5/5): Te robaron el celular, haz esto en los primeros minutos",
+  "caption": "Si te roban el celular, haz esto en los primeros minutos 👇\n\n📍 Desde otro celular o una computadora, márcalo como perdido: Android con el Localizador de Google (google.com/android/find), iPhone con Encontrar (icloud.com/find).\n🏦 Llama a tu banco: bloquea tarjetas y acceso a tu app.\n📶 Llama a tu compañía: suspende la línea y pide que bloqueen el IMEI. Con la línea registrada a tu CURP no la das de baja: pides una SIM nueva y conservas tu número.\n🔑 Cambia contraseñas de tu correo y redes.\n👨‍👩‍👧 Avisa a tu familia para que nadie les pida dinero haciéndose pasar por ti.\n📄 Denuncia ante el Ministerio Público.\n\nGuárdalo y compártelo. ¿Te ha pasado? 👇\n\n📚 Parte 5 de 5 de «Tu celular a salvo». ¿Te faltó alguna? Están en el perfil.\n\n#tecnologia #celular #seguridaddigital #dineromexico #TuCelularASalvo",
+  "concepto": "qué hacer si te roban el celular",
+  "topic": "celular-robo-que-hacer-banco-imei-sim-denuncia",
+  "broll_keywords": "stolen phone worried",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Tu celular a salvo",
+    "total": "5",
+    "parte": "5"
+  },
+  "tema_fraude": true,
+  "musica": "bg8.mp3"
+}

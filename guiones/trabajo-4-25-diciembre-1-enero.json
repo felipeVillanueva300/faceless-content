@@ -1,0 +1,72 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. LFT art. 74: días de descanso obligatorio incluyen el 1 de enero y el 25 de diciembre (el 24 y el 31 no están en la lista). Art. 75: si trabajas ese día, 'independientemente del salario que les corresponda por el descanso obligatorio, un salario doble por el servicio prestado' (3 salarios en total). Ejemplo: 400 al día -> 1,200. Aplica también a eventuales. Parte 4 de 5. rehacer_id: guiones/trabajo-4-25-diciembre-1-enero.json",
+  "hook": "Si trabajas el 25 de diciembre o el 1 de enero, ese día te deben pagar triple.",
+  "hook_card": "25 DE DICIEMBRE Y 1 DE ENERO",
+  "beats": [
+    {
+      "narration": "Parte 4 de 5 de Diciembre en tu trabajo.",
+      "scene": "christmas lights on street at night",
+      "scene2": "worker in store at night"
+    },
+    {
+      "narration": "El 25 de diciembre y el 1 de enero son días de descanso obligatorio por ley.",
+      "scene": "family dinner table at christmas",
+      "scene2": "new year fireworks"
+    },
+    {
+      "narration": "Si trabajas ese día, te pagan tu sueldo normal, más un salario doble por trabajarlo: tres veces tu sueldo del día.",
+      "scene": "nurse working in hospital at night",
+      "scene2": "security guard at building entrance"
+    },
+    {
+      "narration": "Ejemplo: si ganas 400 pesos al día, el 25 te tocan mil 200.",
+      "scene": "person using calculator at kitchen table",
+      "scene2": "hands writing numbers in notebook"
+    },
+    {
+      "narration": "¿Y el 24 y 31 de diciembre? Por ley no son de descanso obligatorio: solo si tu contrato o tu empresa te los dan.",
+      "scene": "woman looking at calendar",
+      "scene2": "office workers at desks"
+    },
+    {
+      "narration": "Y es igual para todos, también si te contrataron por temporada.",
+      "scene": "cashier working at supermarket",
+      "scene2": "delivery worker loading van"
+    },
+    {
+      "narration": "Si no te lo pagan, revisa tu recibo y pide asesoría gratis en la Profedet o en la procuraduría del trabajo de tu estado.",
+      "scene": "man reading paper document at desk",
+      "scene2": "woman talking on phone at desk"
+    },
+    {
+      "narration": "¿Te toca trabajar el 25 o el 1? Cuéntanos. Mañana, la última parte: desde enero tu semana laboral baja a 46 horas.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "TRES VECES",
+      "small": "tu sueldo del día",
+      "beat": 3
+    },
+    {
+      "big": "24 Y 31",
+      "small": "no son de descanso obligatorio por ley",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Diciembre en tu trabajo (4/5): Si trabajas el 25 de diciembre o el 1 de enero, te pagan triple",
+  "caption": "¿Trabajas el 25 de diciembre o el 1 de enero? 👇\n\n📅 Son días de descanso obligatorio (Ley Federal del Trabajo, art. 74).\n💵 Si trabajas ese día: tu sueldo normal + un salario doble por trabajarlo = 3 veces tu sueldo del día (art. 75).\n🧮 Ejemplo: ganas $400 al día → el 25 te tocan $1,200.\n❗ El 24 y el 31 no son de descanso obligatorio por ley; solo si tu contrato o tu empresa te los dan.\n👷 Aplica también si eres de temporada.\n☎️ Si no te lo pagan: Profedet o la procuraduría del trabajo de tu estado (asesoría gratis).\n\n¿Te toca trabajar? 👇\n\n📚 Parte 4 de 5 de «Diciembre en tu trabajo». Sígueme para la parte 5.\n\n#finanzaspersonales #dineromexico #derechoslaborales #trabajo #DiciembreEnTuTrabajo",
+  "concepto": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
+  "topic": "trabajo-25-diciembre-1-enero-pago-triple-art-75",
+  "broll_keywords": "christmas worker store night",
+  "categoria": "serie",
+  "formato": "El dato que sorprende",
+  "serie": {
+    "nombre": "Diciembre en tu trabajo",
+    "total": "5",
+    "parte": "4"
+  },
+  "musica": "bg7.mp3"
+}

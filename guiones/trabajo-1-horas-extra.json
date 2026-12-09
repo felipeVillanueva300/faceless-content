@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. LFT reformada (DOF 1 may 2026, vigor 1 may 2026): art. 66 (tiempo extraordinario hasta 12 h a la semana, en hasta 4 h diarias y máximo 4 días, pagado con 100% más = doble); Transitorio Cuarto: tope gradual de horas extra 9 en 2026 y 9 en 2027 (10 en 2028, 11 en 2029, 12 en 2030); art. 68 (lo que exceda el art. 66, máximo 4 h a la semana, con 200% más = triple; jornada ordinaria + extra nunca más de 12 h diarias; el trabajador no está obligado a trabajar más del tiempo permitido). Ejemplo: 400 por jornada de 8 h -> hora 50, doble 100, triple 150. Parte 1 de 5. rehacer_id: guiones/trabajo-1-horas-extra.json",
+  "hook": "¿Te quedas más tarde en diciembre? Esas horas extra se pagan al doble, y algunas al triple.",
+  "hook_card": "HORAS EXTRA: DOBLES Y TRIPLES",
+  "beats": [
+    {
+      "narration": "Parte 1 de 5 de Diciembre en tu trabajo.",
+      "scene": "office worker at desk at night",
+      "scene2": "warehouse worker carrying boxes"
+    },
+    {
+      "narration": "En mayo cambió la ley: este año y el próximo, tus primeras 9 horas extra de la semana se pagan al doble.",
+      "scene": "clock on office wall",
+      "scene2": "woman working late on laptop"
+    },
+    {
+      "narration": "Y si pasas de esas 9, hasta 4 horas más se pagan al triple.",
+      "scene": "store employee arranging shelves",
+      "scene2": "delivery worker loading van"
+    },
+    {
+      "narration": "Ejemplo: si ganas 400 pesos por una jornada de 8 horas, tu hora vale 50.",
+      "scene": "person using calculator at kitchen table",
+      "scene2": "hands writing numbers in notebook"
+    },
+    {
+      "narration": "Cada hora extra doble vale 100 pesos, y cada hora triple, 150.",
+      "scene": "cashier working at supermarket",
+      "scene2": "man working in workshop"
+    },
+    {
+      "narration": "Y hay límites: máximo 4 horas extra al día, máximo 4 días a la semana, y nunca más de 12 horas de trabajo en un día.",
+      "scene": "tired worker rubbing eyes",
+      "scene2": "factory workers at shift"
+    },
+    {
+      "narration": "Pasando esos límites, la ley dice que no estás obligado a quedarte.",
+      "scene": "woman leaving office at evening",
+      "scene2": "man walking out of building"
+    },
+    {
+      "narration": "Anota tus horas extra y revisa que vengan pagadas en tu recibo de nómina.",
+      "scene": "man reading paper document at desk",
+      "scene2": "woman writing in planner"
+    },
+    {
+      "narration": "¿Te pagan tus horas extra? Cuéntanos. Mañana, parte 2: si no te pagan el aguinaldo antes del 20.",
+      "scene": "woman typing on smartphone"
+    }
+  ],
+  "cards": [
+    {
+      "big": "AL DOBLE",
+      "small": "tus primeras 9 horas extra de la semana",
+      "beat": 2
+    },
+    {
+      "big": "AL TRIPLE",
+      "small": "hasta 4 horas más",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "Diciembre en tu trabajo (1/5): Horas extra, cuáles se pagan al doble y cuáles al triple",
+  "caption": "Horas extra en diciembre: cuánto te deben pagar 👇\n\n⏰ Con la reforma de mayo de 2026, en 2026 y 2027 tus primeras 9 horas extra de la semana se pagan al doble.\n⏰ Si pasas de 9, hasta 4 horas más a la semana se pagan al triple.\n🧮 Ejemplo: ganas $400 por jornada de 8 horas → tu hora vale $50 → hora extra doble $100, triple $150.\n🛑 Límites: máximo 4 horas extra al día, máximo 4 días a la semana y nunca más de 12 horas de trabajo en un día. Pasando eso, no estás obligado a quedarte.\n🧾 Anota tus horas y revisa que vengan en tu recibo de nómina.\n\n¿Te pagan tus horas extra? 👇\n\n📚 Parte 1 de 5 de «Diciembre en tu trabajo». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #derechoslaborales #trabajo #DiciembreEnTuTrabajo",
+  "concepto": "cómo se pagan las horas extra con la reforma de 2026",
+  "topic": "trabajo-horas-extra-doble-triple-reforma-2026",
+  "broll_keywords": "office worker overtime",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Diciembre en tu trabajo",
+    "total": "5",
+    "parte": "1"
+  },
+  "musica": "bg7.mp3"
+}
