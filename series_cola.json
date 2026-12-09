@@ -55,7 +55,7 @@
           "formato": "howto",
           "guion": "guiones/auto-1-seguro-obligatorio.json",
           "titulo": "El seguro que te pueden pedir en cualquier revisión",
-          "id_listo": ""
+          "id_listo": "daily-20261209-180046"
         },
         {
           "concepto": "asistencia vial del seguro de auto",
@@ -64,7 +64,7 @@
           "formato": "howto",
           "guion": "guiones/auto-2-asistencia-vial.json",
           "titulo": "La asistencia vial que ya pagas en tu seguro",
-          "id_listo": ""
+          "id_listo": "daily-20261209-165539"
         },
         {
           "concepto": "qué hacer en un choque",
@@ -73,7 +73,7 @@
           "formato": "howto",
           "guion": "guiones/auto-3-si-chocas.json",
           "titulo": "Qué hacer si chocas, paso a paso",
-          "id_listo": ""
+          "id_listo": "daily-20261209-181851"
         },
         {
           "concepto": "montachoques",
@@ -82,7 +82,7 @@
           "formato": "error",
           "guion": "guiones/auto-4-montachoques.json",
           "titulo": "Montachoques, cómo operan y qué hacer",
-          "id_listo": ""
+          "id_listo": "daily-20261209-181323"
         },
         {
           "concepto": "revisión de tránsito",
@@ -91,7 +91,7 @@
           "formato": "howto",
           "guion": "guiones/auto-5-te-detiene-transito.json",
           "titulo": "Si te detiene una patrulla, esto puedes pedir",
-          "id_listo": ""
+          "id_listo": "daily-20261209-181943"
         }
       ]
     },
