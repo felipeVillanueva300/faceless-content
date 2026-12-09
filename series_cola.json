@@ -46,37 +46,258 @@
       "siguiente": 0,
       "no_antes_de": "2026-12-12",
       "no_despues_de": "2026-12-18",
-      "_nota": "Aprobada por Felipe el 5 dic 2026 (reemplaza a 'Vacaciones sin fraude'). Enfoque nacional: ejemplos de CDMX/Edomex + carreteras federales, aclarar que cada estado tiene su reglamento, y cerrar cada parte preguntando desde qué estado nos ven. Escribir guiones verificados y pre-renderizar (id_listo) antes del 12 dic. Sin precios inventados.",
+      "_nota": "Aprobada por Felipe el 5 dic 2026 (reemplaza a 'Vacaciones sin fraude'). Enfoque nacional: ejemplos de CDMX/Edomex + carreteras federales, aclarar que cada estado tiene su reglamento, y cerrar cada parte preguntando desde qué estado nos ven. Escribir guiones verificados y pre-renderizar (id_listo) antes del 12 dic. Sin precios inventados. | 9 dic: guiones verificados escritos (guiones/auto-*.json) y pre-renderizados; id_listo = versión revisada.",
       "episodios": [
         {
           "concepto": "seguro de responsabilidad civil obligatorio",
           "subtema": "el seguro que te pueden pedir en cualquier revisión: responsabilidad civil obligatoria en CDMX, Edomex y carreteras federales (art. 63 Bis); multa en UMA y cómo cancelarla presentando la póliza; qué pasa si cruzas de un estado a otro (ej. Edomex a Puebla) por carretera federal",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/auto-1-seguro-obligatorio.json",
+          "titulo": "El seguro que te pueden pedir en cualquier revisión",
+          "id_listo": ""
         },
         {
           "concepto": "asistencia vial del seguro de auto",
           "subtema": "lo que ya pagas en tu seguro: grúa, paso de corriente, cambio de llanta, gasolina; revisa en tu póliza cuántos eventos y hasta qué monto o kilómetros cubre (varía por aseguradora); en carretera federal, Ángeles Verdes; sin precios inventados",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/auto-2-asistencia-vial.json",
+          "titulo": "La asistencia vial que ya pagas en tu seguro",
+          "id_listo": ""
         },
         {
           "concepto": "qué hacer en un choque",
           "subtema": "si te chocan o chocas: qué hacer paso a paso (seguridad, fotos, llamar a tu aseguradora, no negociar en efectivo, esperar al ajustador, qué firmar y qué no)",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/auto-3-si-chocas.json",
+          "titulo": "Qué hacer si chocas, paso a paso",
+          "id_listo": ""
         },
         {
           "concepto": "montachoques",
           "subtema": "montachoques en CDMX y Edomex: cómo operan, señales, qué hacer (quedarte en el auto, 911, aseguradora, verificar al ajustador, no dar dinero) y que ya es delito",
           "anterior": "",
-          "formato": "error"
+          "formato": "error",
+          "guion": "guiones/auto-4-montachoques.json",
+          "titulo": "Montachoques, cómo operan y qué hacer",
+          "id_listo": ""
         },
         {
           "concepto": "revisión de tránsito",
           "subtema": "si te detiene una patrulla: quién te puede multar (CDMX: agentes de tránsito autorizados, verificar con Locatel), qué documentos llevar, no dar dinero, pedir la boleta; cada estado tiene su reglamento",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/auto-5-te-detiene-transito.json",
+          "titulo": "Si te detiene una patrulla, esto puedes pedir",
+          "id_listo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "Diciembre en tu trabajo",
+      "tema": "tus derechos laborales de fin de año: horas extra, aguinaldo, trabajo de temporada, días festivos y la jornada de 46 horas",
+      "total": 5,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-17",
+      "no_despues_de": "2026-12-19",
+      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 2 es el video 'si no te pagan el aguinaldo antes del 20' (Profedet, art. 87 LFT) y cae el 18 dic. Guiones verificados con la LFT reformada (DOF 1 may 2026).",
+      "episodios": [
+        {
+          "concepto": "cómo se pagan las horas extra con la reforma de 2026",
+          "subtema": "cómo se pagan las horas extra con la reforma de 2026",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/trabajo-1-horas-extra.json",
+          "titulo": "Horas extra, cuáles se pagan al doble y cuáles al triple",
+          "id_listo": ""
+        },
+        {
+          "concepto": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
+          "subtema": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/trabajo-2-aguinaldo-no-pagado.json",
+          "titulo": "Si no te pagan el aguinaldo antes del 20 de diciembre",
+          "id_listo": ""
+        },
+        {
+          "concepto": "derechos de los trabajadores de temporada o eventuales",
+          "subtema": "derechos de los trabajadores de temporada o eventuales",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/trabajo-3-temporada.json",
+          "titulo": "Trabajo de temporada, lo que te toca aunque sea por unas semanas",
+          "id_listo": ""
+        },
+        {
+          "concepto": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
+          "subtema": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
+          "anterior": "",
+          "formato": "dato",
+          "guion": "guiones/trabajo-4-25-diciembre-1-enero.json",
+          "titulo": "Si trabajas el 25 de diciembre o el 1 de enero, te pagan triple",
+          "id_listo": ""
+        },
+        {
+          "concepto": "reducción de la jornada laboral a 46 horas en 2027",
+          "subtema": "reducción de la jornada laboral a 46 horas en 2027",
+          "anterior": "",
+          "formato": "dato",
+          "guion": "guiones/trabajo-5-jornada-46-horas.json",
+          "titulo": "Desde enero, tu semana laboral baja a 46 horas",
+          "id_listo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "Tu celular a salvo",
+      "tema": "tecnología práctica para las fiestas: prevenir el robo del celular, liberar espacio, configurar el de tus papás, respaldar fotos y qué hacer si te lo roban",
+      "total": 5,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-22",
+      "no_despues_de": "2026-12-24",
+      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). Serie de tecnología para balancear. Rutas de menú de fuentes oficiales (Google, Apple, Xiaomi); el caption aclara que pueden variar por modelo.",
+      "episodios": [
+        {
+          "concepto": "preparar el celular por si te lo roban",
+          "subtema": "preparar el celular por si te lo roban",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/celular-1-antes-del-robo.json",
+          "titulo": "Haz esto hoy, antes de que te roben el celular",
+          "id_listo": ""
+        },
+        {
+          "concepto": "liberar espacio del celular sin pagar almacenamiento",
+          "subtema": "liberar espacio del celular sin pagar almacenamiento",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/celular-2-liberar-espacio.json",
+          "titulo": "Libera espacio en tu celular sin pagar más nube",
+          "id_listo": ""
+        },
+        {
+          "concepto": "configurar el celular de papás o abuelos",
+          "subtema": "configurar el celular de papás o abuelos",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/celular-3-papas.json",
+          "titulo": "5 cosas para configurarle el celular a tus papás",
+          "id_listo": ""
+        },
+        {
+          "concepto": "respaldar fotos, contactos y chats del celular gratis",
+          "subtema": "respaldar fotos, contactos y chats del celular gratis",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/celular-4-respaldar-fotos.json",
+          "titulo": "Respalda las fotos de Navidad gratis",
+          "id_listo": ""
+        },
+        {
+          "concepto": "qué hacer si te roban el celular",
+          "subtema": "qué hacer si te roban el celular",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/celular-5-si-te-lo-roban.json",
+          "titulo": "Te robaron el celular, haz esto en los primeros minutos",
+          "id_listo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "Cierra el año",
+      "tema": "lo que conviene hacer con tu dinero antes de que acabe 2026",
+      "total": 4,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-27",
+      "no_despues_de": "2026-12-28",
+      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 1 (facturas deducibles) tiene que salir antes del 31 de diciembre.",
+      "episodios": [
+        {
+          "concepto": "facturas de gastos médicos deducibles para la declaración anual",
+          "subtema": "facturas de gastos médicos deducibles para la declaración anual",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/cierre-1-facturas-deducibles.json",
+          "titulo": "Pide tus facturas de gastos médicos antes del 31",
+          "id_listo": ""
+        },
+        {
+          "concepto": "evitar la clonación de tarjetas en restaurantes y gasolineras",
+          "subtema": "evitar la clonación de tarjetas en restaurantes y gasolineras",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/cierre-2-clonacion.json",
+          "titulo": "Que no te clonen la tarjeta en restaurantes y gasolineras",
+          "id_listo": ""
+        },
+        {
+          "concepto": "declaración anual obligatoria si cambiaste de trabajo",
+          "subtema": "declaración anual obligatoria si cambiaste de trabajo",
+          "anterior": "",
+          "formato": "dato",
+          "guion": "guiones/cierre-3-declaracion-cambio-de-trabajo.json",
+          "titulo": "Si cambiaste de trabajo en 2026, en abril te toca declarar",
+          "id_listo": ""
+        },
+        {
+          "concepto": "fondo de emergencia: cuánto y dónde guardarlo",
+          "subtema": "fondo de emergencia: cuánto y dónde guardarlo",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/cierre-4-fondo-emergencia.json",
+          "titulo": "Tu fondo de emergencia, el propósito que sí importa en 2027",
+          "id_listo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "Arranca 2027",
+      "tema": "empezar 2027 con ahorro, tus derechos y sin préstamos abusivos",
+      "total": 4,
+      "siguiente": 0,
+      "no_antes_de": "2026-12-31",
+      "no_despues_de": "2027-01-01",
+      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 4 usa el salario mínimo 2027: confirmar que ya salió en el DOF antes de publicarla.",
+      "episodios": [
+        {
+          "concepto": "reto de ahorro de 24 quincenas",
+          "subtema": "reto de ahorro de 24 quincenas",
+          "anterior": "",
+          "formato": "dato",
+          "guion": "guiones/arranca-1-reto-quincenas.json",
+          "titulo": "El reto de las 24 quincenas para juntar 15 mil",
+          "id_listo": ""
+        },
+        {
+          "concepto": "vacaciones no tomadas: plazo y derechos",
+          "subtema": "vacaciones no tomadas: plazo y derechos",
+          "anterior": "",
+          "formato": "error",
+          "guion": "guiones/arranca-2-vacaciones-pendientes.json",
+          "titulo": "Vacaciones que no tomaste en 2026, ¿se pierden?",
+          "id_listo": ""
+        },
+        {
+          "concepto": "préstamos gota a gota: cómo operan y cómo protegerte",
+          "subtema": "préstamos gota a gota: cómo operan y cómo protegerte",
+          "anterior": "",
+          "formato": "error",
+          "guion": "guiones/arranca-3-gota-a-gota.json",
+          "titulo": "Préstamos gota a gota, cómo operan y cómo protegerte",
+          "id_listo": ""
+        },
+        {
+          "concepto": "qué revisar en el primer recibo de nómina de 2027",
+          "subtema": "qué revisar en el primer recibo de nómina de 2027",
+          "anterior": "",
+          "formato": "howto",
+          "guion": "guiones/arranca-4-primer-recibo.json",
+          "titulo": "3 cosas que debes revisar en tu primer recibo de 2027",
+          "id_listo": ""
         }
       ]
     },
@@ -92,34 +313,44 @@
           "concepto": "lista de deudas",
           "subtema": "el primer paso: hacer la lista de TODAS tus deudas con saldo, pago mensual, tasa o CAT y fecha de pago; cuánto se te va al mes en intereses",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/deudas-1-lista.json",
+          "titulo": "El primer paso, la lista de todas tus deudas"
         },
         {
           "concepto": "qué deuda pagar primero",
           "subtema": "con un ejemplo de tres deudas: pagar primero la más cara (avalancha) o la más chica (bola de nieve), y cuál conviene a quién; sin repetir explicaciones largas",
           "anterior": "",
-          "formato": "comparativa"
+          "formato": "comparativa",
+          "guion": "guiones/deudas-2-cual-primero.json",
+          "titulo": "¿Qué deuda pagar primero? Avalancha o bola de nieve"
         },
         {
           "concepto": "negociar con el banco",
           "subtema": "cómo pedir una reestructura o una quita, qué implica cada una y cómo queda en tu historial de crédito; pedir todo por escrito",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/deudas-3-negociar.json",
+          "titulo": "Reestructura o quita, cómo negociar con el banco"
         },
         {
           "concepto": "consolidar deudas",
           "subtema": "juntar varias deudas en un préstamo más barato: cuándo conviene y cuándo te hunde más (comparar CAT total, no la mensualidad)",
           "anterior": "",
-          "formato": "comparativa"
+          "formato": "comparativa",
+          "guion": "guiones/deudas-4-consolidar.json",
+          "titulo": "Consolidar deudas, cuándo te ayuda y cuándo te hunde"
         },
         {
           "concepto": "carta finiquito",
           "subtema": "al terminar de pagar una deuda, pide la carta finiquito o constancia de no adeudo y revisa que tu reporte se actualice; sin ella pueden seguir cobrándote",
           "anterior": "",
-          "formato": "howto"
+          "formato": "howto",
+          "guion": "guiones/deudas-5-carta-finiquito.json",
+          "titulo": "Terminaste de pagar, pide tu carta finiquito"
         }
       ],
-      "_nota": "Revisado el 28 nov: se quitó 'derechos ante cobranza' (salió 19 oct y 25 nov). Escribir guiones verificados antes del 4 ene."
+      "_nota": "Revisado el 28 nov: se quitó 'derechos ante cobranza' (salió 19 oct y 25 nov). Escribir guiones verificados antes del 4 ene. | 9 dic: guiones verificados escritos (guiones/deudas-*.json). PRE-RENDERIZAR a finales de diciembre (~28-30 dic; los borradores se borran a los 30 días) y poner id_listo. Si no hay id_listo, la tarde renderiza el guion fijo ese día (sin revisión)."
     }
   ]
 }
