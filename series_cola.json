@@ -111,7 +111,7 @@
           "formato": "howto",
           "guion": "guiones/trabajo-1-horas-extra.json",
           "titulo": "Horas extra, cuáles se pagan al doble y cuáles al triple",
-          "id_listo": ""
+          "id_listo": "daily-20261209-190241"
         },
         {
           "concepto": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
@@ -120,7 +120,7 @@
           "formato": "howto",
           "guion": "guiones/trabajo-2-aguinaldo-no-pagado.json",
           "titulo": "Si no te pagan el aguinaldo antes del 20 de diciembre",
-          "id_listo": ""
+          "id_listo": "daily-20261209-192041"
         },
         {
           "concepto": "derechos de los trabajadores de temporada o eventuales",
@@ -129,7 +129,7 @@
           "formato": "howto",
           "guion": "guiones/trabajo-3-temporada.json",
           "titulo": "Trabajo de temporada, lo que te toca aunque sea por unas semanas",
-          "id_listo": ""
+          "id_listo": "daily-20261209-192106"
         },
         {
           "concepto": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
@@ -138,7 +138,7 @@
           "formato": "dato",
           "guion": "guiones/trabajo-4-25-diciembre-1-enero.json",
           "titulo": "Si trabajas el 25 de diciembre o el 1 de enero, te pagan triple",
-          "id_listo": ""
+          "id_listo": "daily-20261209-190320"
         },
         {
           "concepto": "reducción de la jornada laboral a 46 horas en 2027",
@@ -147,7 +147,7 @@
           "formato": "dato",
           "guion": "guiones/trabajo-5-jornada-46-horas.json",
           "titulo": "Desde enero, tu semana laboral baja a 46 horas",
-          "id_listo": ""
+          "id_listo": "daily-20261209-190311"
         }
       ]
     },

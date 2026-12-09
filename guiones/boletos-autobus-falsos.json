@@ -5,51 +5,51 @@
   "beats": [
     {
       "narration": "Las autoridades alertan por este engaño en temporada de viajes.",
-      "scene": "bus terminal with travelers",
-      "scene2": "people boarding intercity bus"
+      "scene": "pexels:7251426",
+      "scene2": "pexels:32245403"
     },
     {
       "narration": "Ves una página que parece de una línea de autobuses, con descuentos de hasta 50%.",
-      "scene": "scrolling social media on phone",
+      "scene": "pexels:17512949",
       "scene2": "woman looking at phone surprised"
     },
     {
       "narration": "Te piden pagar por transferencia o depósito a la cuenta de una persona, o en una tienda de conveniencia.",
-      "scene": "woman making bank transfer on phone",
+      "scene": "pexels:7681177",
       "scene2": "convenience store counter"
     },
     {
       "narration": "Pagas, te bloquean, y te das cuenta hasta que llegas a la central con tu maleta.",
-      "scene": "traveler with suitcase at bus station",
+      "scene": "pexels:37759475",
       "scene2": "worried man at ticket counter"
     },
     {
       "narration": "Una línea de autobuses lo dijo claro: las líneas serias no venden boletos por redes sociales.",
-      "scene": "intercity bus on highway",
+      "scene": "pexels:40523425",
       "scene2": "bus driver at steering wheel"
     },
     {
       "narration": "Compra solo en la taquilla, en la página oficial o en la app oficial.",
-      "scene": "ticket office at bus terminal",
+      "scene": "pexels:7251754",
       "scene2": "woman buying ticket at counter"
     },
     {
       "narration": "Escribe tú la dirección de la página; no le des clic a un anuncio.",
-      "scene": "man typing website address on laptop"
+      "scene": "pexels:6951021"
     },
     {
       "narration": "Y desconfía si solo aceptan transferencia a una persona, o si el perfil es nuevo.",
-      "scene": "man thinking looking at phone",
+      "scene": "pexels:5075204",
       "scene2": "hand scrolling phone feed"
     },
     {
       "narration": "Si ya pagaste, llama de inmediato a tu banco, y denuncia ante la policía cibernética de tu estado o la fiscalía.",
-      "scene": "woman calling on phone worried",
-      "scene2": "police station entrance"
+      "scene": "pexels:5404974",
+      "scene2": "pexels:7253201"
     },
     {
       "narration": "Mándaselo a quien viaje en estas fechas. ¿A qué estado vas a ver a tu familia?",
-      "scene": "family hugging at bus station"
+      "scene": "pexels:6565090"
     }
   ],
   "cards": [
