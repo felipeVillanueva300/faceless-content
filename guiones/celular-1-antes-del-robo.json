@@ -5,47 +5,47 @@
   "beats": [
     {
       "narration": "Parte 1 de 5 de Tu celular a salvo.",
-      "scene": "hand holding smartphone on street",
-      "scene2": "crowded street market at night"
+      "scene": "pexels:13929579",
+      "scene2": "pexels:36108472"
     },
     {
       "narration": "Uno: ponle un PIN de 6 dígitos. Un patrón fácil o tu fecha de cumpleaños se adivinan.",
-      "scene": "person unlocking smartphone with pin",
+      "scene": "finger typing pin code on phone lock screen",
       "scene2": "close up phone lock screen"
     },
     {
       "narration": "Dos: activa la función para encontrarlo. En Android se llama Localizador: está en Ajustes, en Seguridad.",
-      "scene": "person using smartphone map app",
-      "scene2": "hand scrolling phone settings"
+      "scene": "pexels:4546864",
+      "scene2": "man using phone settings menu"
     },
     {
       "narration": "En iPhone se llama Encontrar: entra a Configuración, toca tu nombre y activa Buscar mi iPhone.",
-      "scene": "woman holding iphone",
+      "scene": "pexels:6278948",
       "scene2": "person tapping phone screen"
     },
     {
       "narration": "Tres: en Android, busca la palabra robo en Ajustes y activa la protección antirrobo.",
-      "scene": "man using phone on bus",
+      "scene": "pexels:32896764",
       "scene2": "close up hands typing on phone"
     },
     {
       "narration": "Si alguien te lo arrebata de la mano, la pantalla se bloquea sola.",
-      "scene": "thief snatching phone on street",
+      "scene": "pexels:13433118",
       "scene2": "woman walking with phone in city"
     },
     {
       "narration": "En iPhone, activa Protección del dispositivo en caso de robo, en Face ID y código.",
-      "scene": "person using face unlock on phone",
+      "scene": "man unlocking iphone with face",
       "scene2": "woman looking at phone screen"
     },
     {
       "narration": "Cuatro: anota en un papel el IMEI de tu celular. Marca asterisco, gato, cero, seis, gato, y te aparece.",
-      "scene": "hand writing in notebook",
-      "scene2": "person dialing on phone keypad"
+      "scene": "pexels:6143546",
+      "scene2": "smartphone dial pad close up"
     },
     {
       "narration": "Lo vas a necesitar para bloquearlo si te lo roban. Mañana, parte 2: libera espacio sin pagar más.",
-      "scene": "woman typing on smartphone"
+      "scene": "pexels:6700669"
     }
   ],
   "cards": [

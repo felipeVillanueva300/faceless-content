@@ -5,47 +5,46 @@
   "beats": [
     {
       "narration": "Parte 2 de 5 de Diciembre en tu trabajo.",
-      "scene": "worried woman looking at phone",
-      "scene2": "man checking bank app on phone"
+      "scene": "upset woman reading message on phone",
+      "scene2": "man worried looking at bank statement"
     },
     {
       "narration": "La ley dice que el aguinaldo se paga antes del 20 de diciembre, y que son por lo menos 15 días de salario.",
-      "scene": "calendar on desk close up",
+      "scene": "december calendar page",
       "scene2": "office workers at desks"
     },
     {
       "narration": "Si no has cumplido el año, te toca la parte proporcional. Y ojo: este año, el 20 cae en domingo.",
-      "scene": "woman looking at calendar",
-      "scene2": "person using calculator at kitchen table"
+      "scene": "woman writing in planner at desk",
+      "scene2": "hands typing numbers on calculator"
     },
     {
       "narration": "Si no te pagan, junta tus pruebas: recibos de nómina, tu contrato o tus depósitos.",
-      "scene": "hands organizing paper documents",
+      "scene": "pexels:6100897",
       "scene2": "man reading paper document at desk"
     },
     {
       "narration": "Luego pide asesoría gratis a la Profedet, o a la procuraduría de la defensa del trabajo de tu estado.",
-      "scene": "woman talking on phone at desk",
+      "scene": "pexels:8170592",
       "scene2": "people waiting in government office"
     },
     {
       "narration": "Antes de cualquier demanda, te citan a conciliación con tu patrón para llegar a un acuerdo.",
-      "scene": "two people talking at table in office",
+      "scene": "pexels:8555724",
       "scene2": "handshake in office"
     },
     {
       "narration": "Tienes un año para reclamarlo. Y no pagarlo le puede costar a tu patrón una multa de 5 mil 800 hasta más de 580 mil pesos.",
-      "scene": "judge gavel on wooden desk",
+      "scene": "courthouse columns",
       "scene2": "man signing document"
     },
     {
       "narration": "Si trabajas para el gobierno, tus reglas son otras: revisa la ley que te aplica.",
-      "scene": "government building exterior",
-      "scene2": "people working in office"
+      "scene": "office building entrance"
     },
     {
       "narration": "¿Ya te pagaron? Cuéntanos. Mañana, parte 3: si tienes un trabajo de temporada.",
-      "scene": "woman typing on smartphone"
+      "scene": "pexels:7976534"
     }
   ],
   "cards": [

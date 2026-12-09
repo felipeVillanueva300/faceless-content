@@ -5,47 +5,47 @@
   "beats": [
     {
       "narration": "Parte 5 de 5 de Tu celular a salvo.",
-      "scene": "worried woman on city street",
-      "scene2": "crowded street market at night"
+      "scene": "pexels:19320970",
+      "scene2": "crowded pedestrian street at night"
     },
     {
       "narration": "Uno: desde otro celular o una computadora, márcalo como perdido: en Android con el Localizador de Google, y en iPhone con Encontrar.",
-      "scene": "person using laptop at home",
-      "scene2": "person using smartphone map app"
+      "scene": "pexels:7010297",
+      "scene2": "pexels:13441336"
     },
     {
       "narration": "Dos: llama a tu banco para bloquear tus tarjetas y el acceso a tu app.",
-      "scene": "man talking on phone at desk",
+      "scene": "pexels:8347250",
       "scene2": "woman calling on phone"
     },
     {
       "narration": "Tres: llama a tu compañía, suspende la línea y pide que bloqueen el IMEI del equipo.",
-      "scene": "woman talking on phone at desk",
+      "scene": "pixabay:3174",
       "scene2": "hand writing in notebook"
     },
     {
       "narration": "Con tu línea registrada a tu CURP no tienes que darla de baja: pides una SIM nueva y conservas tu número.",
-      "scene": "sim card close up",
+      "scene": "sim card tray phone",
       "scene2": "person inserting sim card in phone"
     },
     {
       "narration": "Cuatro: cambia la contraseña de tu correo y de tus redes, porque se pueden recuperar por mensaje.",
-      "scene": "person typing password on laptop",
+      "scene": "pexels:8480685",
       "scene2": "close up hands typing on keyboard"
     },
     {
       "narration": "Cinco: avisa a tu familia, para que nadie les pida dinero haciéndose pasar por ti.",
-      "scene": "family group chat on phone",
+      "scene": "pexels:3198273",
       "scene2": "senior man looking at phone"
     },
     {
       "narration": "Y levanta tu denuncia ante el Ministerio Público: te la pueden pedir tu banco o tu aseguradora.",
-      "scene": "people waiting in government office",
+      "scene": "pexels:6998324",
       "scene2": "hands holding printed document"
     },
     {
       "narration": "Guárdalo por si un día lo necesitas. ¿Te ha pasado? Cuéntanos.",
-      "scene": "woman typing on smartphone"
+      "scene": "pexels:29288894"
     }
   ],
   "cards": [
