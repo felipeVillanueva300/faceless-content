@@ -5,18 +5,17 @@
   "beats": [
     {
       "narration": "Parte 5 de 5 de Tu auto sin sustos.",
-      "scene": "flashing emergency lights at night",
+      "scene": "blue and red lights at night",
       "scene2": "pexels:32698818"
     },
     {
       "narration": "En la Ciudad de México, el agente se tiene que identificar con su nombre y su número de placa, y decirte qué artículo violaste.",
       "scene": "pexels:7714291",
-      "scene2": "police officer writing ticket"
+      "scene2": "pexels:7714368"
     },
     {
       "narration": "Te puede pedir licencia, tarjeta de circulación y póliza de seguro, y te las tiene que regresar.",
-      "scene": "pexels:7362635",
-      "scene2": "driver license card close up"
+      "scene": "pexels:7362635"
     },
     {
       "narration": "La excepción: si tu auto trae placas de otro estado, ahí sí te pueden retener la licencia, la tarjeta o la placa de adelante.",
@@ -35,8 +34,8 @@
     },
     {
       "narration": "¿Dudas del agente? Verifícalo con Locatel. En el Estado de México, desde noviembre de 2025, solo las agentes mujeres pueden poner multas.",
-      "scene": "call center operator headset",
-      "scene2": "female police officer standing"
+      "scene": "pexels:7707054",
+      "scene2": "pexels:7713988"
     },
     {
       "narration": "En carretera federal revisa la Guardia Nacional, y tu boleta debe traer el nombre, grado y firma de quien te multa.",
@@ -45,8 +44,7 @@
     },
     {
       "narration": "Cada estado tiene su reglamento. ¿De qué estado quieres que revisemos las reglas? Escríbelo en comentarios.",
-      "scene": "pexels:5252438",
-      "scene2": "pexels:6000606"
+      "scene": "woman scrolling phone in car"
     }
   ],
   "cards": [
