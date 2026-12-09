@@ -1,7 +1,7 @@
 {
   "_como_usar": "Guion FIJO (9 dic 2026), seguimiento del hit del jitomate (comentario: 'y dicen que la inflación está en 4%'). Fuentes: INEGI 1a quincena nov 2026: inflación general 3.96% anual, subyacente 3.68%, no subyacente 4.90%; jitomate +98.12% anual (mayor alza desde 1996, GCMA/Uniradio). El INPC mide el cambio promedio de precios de una canasta ponderada por el gasto de los hogares (INEGI). Concepto: inflación a la baja = precios suben más lento, no que bajen. rehacer_id: guiones/inflacion-4-vs-jitomate.json",
-  "hook": "El jitomate subió casi 100% en un año. Entonces, ¿por qué dicen que la inflación es de 4%?",
-  "hook_card": "JITOMATE 98% / INFLACIÓN 4%",
+  "hook": "En un año, el jitomate subió casi 100%. Entonces, ¿por qué dicen que la inflación es de 4%?",
+  "hook_card": "JITOMATE +98% VS INFLACIÓN 4%",
   "beats": [
     {
       "narration": "No es mentira, pero tampoco mide solo lo que tú compras.",
@@ -10,32 +10,31 @@
     },
     {
       "narration": "La inflación es un promedio: el INEGI revisa los precios de cientos de productos y servicios, de la tortilla a la renta y la gasolina.",
-      "scene": "woman shopping groceries in supermarket aisle",
-      "scene2": "car refueling at gas station"
+      "scene": "pexels:9015588",
+      "scene2": "pexels:25397939"
     },
     {
       "narration": "A cada uno le da un peso según cuánto gastan en él los hogares. El jitomate pesa poco en ese total, así que aunque se duplique, el promedio se mueve poco.",
-      "scene": "shopping cart full of groceries",
-      "scene2": "woman writing grocery list in kitchen"
+      "scene": "pexels:37101039",
+      "scene2": "pexels:6767922"
     },
     {
       "narration": "Por eso, en la primera quincena de noviembre, la inflación general fue de 3.96%, aunque el jitomate subió 98% en el año.",
-      "scene": "vegetables at outdoor market stall",
-      "scene2": "man looking at receipt surprised"
+      "scene": "pexels:39376990",
+      "scene2": "pexels:5981446"
     },
     {
       "narration": "Si en tu casa casi todo se va en comida, y la comida sube más rápido, como ahora, tu inflación personal es más alta que el promedio.",
-      "scene": "family eating dinner at home",
-      "scene2": "woman counting coins at kitchen table"
+      "scene": "pexels:7939014",
+      "scene2": "pexels:7710748"
     },
     {
       "narration": "Y ojo: que la inflación baje no significa que los precios bajen. Significa que suben más despacio.",
-      "scene": "woman thinking while holding groceries",
-      "scene2": "elderly man shopping vegetables"
+      "scene": "pexels:8801849"
     },
     {
       "narration": "¿Qué es lo que más te ha subido a ti este mes? Cuéntanos en comentarios.",
-      "scene": "woman typing message on phone smiling"
+      "scene": "pexels:7550763"
     }
   ],
   "cards": [
