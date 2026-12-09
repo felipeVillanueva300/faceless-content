@@ -1,0 +1,80 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (Proteja su Dinero ene 2026, p. 44): 'busca opciones de reestructura con tu institución financiera'. Quita: permite 'disminuir el monto de tu deuda' y 'tiene consecuencias negativas para tu historial crediticio' (CONDUSEF vía UnoTV); pagar con descuento 'no elimina el registro del Buró de Crédito' (ADN40, dic 2024). Carta convenio: que diga que es quita, monto, plazo y cómo te entregarán la carta finiquito; confirmar directo con el banco y no pagarle a un despacho sin aval del banco (El Imparcial jul 2026 / ago 2025 citando a CONDUSEF). LRSIC art. 23: la información se conserva hasta 72 meses (6 años); créditos menores a 1,000 UDIS se borran antes (Banxico Circular 27/2008). No usar claves de Buró (no confirmadas). Parte 3 de 5. NO RENDERIZAR antes del ~28 dic (los borradores se borran a los 30 días); la serie arranca el 4 ene 2027. rehacer_id: guiones/deudas-3-negociar.json",
+  "hook": "Si ya no puedes con los pagos, no desaparezcas: negocia. Pero entiende qué firmas.",
+  "hook_card": "NEGOCIA CON EL BANCO",
+  "beats": [
+    {
+      "narration": "Parte 3 de 5 de Sal de deudas.",
+      "scene": "man calling bank on phone at desk",
+      "scene2": "woman at bank counter"
+    },
+    {
+      "narration": "Hay dos caminos. Uno, la reestructura: cambian el plazo, la tasa o el pago para que te alcance.",
+      "scene": "bank advisor talking with client",
+      "scene2": "person signing loan documents"
+    },
+    {
+      "narration": "Sigues debiendo todo, pero en pagos que sí puedes.",
+      "scene": "woman relieved reading letter"
+    },
+    {
+      "narration": "Dos, la quita: pagas menos de lo que debes y das por cerrada la deuda.",
+      "scene": "handshake over desk at bank",
+      "scene2": "man reading letter at home"
+    },
+    {
+      "narration": "Suena mejor, pero la CONDUSEF advierte que afecta tu historial: pagar con descuento no borra el registro del Buró.",
+      "scene": "worried woman reading document",
+      "scene2": "credit report on laptop screen"
+    },
+    {
+      "narration": "Esa marca puede quedarse hasta 6 años, según el monto de la deuda.",
+      "scene": "calendar pages turning",
+      "scene2": "man thinking at window"
+    },
+    {
+      "narration": "En cualquier caso, todo por escrito: si es reestructura o quita, cuánto pagas y en qué plazo.",
+      "scene": "hands holding printed document",
+      "scene2": "woman signing contract at desk"
+    },
+    {
+      "narration": "Y que diga que te entregarán tu carta finiquito.",
+      "scene": "folder with organized documents"
+    },
+    {
+      "narration": "Y confírmalo directo con tu banco. No le deposites a un despacho que no esté autorizado por el banco.",
+      "scene": "bank building exterior",
+      "scene2": "woman calling on phone worried"
+    },
+    {
+      "narration": "¿Alguna vez negociaste una deuda? Mañana, parte 4: consolidar deudas, cuándo sí y cuándo no.",
+      "scene": "young man reading phone at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "REESTRUCTURA",
+      "small": "pagos que sí puedes",
+      "beat": 2
+    },
+    {
+      "big": "TODO POR ESCRITO",
+      "small": "monto, plazo y carta finiquito",
+      "beat": 7
+    }
+  ],
+  "graphics": [],
+  "title": "Sal de deudas (3/5): Reestructura o quita, cómo negociar con el banco",
+  "caption": "Negociar con el banco: reestructura o quita 👇\n\n🔁 Reestructura: cambian plazo, tasa o pago para que te alcance. Sigues debiendo todo, en pagos que sí puedes.\n✂️ Quita: pagas menos de lo que debes y cierras la deuda. CONDUSEF advierte que afecta tu historial: pagar con descuento no borra el registro del Buró.\n⏳ La información puede quedarse hasta 6 años, según el monto.\n📝 Todo por escrito: si es reestructura o quita, cuánto pagas, en qué plazo y que te entregarán la carta finiquito.\n🏦 Confírmalo directo con tu banco. No le deposites a un despacho que no esté autorizado por el banco.\n\n¿Alguna vez negociaste una deuda? 👇\n\n📚 Parte 3 de 5 de «Sal de deudas». Sígueme para la parte 4.\n\n#finanzaspersonales #dineromexico #deudas #credito #SalDeDeudas",
+  "concepto": "negociar deudas: reestructura o quita",
+  "topic": "deudas-reestructura-vs-quita-buro",
+  "broll_keywords": "bank negotiation debt",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Sal de deudas",
+    "total": "5",
+    "parte": "3"
+  },
+  "musica": "bg5.mp3"
+}

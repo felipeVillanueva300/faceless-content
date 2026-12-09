@@ -1,6 +1,6 @@
 {
   "_como_usar": "Video DIARIO (no es de serie) para el 17 o 18 dic 2026. Verificado el 9 dic 2026. SSPC, unidad de policía cibernética (alerta del 20 dic 2025, vía Ovaciones y Enfoque Monterrey): fraudes con 'boletos de viaje ... supuestos descuentos exclusivos'; desconfiar de quien solo acepta 'depósitos o transferencias', de perfiles recientes, y verificar el sitio oficial; reportar al banco y denunciar con la policía cibernética del estado. Canapat (Aguascalientes, 18 abr 2026): venta por redes con pago a cuenta de particular o en tienda de conveniencia, la víctima se entera en la central; comprar solo en sitio oficial, taquilla o puntos autorizados. Ómnibus de México (vía Luz Noticias, 9 jul 2026): 'ninguna línea comercial seria comercializa boletos' por redes; páginas clonadas con promociones de hasta 50%; piden depósito a cuenta personal y bloquean. Sin nombrar marcas. rehacer_id: guiones/boletos-autobus-falsos.json",
-  "hook": "Boletos de autobús a mitad de precio en Facebook, para ir a ver a tu familia: así es el fraude.",
+  "hook": "Boletos de autobús a mitad de precio en Facebook: así es el fraude.",
   "hook_card": "BOLETOS DE AUTOBÚS A MITAD DE PRECIO",
   "beats": [
     {
@@ -29,9 +29,13 @@
       "scene2": "bus driver at steering wheel"
     },
     {
-      "narration": "Compra solo en la taquilla, en la página oficial o en la app oficial. Escribe tú la dirección; no le des clic a un anuncio.",
+      "narration": "Compra solo en la taquilla, en la página oficial o en la app oficial.",
       "scene": "ticket office at bus terminal",
-      "scene2": "man typing website address on laptop"
+      "scene2": "woman buying ticket at counter"
+    },
+    {
+      "narration": "Escribe tú la dirección de la página; no le des clic a un anuncio.",
+      "scene": "man typing website address on laptop"
     },
     {
       "narration": "Y desconfía si solo aceptan transferencia a una persona, o si el perfil es nuevo.",

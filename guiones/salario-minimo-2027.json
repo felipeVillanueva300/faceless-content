@@ -1,6 +1,6 @@
 {
   "_como_usar": "Video DIARIO (no es de serie). Verificado el 9 dic 2026. Anuncio del 7 dic 2026 en la conferencia de la Presidenta; Conasami: 'Salario mínimo aumenta 10.5% en 2027 y alcanza 10,588 pesos mensuales' (acuerdo unánime); Presidencia: 'en 2027 será de 348.12 pesos el general y 462.91 en frontera'. 2026: $315.04 y $440.87. Frontera +5%. Mensual: diario x 365/12. 7.4 millones de trabajadores según la STPS (Expansión, El Contribuyente). Vigente desde el 1 ene 2027; al 9 dic aún no estaba en el DOF (debe publicarse a más tardar el último día hábil de diciembre). LISR art. 96: no se retiene ISR a quien en el mes solo percibe un salario mínimo general. Si ganas más del mínimo, el aumento no es automático (ver video del 15 nov). rehacer_id: guiones/salario-minimo-2027.json",
-  "hook": "Es oficial: desde el 1 de enero, el salario mínimo sube a 348 pesos con 12 centavos al día.",
+  "hook": "Es oficial: en 2027 el salario mínimo sube a 348 pesos con 12 centavos al día.",
   "hook_card": "SALARIO MÍNIMO 2027: $348.12",
   "beats": [
     {
@@ -50,14 +50,14 @@
   ],
   "cards": [
     {
-      "big": "$348.12",
-      "small": "al día desde el 1 de enero de 2027",
-      "beat": 1
+      "big": "10 MIL 588",
+      "small": "pesos al mes en 2027",
+      "beat": 2
     },
     {
-      "big": "10 MIL 588",
-      "small": "pesos al mes",
-      "beat": 2
+      "big": "FRONTERA NORTE",
+      "small": "462.91 pesos al día",
+      "beat": 3
     }
   ],
   "graphics": [],

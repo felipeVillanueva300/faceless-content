@@ -1,0 +1,80 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (Proteja su Dinero ene 2026, p. 23): 'pregunta si puedes reestructurar, consolidar o transferir tu deuda a un producto con menor costo'; CONDUSEF (vía UnoTV, 10 jul 2026): 'No utilizar una tarjeta de crédito para pagar otra'. CAT: incluye todos los costos y gastos del crédito (LTOSF art. 3 fr. VI). Ejemplo aritmético ilustrativo (no son tasas reales): 2,000 x 24 = 48,000; 1,500 x 48 = 72,000. Parte 4 de 5. NO RENDERIZAR antes del ~28 dic (los borradores se borran a los 30 días); la serie arranca el 4 ene 2027. rehacer_id: guiones/deudas-4-consolidar.json",
+  "hook": "Juntar todas tus deudas en un solo préstamo puede ayudarte o hundirte más. Depende de esto.",
+  "hook_card": "CONSOLIDAR DEUDAS: ¿SÍ O NO?",
+  "beats": [
+    {
+      "narration": "Parte 4 de 5 de Sal de deudas.",
+      "scene": "woman stacking papers on desk",
+      "scene2": "man looking at laptop worried"
+    },
+    {
+      "narration": "Consolidar es pedir un préstamo para pagar varias deudas, y quedarte con un solo pago.",
+      "scene": "bank advisor talking with client",
+      "scene2": "person signing loan documents"
+    },
+    {
+      "narration": "La CONDUSEF lo plantea solo si el nuevo crédito te cuesta menos.",
+      "scene": "woman reading on laptop at kitchen"
+    },
+    {
+      "narration": "Compara el CAT del préstamo nuevo contra el de tus deudas. Si no es más bajo, no te conviene.",
+      "scene": "person comparing documents at desk",
+      "scene2": "close up of financial document"
+    },
+    {
+      "narration": "Y no te fijes solo en la mensualidad: multiplica el pago por el número de meses.",
+      "scene": "person using calculator with documents",
+      "scene2": "hands writing numbers in notebook"
+    },
+    {
+      "narration": "Ejemplo: 2 mil al mes por 24 meses son 48 mil. Mil 500 al mes por 48 meses son 72 mil.",
+      "scene": "man surprised looking at calculator",
+      "scene2": "woman reviewing payment plan"
+    },
+    {
+      "narration": "La mensualidad baja, pero pagas mucho más.",
+      "scene": "worried man sitting on sofa"
+    },
+    {
+      "narration": "Y nunca uses una tarjeta de crédito para pagar otra: así solo mueves la deuda.",
+      "scene": "credit cards on table close up",
+      "scene2": "woman holding two cards"
+    },
+    {
+      "narration": "El riesgo más grande: si vuelves a usar las tarjetas que liquidaste, terminas con el préstamo y con las tarjetas otra vez llenas.",
+      "scene": "woman shopping online with card",
+      "scene2": "man paying at store counter"
+    },
+    {
+      "narration": "¿Te han ofrecido consolidar? Mañana, la última parte: la carta finiquito.",
+      "scene": "couple talking at kitchen table"
+    }
+  ],
+  "cards": [
+    {
+      "big": "COMPARA EL CAT",
+      "small": "no solo la mensualidad",
+      "beat": 4
+    },
+    {
+      "big": "72 MIL",
+      "small": "por pagar menos al mes, más tiempo",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Sal de deudas (4/5): Consolidar deudas, cuándo te ayuda y cuándo te hunde",
+  "caption": "Consolidar deudas: ¿te conviene? 👇\n\n🔗 Consolidar = un préstamo para pagar varias deudas y quedarte con un solo pago. CONDUSEF lo plantea si el nuevo crédito te cuesta menos.\n📊 Compara el CAT del préstamo nuevo contra el de tus deudas.\n🧮 No veas solo la mensualidad: multiplica pago × meses. Ejemplo: $2,000 × 24 = $48,000; $1,500 × 48 = $72,000.\n🚫 Nunca uses una tarjeta de crédito para pagar otra.\n⚠️ Si vuelves a usar las tarjetas que liquidaste, terminas con el préstamo y las tarjetas llenas.\n\n¿Te han ofrecido consolidar? 👇\n\n📚 Parte 4 de 5 de «Sal de deudas». Sígueme para la parte 5.\n\n#finanzaspersonales #dineromexico #deudas #credito #SalDeDeudas",
+  "concepto": "consolidar deudas: cuándo conviene",
+  "topic": "deudas-consolidar-comparar-cat-costo-total",
+  "broll_keywords": "debt consolidation loan",
+  "categoria": "serie",
+  "formato": "Comparativa",
+  "serie": {
+    "nombre": "Sal de deudas",
+    "total": "5",
+    "parte": "4"
+  },
+  "musica": "bg7.mp3"
+}

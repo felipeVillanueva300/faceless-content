@@ -1,0 +1,75 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (Proteja su Dinero, ene 2026, p. 22): 'Haz una lista de todas tus deudas y anota cuánto debes, cuánto pagas al mes y qué tasa de interés tiene'; CONDUSEF (vía UnoTV, 10 jul 2026): anotar 'a quién se le debe' y 'cuál se puede liquidar en menos tiempo'. CAT: 'incorpora la totalidad de los costos y gastos inherentes a los créditos' (LTOSF art. 3 fr. VI), sin IVA (Banxico). Ejemplo propio: 20,000 a 60% anual -> 20,000 x 0.60 / 12 = 1,000 de intereses al mes (en tarjetas se cobra IVA sobre intereses). Parte 1 de 5. NO RENDERIZAR antes del ~28 dic (los borradores se borran a los 30 días); la serie arranca el 4 ene 2027. rehacer_id: guiones/deudas-1-lista.json",
+  "hook": "Para salir de deudas, el primer paso no es pagar: es saber exactamente cuánto debes.",
+  "hook_card": "SAL DE DEUDAS: HAZ TU LISTA",
+  "beats": [
+    {
+      "narration": "Parte 1 de 5 de Sal de deudas.",
+      "scene": "woman sitting at table with papers",
+      "scene2": "man looking at credit card statement"
+    },
+    {
+      "narration": "La CONDUSEF lo recomienda: haz una lista de todas tus deudas. Todas: tarjetas, préstamos, tiendas y lo que le debes a alguien.",
+      "scene": "hands writing list in notebook",
+      "scene2": "credit cards on table close up"
+    },
+    {
+      "narration": "De cada una anota cuánto debes, cuánto pagas al mes, la fecha de pago y la tasa o el CAT.",
+      "scene": "woman writing in notebook at kitchen table",
+      "scene2": "person checking banking app"
+    },
+    {
+      "narration": "El CAT es el costo total del crédito: junta la tasa, las comisiones y los demás cargos. Viene en tu estado de cuenta.",
+      "scene": "man reading bank statement at desk",
+      "scene2": "close up of financial document"
+    },
+    {
+      "narration": "Con la lista ves cuánto se te va en intereses.",
+      "scene": "person using calculator with documents"
+    },
+    {
+      "narration": "Por ejemplo: si debes 20 mil con una tasa de 60% al año, son unos mil pesos al mes, solo de intereses.",
+      "scene": "worried couple reviewing papers",
+      "scene2": "man surprised looking at calculator"
+    },
+    {
+      "narration": "Y en las tarjetas, a esos intereses todavía se les suma el IVA.",
+      "scene": "woman paying with credit card"
+    },
+    {
+      "narration": "Ponla donde la veas, y actualízala cada quincena: ver que el total baja te ayuda a seguir.",
+      "scene": "sticky notes on refrigerator",
+      "scene2": "woman smiling at notebook"
+    },
+    {
+      "narration": "¿Cuántas deudas tienes? No necesitas decir cuánto. Mañana, parte 2: cuál pagar primero.",
+      "scene": "man looking at notebook on sofa"
+    }
+  ],
+  "cards": [
+    {
+      "big": "TODAS TUS DEUDAS",
+      "small": "en una sola lista",
+      "beat": 2
+    },
+    {
+      "big": "EL CAT",
+      "small": "el costo total del crédito",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Sal de deudas (1/5): El primer paso, la lista de todas tus deudas",
+  "caption": "Para salir de deudas, primero haz tu lista 👇\n\n📝 CONDUSEF recomienda anotar TODAS tus deudas: tarjetas, préstamos, tiendas y lo que le debes a alguien.\n📌 De cada una: cuánto debes, cuánto pagas al mes, fecha de pago y tasa o CAT.\n💡 El CAT es el costo total del crédito (tasa + comisiones + otros cargos). Viene en tu estado de cuenta.\n🧮 Ejemplo: deber $20,000 a una tasa de 60% anual son unos $1,000 al mes solo de intereses (en tarjetas, más IVA).\n🔁 Ponla a la vista y actualízala cada quincena.\n\n¿Cuántas deudas tienes? 👇\n\n📚 Parte 1 de 5 de «Sal de deudas». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #deudas #credito #SalDeDeudas",
+  "concepto": "hacer la lista de todas tus deudas",
+  "topic": "deudas-lista-de-deudas-cat-intereses",
+  "broll_keywords": "debt list notebook",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Sal de deudas",
+    "total": "5",
+    "parte": "1"
+  },
+  "musica": "bg7.mp3"
+}

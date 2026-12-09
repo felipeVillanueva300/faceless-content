@@ -1,0 +1,76 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF (Consejos para tu bolsillo, Carta finiquito): 'La Carta Finiquito es la garantía de que tu cuenta está en ceros... es de suma importancia reclamar la Carta finiquito.' LRSIC art. 20: el acreedor envía la información del pago 'dentro de los cinco días hábiles posteriores al pago' y la sociedad de información crediticia actualiza en 'hasta tres días hábiles'. LRSIC art. 41: reporte gratis 'cada vez que transcurran doce meses'. No se afirma plazo legal para que el banco entregue la constancia (no confirmado). Parte 5 de 5. NO RENDERIZAR antes del ~28 dic (los borradores se borran a los 30 días); la serie arranca el 4 ene 2027. rehacer_id: guiones/deudas-5-carta-finiquito.json",
+  "hook": "Terminaste de pagar una deuda. Antes de celebrar, pide este papel.",
+  "hook_card": "PIDE TU CARTA FINIQUITO",
+  "beats": [
+    {
+      "narration": "Parte 5 de 5 de Sal de deudas.",
+      "scene": "woman celebrating at laptop",
+      "scene2": "man relaxing on sofa"
+    },
+    {
+      "narration": "Es la carta finiquito, o constancia de no adeudo. La CONDUSEF dice que es la garantía de que tu cuenta está en ceros.",
+      "scene": "hands holding printed document",
+      "scene2": "bank advisor handing paper"
+    },
+    {
+      "narration": "Sin ella, te pueden seguir cobrando intereses, comisiones o hasta mandarte a cobranza por algo que ya pagaste.",
+      "scene": "worried woman answering phone",
+      "scene2": "man reading letter at home"
+    },
+    {
+      "narration": "Pídela por escrito en tu banco o tienda, y guárdala junto con tus comprobantes de pago.",
+      "scene": "woman at bank counter",
+      "scene2": "folder with organized documents"
+    },
+    {
+      "narration": "Luego revisa tu historial. Por ley, el banco avisa tu pago en 5 días hábiles.",
+      "scene": "credit report on laptop screen",
+      "scene2": "person typing on laptop at night"
+    },
+    {
+      "narration": "Y el buró lo actualiza en hasta 3 días hábiles más.",
+      "scene": "calendar on desk close up"
+    },
+    {
+      "narration": "Tienes derecho a un reporte gratis cada 12 meses. Si tu deuda no aparece como pagada, reclámalo.",
+      "scene": "woman using laptop at home",
+      "scene2": "man calling on phone at desk"
+    },
+    {
+      "narration": "Y repite: lista, pagos, negociación si hace falta, y carta finiquito, una por una.",
+      "scene": "person crossing items off list",
+      "scene2": "woman smiling with coffee"
+    },
+    {
+      "narration": "Con esto terminamos Sal de deudas. ¿Qué deuda vas a liquidar primero este año?",
+      "scene": "happy family at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "CARTA FINIQUITO",
+      "small": "tu cuenta en ceros",
+      "beat": 2
+    },
+    {
+      "big": "REPORTE GRATIS",
+      "small": "cada 12 meses",
+      "beat": 7
+    }
+  ],
+  "graphics": [],
+  "title": "Sal de deudas (5/5): Terminaste de pagar, pide tu carta finiquito",
+  "caption": "Terminaste de pagar una deuda: pide tu carta finiquito 👇\n\n📄 La carta finiquito (o constancia de no adeudo) es, según CONDUSEF, la garantía de que tu cuenta está en ceros.\n⚠️ Sin ella te pueden seguir cobrando intereses, comisiones o mandarte a cobranza.\n✍️ Pídela por escrito y guárdala con tus comprobantes de pago.\n🔎 Revisa tu historial: el acreedor avisa tu pago en 5 días hábiles y el buró actualiza en hasta 3 días hábiles más.\n🆓 Tienes un reporte de crédito gratis cada 12 meses. Si no aparece como pagada, reclámalo.\n\n¿Qué deuda vas a liquidar primero? 👇\n\n📚 Parte 5 de 5 de «Sal de deudas». ¿Te faltó alguna? Están en el perfil.\n\n#finanzaspersonales #dineromexico #deudas #credito #SalDeDeudas",
+  "concepto": "carta finiquito al terminar de pagar una deuda",
+  "topic": "deudas-carta-finiquito-constancia-no-adeudo-buro",
+  "broll_keywords": "paid off debt document",
+  "categoria": "serie",
+  "formato": "Paso a paso",
+  "serie": {
+    "nombre": "Sal de deudas",
+    "total": "5",
+    "parte": "5"
+  },
+  "musica": "bg8.mp3"
+}

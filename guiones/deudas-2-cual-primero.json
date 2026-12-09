@@ -1,0 +1,77 @@
+{
+  "_como_usar": "Verificado el 9 dic 2026. CONDUSEF lo llama 'acelerador de pagos' (vía UnoTV, 10 jul 2026): pagar el mínimo en todas las deudas y poner el dinero extra en una; el orden puede ser de la más chica a la más grande o 'priorizar aquellas que generan intereses más elevados'. Proteja su Dinero (ene 2026, p. 22): 'Identifica la más costosa... Cuando la liquides, usa ese dinero para acelerar el pago de la siguiente.' Nombres comunes: avalancha (la más cara) y bola de nieve (la más chica). Ejemplo con montos ilustrativos, sin cifras de ahorro inventadas. Parte 2 de 5. NO RENDERIZAR antes del ~28 dic (los borradores se borran a los 30 días); la serie arranca el 4 ene 2027. rehacer_id: guiones/deudas-2-cual-primero.json",
+  "hook": "Tienes tres deudas y te sobra poquito al mes. ¿A cuál le metes primero?",
+  "hook_card": "¿QUÉ DEUDA PAGO PRIMERO?",
+  "beats": [
+    {
+      "narration": "Parte 2 de 5 de Sal de deudas.",
+      "scene": "woman thinking at desk with laptop",
+      "scene2": "man holding three credit cards"
+    },
+    {
+      "narration": "Regla uno: a todas les pagas por lo menos lo mínimo, para no caer en atrasos.",
+      "scene": "calendar with payment dates",
+      "scene2": "person paying online with laptop"
+    },
+    {
+      "narration": "Y todo lo extra que puedas, va a una sola. ¿A cuál? Hay dos formas.",
+      "scene": "hands putting coins in jar",
+      "scene2": "woman counting coins at table"
+    },
+    {
+      "narration": "Ejemplo: debes 3 mil en una tienda, 15 mil en una tarjeta y 25 mil en un préstamo personal.",
+      "scene": "shopping bags at home",
+      "scene2": "credit card close up"
+    },
+    {
+      "narration": "Avalancha: le metes primero a la que tenga la tasa más alta. Es la que te hace pagar menos intereses en total.",
+      "scene": "snow avalanche on mountain",
+      "scene2": "man using calculator at desk"
+    },
+    {
+      "narration": "Bola de nieve: le metes primero a la más chica, la de 3 mil. La terminas rápido, y eso te motiva a seguir.",
+      "scene": "rolling snowball in snow",
+      "scene2": "woman celebrating with fist"
+    },
+    {
+      "narration": "Cuando terminas una, lo que le pagabas se lo sumas a la siguiente. La CONDUSEF le dice acelerador de pagos.",
+      "scene": "progress chart on laptop screen",
+      "scene2": "man smiling at phone"
+    },
+    {
+      "narration": "Si te cuesta ser constante, empieza por la más chica. Si quieres pagar menos intereses, por la más cara.",
+      "scene": "person writing goals in notebook",
+      "scene2": "couple talking at kitchen table"
+    },
+    {
+      "narration": "¿Tú cuál usarías? Mañana, parte 3: cómo negociar con el banco.",
+      "scene": "woman relaxing on sofa with tea"
+    }
+  ],
+  "cards": [
+    {
+      "big": "AVALANCHA",
+      "small": "primero la de tasa más alta",
+      "beat": 5
+    },
+    {
+      "big": "BOLA DE NIEVE",
+      "small": "primero la más chica",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "Sal de deudas (2/5): ¿Qué deuda pagar primero? Avalancha o bola de nieve",
+  "caption": "¿Qué deuda pagas primero? 👇\n\n1️⃣ A todas, por lo menos el mínimo, para no atrasarte.\n2️⃣ Todo lo extra, a una sola.\n🏔️ Avalancha: primero la de tasa más alta. Pagas menos intereses en total.\n⛄ Bola de nieve: primero la más chica. La terminas rápido y te motiva.\n🔁 Cuando liquidas una, lo que le pagabas se lo sumas a la siguiente (CONDUSEF le llama «acelerador de pagos»).\n✅ ¿Te cuesta ser constante? Empieza por la más chica. ¿Quieres pagar menos intereses? Por la más cara.\n\n¿Cuál usarías? 👇\n\n📚 Parte 2 de 5 de «Sal de deudas». Sígueme para la parte 3.\n\n#finanzaspersonales #dineromexico #deudas #credito #SalDeDeudas",
+  "concepto": "qué deuda pagar primero: avalancha o bola de nieve",
+  "topic": "deudas-avalancha-vs-bola-de-nieve-acelerador-de-pagos",
+  "broll_keywords": "debt payoff strategy",
+  "categoria": "serie",
+  "formato": "Comparativa",
+  "serie": {
+    "nombre": "Sal de deudas",
+    "total": "5",
+    "parte": "2"
+  },
+  "musica": "bg8.mp3"
+}
