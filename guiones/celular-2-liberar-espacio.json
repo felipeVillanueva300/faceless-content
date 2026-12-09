@@ -20,12 +20,12 @@
     },
     {
       "narration": "Y apaga la descarga automática, para que no se guarden solas las fotos y videos de los grupos.",
-      "scene": "group chat on phone screen",
+      "scene": "pexels:6265853",
       "scene2": "man using phone on couch"
     },
     {
       "narration": "En Android, abre la app Files de Google y toca Limpiar. En un Xiaomi también está el Limpiador, en la app Seguridad.",
-      "scene": "man tapping smartphone screen at desk",
+      "scene": "pexels:7560581",
       "scene2": "pexels:6799749"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "narration": "Y en el iPhone, entra a Configuración, General, Almacenamiento: te dice qué apps pesan más y te da recomendaciones.",
-      "scene": "woman holding smartphone at home",
+      "scene": "pexels:6335701",
       "scene2": "pexels:15689211"
     },
     {

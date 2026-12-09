@@ -10,13 +10,13 @@
     },
     {
       "narration": "Uno: ponle un PIN de 6 dígitos. Un patrón fácil o tu fecha de cumpleaños se adivinan.",
-      "scene": "finger typing pin code on phone lock screen",
+      "scene": "pexels:4685169",
       "scene2": "close up phone lock screen"
     },
     {
       "narration": "Dos: activa la función para encontrarlo. En Android se llama Localizador: está en Ajustes, en Seguridad.",
       "scene": "pexels:4546864",
-      "scene2": "man using phone settings menu"
+      "scene2": "pexels:13441334"
     },
     {
       "narration": "Y en el iPhone se llama Encontrar: entra a Configuración, toca tu nombre y activa Buscar mi iPhone.",
@@ -35,13 +35,13 @@
     },
     {
       "narration": "Y en el iPhone, activa Protección del dispositivo en caso de robo, en Face ID y código.",
-      "scene": "man unlocking iphone with face",
+      "scene": "pexels:4058888",
       "scene2": "woman looking at phone screen"
     },
     {
       "narration": "Cuatro: anota en un papel el IMEI de tu celular. Marca asterisco, gato, cero, seis, gato, y te aparece.",
       "scene": "pexels:6143546",
-      "scene2": "smartphone dial pad close up"
+      "scene2": "pexels:7976535"
     },
     {
       "narration": "Lo vas a necesitar para bloquearlo si te lo roban. Mañana, parte 2: cómo liberar espacio sin pagar más.",
