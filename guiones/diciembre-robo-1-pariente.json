@@ -1,22 +1,26 @@
 {
   "_como_usar": "Guion FIJO (9 dic 2026) que rehace el episodio 1 de 'Que no te roben en diciembre' (daily-20261129-011249): la voz 2 (Dalia, mujer) decía 'soy tu primo'. Ahora la que llama es 'tu prima'. Fuentes: El Universal / Vanguardia (fraude del pariente en temporada navideña, 'adivina quién soy', familiares que llegan de EE. UU.); ANAM vía IDC (ningún funcionario contacta por teléfono, correo o WhatsApp para pedir pagos); 089 denuncia anónima. Las frases «entre comillas» las dice la voz 2; las comillas normales las dice el narrador. rehacer_id: guiones/diciembre-robo-1-pariente.json",
-  "hook": "«¿Adivina quién soy? ¡Soy tu prima! Vengo de Estados Unidos con regalos, pero me detuvieron en la aduana.» Si te llaman así este diciembre, cuelga.",
+  "hook": "«¿Adivina quién soy? ¡Soy tu prima! Vengo de Estados Unidos con regalos, pero me detuvieron en la aduana.» Si te llaman así, cuelga.",
   "hook_card": "¿ADIVINA QUIÉN SOY?",
   "beats": [
     {
-      "narration": "Parte 1 de 3. Así funciona.",
+      "narration": "Parte 1 de 3.",
       "scene": "pexels:6414097",
       "scene2": "pexels:6931573"
     },
     {
-      "narration": "Empieza con un \"adivina quién soy\", y tú solito le das el nombre. Con eso, ya es tu sobrino, tu prima o tu compadre que viene de visita, y te cuenta una emergencia: que lo detuvieron y necesita dinero ya, sin decirle a nadie.",
-      "scene": "pixabay:3593",
-      "scene2": "pexels:6670766"
+      "narration": "Así funciona: empieza con un \"adivina quién soy\", y tú solito le das el nombre.",
+      "scene": "pixabay:3593"
+    },
+    {
+      "narration": "Con eso, ya es tu sobrino, tu prima o tu compadre que viene de visita, y te cuenta una emergencia: que lo detuvieron y necesita dinero ya, sin decirle a nadie.",
+      "scene": "pexels:6670766",
+      "scene2": "worried man talking on phone at home"
     },
     {
       "narration": "Ojo: la aduana no llama a tu familia para pedir depósitos. Sus funcionarios no te piden pagos por teléfono ni por WhatsApp.",
-      "scene": "airport arrival hall travelers",
-      "scene2": "suitcases on airport conveyor belt"
+      "scene": "pexels:34758153",
+      "scene2": "pexels:9141837"
     },
     {
       "narration": "La regla: no adivines nombres, y cuelga. Llama tú a tu familiar a su número de siempre, o pregúntale a alguien más de la familia.",
@@ -25,8 +29,8 @@
     },
     {
       "narration": "Y un truco que sí funciona: pónganse de acuerdo en familia en una palabra clave. Si quien llama no la sabe, no es quien dice.",
-      "scene": "family talking at dinner table",
-      "scene2": "grandmother talking on phone"
+      "scene": "pexels:6953898",
+      "scene2": "pexels:7017919"
     },
     {
       "narration": "Si te dicen que tienen a alguien de tu familia, cuelga, ubícalo por otro medio y denúncialo al cero, ocho, nueve, que es anónimo, o al 911 si hay una emergencia.",
@@ -43,12 +47,12 @@
     {
       "big": "NO ADIVINES NOMBRES",
       "small": "cuelga y llama tú a tu familiar",
-      "beat": 4
+      "beat": 5
     },
     {
       "big": "PALABRA CLAVE",
       "small": "acordada en familia",
-      "beat": 5
+      "beat": 6
     }
   ],
   "graphics": [],
