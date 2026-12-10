@@ -1,0 +1,66 @@
+{
+  "_como_usar": "Guion FIJO (10 dic 2026). Fuentes: anuncio del 7 dic 2026 (Conasami/STPS): salario mínimo general 315.04→348.12 diarios (+10.5%), 10,588.65 mensuales; frontera norte 440.87→462.91 (+5%); vigente desde el 1 ene 2027; 7.4 millones de beneficiarios; el aumento aplica a quienes ganan el mínimo (es el piso). Reforma LFT (DOF 1 may 2026): jornada máxima 48→46 h en 2027 (44 en 2028, 42 en 2029, 40 en 2030), sin reducir salarios ni prestaciones; tope de 9 horas extra semanales en 2027; registro electrónico de jornada obligatorio desde 1 ene 2027; horas extra se pagan al doble (art. 67 LFT). rehacer_id: guiones/enero-2027-minimo-y-46-horas.json",
+  "hook": "El 1 de enero cambian dos cosas en tu trabajo: lo que te pagan, y cuántas horas trabajas.",
+  "hook_card": "LO QUE CAMBIA EL 1 DE ENERO",
+  "beats": [
+    {
+      "narration": "Primero, el salario mínimo.",
+      "scene": "factory workers on assembly line",
+      "scene2": "construction workers at building site"
+    },
+    {
+      "narration": "Sube 10.5%: pasa de 315 a 348 pesos diarios, unos 10 mil 588 al mes. En la frontera norte, a 462 pesos.",
+      "scene": "woman cashier working at store",
+      "scene2": "warehouse worker moving boxes"
+    },
+    {
+      "narration": "Te lo deben pagar desde el 1 de enero: en tu primera semana o quincena de enero ya debe venir.",
+      "scene": "calendar on wall close up",
+      "scene2": "man smiling looking at phone"
+    },
+    {
+      "narration": "Ojo: si ya ganas más del mínimo, tu patrón no está obligado a subirte. El aumento es al piso, no a todos.",
+      "scene": "office workers in meeting",
+      "scene2": "thoughtful man at desk"
+    },
+    {
+      "narration": "Segundo: la jornada máxima baja de 48 a 46 horas a la semana. Y no te pueden bajar el sueldo por eso.",
+      "scene": "clock on wall in office",
+      "scene2": "workers leaving factory"
+    },
+    {
+      "narration": "Si trabajas más, son horas extra y se pagan al doble. Además, tu trabajo tendrá que registrar tus horas de entrada y salida.",
+      "scene": "employee clocking in at work",
+      "scene2": "woman working late at office"
+    },
+    {
+      "narration": "Y es solo el primer paso: en 2030 serán 40 horas.",
+      "scene": "happy coworkers walking together"
+    },
+    {
+      "narration": "¿Cuántas horas trabajas tú a la semana? Cuéntanos en comentarios.",
+      "scene": "woman typing message on phone smiling"
+    }
+  ],
+  "cards": [
+    {
+      "big": "348 PESOS",
+      "small": "diarios desde el 1 de enero",
+      "beat": 2
+    },
+    {
+      "big": "46 HORAS",
+      "small": "máximo a la semana",
+      "beat": 5
+    }
+  ],
+  "graphics": [],
+  "title": "Lo que cambia en tu trabajo el 1 de enero de 2027",
+  "concepto": "salario mínimo 2027 y jornada de 46 horas",
+  "topic": "enero-2027-salario-minimo-y-46-horas",
+  "broll_keywords": "workers factory office",
+  "categoria": "tramites",
+  "formato": "Lo que te toca",
+  "musica": "bg5.mp3",
+  "caption": "El 1 de enero cambian 2 cosas en tu trabajo 👷‍♀️⏰\n\n💰 Salario mínimo 2027: sube 10.5%, de $315.04 a $348.12 diarios (unos $10,588 al mes). Frontera norte: $462.91.\n📅 Va desde el 1 de enero: en tu primera semana o quincena de enero ya debe venir.\n⚠️ Si ya ganas más del mínimo, tu patrón no está obligado a subirte: el aumento es al piso.\n⏱️ La jornada máxima baja de 48 a 46 horas a la semana, sin bajarte el sueldo ni prestaciones.\n➕ Lo que pase de ahí son horas extra (se pagan al doble), y las empresas deberán registrar tu entrada y salida.\n📉 Es el primer paso: en 2030 serán 40 horas.\n\nDatos: Conasami, STPS y la reforma a la Ley Federal del Trabajo.\n\n¿Cuántas horas trabajas tú a la semana? 👇\n\n#salariominimo #jornadalaboral #40horas #derechoslaborales #dineromexico"
+}
