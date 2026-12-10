@@ -185,7 +185,7 @@
           "formato": "howto",
           "guion": "guiones/cierre-1-facturas-deducibles.json",
           "titulo": "Pide tus facturas de gastos médicos antes del 31",
-          "id_listo": ""
+          "id_listo": "daily-20261209-234608"
         },
         {
           "concepto": "evitar la clonación de tarjetas en restaurantes y gasolineras",
@@ -194,7 +194,7 @@
           "formato": "howto",
           "guion": "guiones/cierre-2-clonacion.json",
           "titulo": "Que no te clonen la tarjeta en restaurantes y gasolineras",
-          "id_listo": ""
+          "id_listo": "daily-20261209-234650"
         },
         {
           "concepto": "declaración anual obligatoria si cambiaste de trabajo",
@@ -203,7 +203,7 @@
           "formato": "dato",
           "guion": "guiones/cierre-3-declaracion-cambio-de-trabajo.json",
           "titulo": "Si cambiaste de trabajo en 2026, en abril te toca declarar",
-          "id_listo": ""
+          "id_listo": "daily-20261209-235527"
         },
         {
           "concepto": "fondo de emergencia: cuánto y dónde guardarlo",
@@ -212,7 +212,7 @@
           "formato": "howto",
           "guion": "guiones/cierre-4-fondo-emergencia.json",
           "titulo": "Tu fondo de emergencia, el propósito que sí importa en 2027",
-          "id_listo": ""
+          "id_listo": "daily-20261210-000027"
         }
       ]
     },
@@ -232,7 +232,7 @@
           "formato": "dato",
           "guion": "guiones/arranca-1-reto-quincenas.json",
           "titulo": "El reto de las 24 quincenas para juntar 15 mil",
-          "id_listo": ""
+          "id_listo": "daily-20261210-000031"
         },
         {
           "concepto": "vacaciones no tomadas: plazo y derechos",
@@ -241,7 +241,7 @@
           "formato": "error",
           "guion": "guiones/arranca-2-vacaciones-pendientes.json",
           "titulo": "Vacaciones que no tomaste en 2026, ¿se pierden?",
-          "id_listo": ""
+          "id_listo": "daily-20261210-000608"
         },
         {
           "concepto": "préstamos gota a gota: cómo operan y cómo protegerte",
@@ -259,7 +259,7 @@
           "formato": "howto",
           "guion": "guiones/arranca-4-primer-recibo.json",
           "titulo": "3 cosas que debes revisar en tu primer recibo de 2027",
-          "id_listo": ""
+          "id_listo": "daily-20261210-000030"
         }
       ]
     },
