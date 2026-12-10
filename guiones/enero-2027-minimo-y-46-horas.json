@@ -5,41 +5,45 @@
   "beats": [
     {
       "narration": "Primero, el salario mínimo.",
-      "scene": "factory workers on assembly line",
-      "scene2": "construction workers at building site"
+      "scene": "pexels:34948758",
+      "scene2": "pexels:34521512"
     },
     {
-      "narration": "Sube 10.5%: pasa de 315 a 348 pesos diarios, unos 10 mil 588 al mes. En la frontera norte, a 462 pesos.",
-      "scene": "woman cashier working at store",
-      "scene2": "warehouse worker moving boxes"
+      "narration": "Sube 10.5%: pasa de 315 a 348 pesos diarios, unos 10 mil 588 al mes.",
+      "scene": "pexels:6540258",
+      "scene2": "pexels:37794235"
+    },
+    {
+      "narration": "En la frontera norte, a 462 pesos.",
+      "scene": "busy city street with cars at sunset"
     },
     {
       "narration": "Te lo deben pagar desde el 1 de enero: en tu primera semana o quincena de enero ya debe venir.",
-      "scene": "calendar on wall close up",
-      "scene2": "man smiling looking at phone"
+      "scene": "young man smiling looking at smartphone",
+      "scene2": "happy woman using phone on sofa"
     },
     {
       "narration": "Ojo: si ya ganas más del mínimo, tu patrón no está obligado a subirte. El aumento es al piso, no a todos.",
-      "scene": "office workers in meeting",
-      "scene2": "thoughtful man at desk"
+      "scene": "pexels:7687957",
+      "scene2": "pexels:32244983"
     },
     {
       "narration": "Segundo: la jornada máxima baja de 48 a 46 horas a la semana. Y no te pueden bajar el sueldo por eso.",
-      "scene": "clock on wall in office",
-      "scene2": "workers leaving factory"
+      "scene": "pexels:11446095",
+      "scene2": "pexels:41111554"
     },
     {
       "narration": "Si trabajas más, son horas extra y se pagan al doble. Además, tu trabajo tendrá que registrar tus horas de entrada y salida.",
-      "scene": "employee clocking in at work",
-      "scene2": "woman working late at office"
+      "scene": "pexels:8632485",
+      "scene2": "pexels:8468761"
     },
     {
       "narration": "Y es solo el primer paso: en 2030 serán 40 horas.",
-      "scene": "happy coworkers walking together"
+      "scene": "pexels:13931568"
     },
     {
-      "narration": "¿Cuántas horas trabajas tú a la semana? Cuéntanos en comentarios.",
-      "scene": "woman typing message on phone smiling"
+      "narration": "Y tú, ¿cuántas horas trabajas a la semana? Cuéntanos en comentarios.",
+      "scene": "pexels:7310262"
     }
   ],
   "cards": [
@@ -51,7 +55,7 @@
     {
       "big": "46 HORAS",
       "small": "máximo a la semana",
-      "beat": 5
+      "beat": 6
     }
   ],
   "graphics": [],
