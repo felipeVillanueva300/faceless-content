@@ -1,30 +1,40 @@
 {
-  "_como_usar": "Verificado el 28 nov 2026. Consejo Ciudadano CDMX: fraude 'pariente que viene de visita' (empieza con '¿adivina quién soy?', sondeo para sacar nombres y datos; el supuesto familiar viene del extranjero y pide dinero porque le retuvieron regalos o lo detuvieron); se dispara en diciembre (3 a 4 veces más que en otras temporadas). Extorsión/secuestro virtual (SSPC, autoridades estatales): frases 'tenemos a tu familiar', 'no le digas a nadie'; colgar, verificar con el familiar por otro medio, no dar datos, no depositar, denunciar al 089 (anónimo) o 911 si hay emergencia. Parte 1 de 3. rehacer_id: guiones/diciembre-robo-1-pariente.json",
-  "hook": "«¿Adivina quién soy? Soy tu primo, vengo de Estados Unidos con regalos, pero me detuvieron en la aduana.» En diciembre esta llamada se dispara. Así no caes.",
+  "_como_usar": "Guion FIJO (9 dic 2026) que rehace el episodio 1 de 'Que no te roben en diciembre' (daily-20261129-011249): la voz 2 (Dalia, mujer) decía 'soy tu primo'. Ahora la que llama es 'tu prima'. Fuentes: El Universal / Vanguardia (fraude del pariente en temporada navideña, 'adivina quién soy', familiares que llegan de EE. UU.); ANAM vía IDC (ningún funcionario contacta por teléfono, correo o WhatsApp para pedir pagos); 089 denuncia anónima. Las frases «entre comillas» las dice la voz 2; las comillas normales las dice el narrador. rehacer_id: guiones/diciembre-robo-1-pariente.json",
+  "hook": "«¿Adivina quién soy? ¡Soy tu prima! Vengo de Estados Unidos con regalos, pero me detuvieron en la aduana.» Si te llaman así este diciembre, cuelga.",
   "hook_card": "¿ADIVINA QUIÉN SOY?",
   "beats": [
     {
-      "narration": "Parte 1 de 3 de Que no te roben en diciembre. Empieza con un \"adivina quién soy\", y tú solito le das un nombre. Con eso, el estafador ya es tu sobrino, tu primo o tu compadre que viene de visita.",
+      "narration": "Parte 1 de 3. Así funciona.",
       "scene": "pexels:6414097",
       "scene2": "pexels:6931573"
     },
     {
-      "narration": "Luego llega la emergencia: que lo detuvieron, que le retuvieron los regalos, que necesita dinero para salir. Y te pide que deposites ya, sin decirle a nadie.",
+      "narration": "Empieza con un \"adivina quién soy\", y tú solito le das el nombre. Con eso, ya es tu sobrino, tu prima o tu compadre que viene de visita, y te cuenta una emergencia: que lo detuvieron y necesita dinero ya, sin decirle a nadie.",
       "scene": "pixabay:3593",
       "scene2": "pexels:6670766"
     },
     {
-      "narration": "La regla: no adivines nombres, y cuelga. Llama tú a tu familiar a su número de siempre, o pregúntale a alguien más de la familia. Nunca deposites por una llamada así.",
+      "narration": "Ojo: la aduana no llama a tu familia para pedir depósitos. Sus funcionarios no te piden pagos por teléfono ni por WhatsApp.",
+      "scene": "airport arrival hall travelers",
+      "scene2": "suitcases on airport conveyor belt"
+    },
+    {
+      "narration": "La regla: no adivines nombres, y cuelga. Llama tú a tu familiar a su número de siempre, o pregúntale a alguien más de la familia.",
       "scene": "pexels:8717405",
       "scene2": "pexels:8122968"
     },
     {
-      "narration": "Lo mismo si te dicen que tienen a alguien de tu familia: muchas veces es solo una llamada para asustarte. Cuelga, ubica a tu familiar por otro medio y no des ningún dato.",
+      "narration": "Y un truco que sí funciona: pónganse de acuerdo en familia en una palabra clave. Si quien llama no la sabe, no es quien dice.",
+      "scene": "family talking at dinner table",
+      "scene2": "grandmother talking on phone"
+    },
+    {
+      "narration": "Si te dicen que tienen a alguien de tu familia, cuelga, ubícalo por otro medio y denúncialo al cero, ocho, nueve, que es anónimo, o al 911 si hay una emergencia.",
       "scene": "pexels:4437373",
       "scene2": "pexels:8946986"
     },
     {
-      "narration": "Denúncialo al cero, ocho, nueve, que es anónimo, o al 911 si hay una emergencia. Mañana, la parte 2: el premio que te piden pagar para poder recibirlo.",
+      "narration": "Compártelo con tus papás o tus abuelos. Mañana, la parte 2: el premio que te piden pagar para poder recibirlo.",
       "scene": "pexels:17388765",
       "scene2": "pexels:8051377"
     }
@@ -33,17 +43,16 @@
     {
       "big": "NO ADIVINES NOMBRES",
       "small": "cuelga y llama tú a tu familiar",
-      "beat": 3
+      "beat": 4
     },
     {
-      "big": "089",
-      "small": "denuncia anónima de extorsión",
+      "big": "PALABRA CLAVE",
+      "small": "acordada en familia",
       "beat": 5
     }
   ],
   "graphics": [],
   "title": "Que no te roben en diciembre (1/3): La llamada del «pariente que viene de visita»",
-  "caption": "El fraude del pariente que viene de visita (y cómo no caer)\n\n📞 «¿Adivina quién soy?» y tú le das el nombre. Luego: «me detuvieron, me retuvieron los regalos, deposítame ya y no le digas a nadie».\n✅ No adivines nombres. Cuelga y llama tú a tu familiar a su número de siempre.\n✅ Si te dicen que tienen a un familiar: cuelga, ubícalo por otro medio y no des datos. Nunca deposites por una llamada.\n🆘 Denuncia al 089 (anónimo) o al 911 si hay emergencia.\n\n¿Te ha llegado una llamada así? 👇\n\n📚 Parte 1 de 3 de «Que no te roben en diciembre». Sígueme para la parte 2.\n\n#finanzaspersonales #dineromexico #extorsion #fraude #QueNoTeRobenEnDiciembre",
   "concepto": "fraude del pariente y extorsión telefónica",
   "topic": "diciembre-fraude-pariente-visita-extorsion-089",
   "broll_keywords": "phone call worried",
@@ -56,5 +65,6 @@
   },
   "dialogo": true,
   "tema_fraude": true,
-  "musica": "bg7.mp3"
+  "musica": "bg7.mp3",
+  "caption": "«¿Adivina quién soy? ¡Soy tu prima! Me detuvieron en la aduana…» Si te llaman así, cuelga 📞\n\n🎭 El truco: tú le das el nombre, y ya es tu sobrino, tu prima o tu compadre que viene de visita. Luego la emergencia: «necesito dinero ya y no le digas a nadie».\n🛃 La aduana (ANAM) no llama a tu familia para pedir depósitos: sus funcionarios no piden pagos por teléfono ni por WhatsApp.\n✅ No adivines nombres. Cuelga y llama tú a tu familiar a su número de siempre.\n🔑 Pónganse de acuerdo en familia en una PALABRA CLAVE. Si quien llama no la sabe, no es quien dice.\n🆘 Si te dicen que tienen a un familiar: cuelga, ubícalo por otro medio y denuncia al 089 (anónimo) o al 911 si hay emergencia.\n\nCompártelo con tus papás o tus abuelos 🙏 ¿Te ha llegado una llamada así? 👇\n\n📚 Parte 1 de 3 de «Que no te roben en diciembre». Sígueme para la parte 2.\n\n🔗 Aduana (oficial): https://www.anam.gob.mx\n\n#finanzaspersonales #dineromexico #extorsion #fraude #QueNoTeRobenEnDiciembre"
 }
