@@ -1,0 +1,62 @@
+{
+  "_como_usar": "Guion FIJO (11 dic 2026). Fuentes: FIX 11 dic 2025 = 18.2085 y cierre ~18.03 (UnoTV/N+); 8 dic 2026 dólar en su mejor nivel en 19 meses (El CEO); 9 dic 2026 la Fed sube 25 pb (12-0) y proyecta dos alzas en 2027, el dólar rebota a 19.85 y el peso 'se encamina a 20' (Expansión); Banxico recortó a 6.25% el 5 nov (sorpresa); la brecha de tasas bajó de 225 a 200 pb, menos ventaja para invertir en pesos (Expansión); ventanilla 9 dic: BBVA compra 18.90 / venta 20.04, Banamex 19.16 / 20.26 (Excélsior), con el interbancario ~19.8 (El CEO: 19.74-19.87). 100 USD: ~1,803 pesos hace un año vs ~1,980 hoy. rehacer_id: guiones/dolar-casi-20-diciembre.json",
+  "hook": "Hace un año, un dólar costaba 18 pesos. Esta semana llegó a casi 20.",
+  "hook_card": "DE 18 A CASI 20 PESOS",
+  "beats": [
+    {
+      "narration": "¿Por qué, y a ti en qué te pega?",
+      "scene": "stock market chart on screen",
+      "scene2": "financial trader looking at monitors"
+    },
+    {
+      "narration": "El 9 de diciembre, Estados Unidos subió su tasa de interés. Y en noviembre, Banxico había bajado la suya.",
+      "scene": "federal reserve building washington",
+      "scene2": "business people walking in financial district"
+    },
+    {
+      "narration": "Entonces, la ventaja de invertir en pesos se hizo más chica, y muchos inversionistas se pasan al dólar. Por eso sube.",
+      "scene": "man analyzing graphs on laptop",
+      "scene2": "city skyline at dusk"
+    },
+    {
+      "narration": "¿En qué te pega? Celulares, computadoras y muchos productos importados pueden subir de precio. Y viajar o comprar en línea en dólares sale más caro.",
+      "scene": "smartphones on display in store",
+      "scene2": "travelers with luggage at airport"
+    },
+    {
+      "narration": "La buena noticia: si tu familia te manda dólares, rinden más. 100 dólares, que hace un año eran unos mil 800 pesos, hoy son casi 2 mil.",
+      "scene": "family video call on phone smiling",
+      "scene2": "grandmother hugging grandson at home"
+    },
+    {
+      "narration": "Pero ojo al cambiarlos: el banco te los compra más barato. Ese día, algunos bancos pagaban casi un peso menos que el precio del mercado. Compara antes de cambiar.",
+      "scene": "woman at bank counter",
+      "scene2": "person using calculator at desk"
+    },
+    {
+      "narration": "¿Crees que pase de 20 antes de que termine el año? Cuéntanos en comentarios.",
+      "scene": "woman typing message on phone smiling"
+    }
+  ],
+  "cards": [
+    {
+      "big": "100 DÓLARES",
+      "small": "hoy son casi 2 mil pesos",
+      "beat": 5
+    },
+    {
+      "big": "UN PESO MENOS",
+      "small": "te pagan algunos bancos",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "El dólar pasó de 18 a casi 20 pesos: ¿a ti en qué te pega?",
+  "concepto": "por qué subió el dólar en diciembre 2026 y cómo afecta al bolsillo",
+  "topic": "dolar-casi-20-diciembre-2026",
+  "broll_keywords": "finance exchange market",
+  "categoria": "noticias",
+  "formato": "El dato que sorprende",
+  "musica": "bg7.mp3",
+  "caption": "El dólar pasó de 18 a casi 20 pesos: ¿a ti en qué te pega? 💵📈\n\n📅 Hace un año (11 dic 2025) el dólar costaba unos $18. Esta semana llegó a casi $20.\n🇺🇸 Por qué: el 9 de diciembre la Reserva Federal de EE. UU. subió su tasa, y en noviembre Banxico había bajado la suya. Invertir en pesos dejó de tener tanta ventaja.\n📱 Productos importados (celulares, computadoras) pueden subir, y viajar o comprar en dólares sale más caro.\n💸 Si recibes dólares de tu familia, rinden más: 100 dólares eran unos $1,800; hoy son casi $2,000.\n🏦 Ojo al cambiarlos: algunos bancos te los compran casi $1 abajo del precio del mercado. Compara antes.\n\nDatos: Banxico, Reserva Federal, reportes de mercado.\n\n¿Crees que pase de 20 antes de que termine el año? 👇\n\n#dolar #tipodecambio #pesomexicano #remesas #dineromexico"
+}
