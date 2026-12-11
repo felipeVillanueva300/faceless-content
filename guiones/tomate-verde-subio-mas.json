@@ -1,0 +1,66 @@
+{
+  "_como_usar": "Guion FIJO (11 dic 2026), seguimiento del hit del jitomate. Fuentes INEGI (vía Expansión 9 dic): noviembre vs octubre: tomate verde +58.66%, jitomate +41.39%, chile serrano +24.60%, cebolla -23.01%; octubre: tomate verde +35.58% (Publimetro 9 nov). 1.3558 x 1.5866 = 2.15 (más del doble en dos meses). ANPEC (Crónica 2 dic): tomate verde 47.56 $/kg, jitomate 49.11 $/kg. INEGI: el jitomate pesa más en la inflación aunque el tomate verde subió más (Publimetro 24 nov: 0.199 vs 0.065 puntos). Sin causa del alza del tomate verde (ninguna fuente la da). rehacer_id: guiones/tomate-verde-subio-mas.json",
+  "hook": "Todos hablan del jitomate, pero en noviembre el que más subió fue otro: el tomate verde.",
+  "hook_card": "EL QUE MÁS SUBIÓ NO FUE EL JITOMATE",
+  "beats": [
+    {
+      "narration": "Casi 59% en un mes.",
+      "scene": "green tomatillos at market stall",
+      "scene2": "pile of green tomatoes close up"
+    },
+    {
+      "narration": "Y venía de subir 35% en octubre. En solo dos meses, su precio más que se duplicó.",
+      "scene": "woman buying vegetables at mexican market",
+      "scene2": "vendor weighing vegetables on scale"
+    },
+    {
+      "narration": "El jitomate subió 41%, y el chile serrano casi 25%. O sea: la salsa roja y la verde, las dos más caras.",
+      "scene": "pexels:6286096",
+      "scene2": "green chili peppers close up"
+    },
+    {
+      "narration": "Hoy el kilo de tomate verde anda en unos 47 pesos en promedio, casi igual que el jitomate.",
+      "scene": "salsa verde in molcajete",
+      "scene2": "pexels:39765951"
+    },
+    {
+      "narration": "¿Y por qué se habla más del jitomate? Porque se compra mucho más, y por eso pesa más en la inflación, aunque el verde haya subido más.",
+      "scene": "shopping cart with vegetables in supermarket",
+      "scene2": "woman thinking while shopping groceries"
+    },
+    {
+      "narration": "La buena noticia: la cebolla bajó 23% en noviembre.",
+      "scene": "onions at market stall"
+    },
+    {
+      "narration": "Para que te rinda: compara en el tianguis o el mercado, y haz salsa para varios días, en lugar de cada día.",
+      "scene": "woman cooking salsa in kitchen",
+      "scene2": "jar of homemade salsa on table"
+    },
+    {
+      "narration": "Y tú, ¿roja o verde? ¿A cómo te está costando el kilo? Cuéntanos en comentarios.",
+      "scene": "family eating tacos at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "59% EN UN MES",
+      "small": "subió el tomate verde",
+      "beat": 1
+    },
+    {
+      "big": "LA CEBOLLA BAJÓ",
+      "small": "23% en noviembre",
+      "beat": 6
+    }
+  ],
+  "graphics": [],
+  "title": "No fue el jitomate: el que más subió fue el tomate verde",
+  "concepto": "el tomate verde subió más que el jitomate y la salsa está más cara",
+  "topic": "tomate-verde-subio-mas-que-jitomate",
+  "broll_keywords": "tomatillo salsa market",
+  "categoria": "noticias",
+  "formato": "El dato que sorprende",
+  "musica": "bg8.mp3",
+  "caption": "Todos hablan del jitomate… pero el que más subió fue el tomate verde 🟢🍅\n\n📈 Noviembre (INEGI): tomate verde +58.66% en un mes; jitomate +41.39%; chile serrano +24.60%.\n📈 En octubre el tomate verde ya había subido 35%: en dos meses, su precio más que se duplicó.\n🛒 Hoy el kilo de tomate verde anda en unos $47 en promedio, casi igual que el jitomate (ANPEC).\n⚖️ ¿Por qué se habla más del jitomate? Se compra mucho más, así que pesa más en la inflación.\n🧅 La buena noticia: la cebolla bajó 23% en noviembre.\n💡 Para que te rinda: compara en tianguis o mercado y haz salsa para varios días.\n\nDatos: INEGI y ANPEC.\n\nY tú, ¿roja o verde? ¿A cómo te cuesta el kilo? 👇\n\n#tomateverde #jitomate #salsa #preciosmexico #dineromexico"
+}
