@@ -5,37 +5,37 @@
   "beats": [
     {
       "narration": "¿Por qué, y a ti en qué te pega?",
-      "scene": "stock market chart on screen",
-      "scene2": "financial trader looking at monitors"
+      "scene": "pixabay:148596",
+      "scene2": "pexels:36824993"
     },
     {
       "narration": "El 9 de diciembre, Estados Unidos subió su tasa de interés. Y en noviembre, Banxico había bajado la suya.",
-      "scene": "federal reserve building washington",
-      "scene2": "business people walking in financial district"
+      "scene": "man reading newspaper at cafe",
+      "scene2": "classical building columns exterior"
     },
     {
       "narration": "Entonces, la ventaja de invertir en pesos se hizo más chica, y muchos inversionistas se pasan al dólar. Por eso sube.",
-      "scene": "man analyzing graphs on laptop",
-      "scene2": "city skyline at dusk"
+      "scene": "person checking stock app on smartphone",
+      "scene2": "skyscrapers from below"
     },
     {
       "narration": "¿En qué te pega? Celulares, computadoras y muchos productos importados pueden subir de precio. Y viajar o comprar en línea en dólares sale más caro.",
-      "scene": "smartphones on display in store",
-      "scene2": "travelers with luggage at airport"
+      "scene": "pexels:7223989",
+      "scene2": "pexels:7423646"
     },
     {
       "narration": "La buena noticia: si tu familia te manda dólares, rinden más. 100 dólares, que hace un año eran unos mil 800 pesos, hoy son casi 2 mil.",
-      "scene": "family video call on phone smiling",
-      "scene2": "grandmother hugging grandson at home"
+      "scene": "pexels:6201014",
+      "scene2": "pexels:7086517"
     },
     {
-      "narration": "Pero ojo al cambiarlos: el banco te los compra más barato. Ese día, algunos bancos pagaban casi un peso menos que el precio del mercado. Compara antes de cambiar.",
-      "scene": "woman at bank counter",
-      "scene2": "person using calculator at desk"
+      "narration": "Pero ojo al cambiarlos: el banco te los compra más barato. Esta semana, algunos bancos pagaban casi un peso menos que el precio del mercado. Compara antes de cambiar.",
+      "scene": "pexels:13737126",
+      "scene2": "pexels:8513120"
     },
     {
       "narration": "¿Crees que pase de 20 antes de que termine el año? Cuéntanos en comentarios.",
-      "scene": "woman typing message on phone smiling"
+      "scene": "pexels:4076741"
     }
   ],
   "cards": [
