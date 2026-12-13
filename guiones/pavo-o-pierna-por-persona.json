@@ -5,41 +5,41 @@
   "beats": [
     {
       "narration": "Primero, los precios.",
-      "scene": "roast turkey on dinner table",
-      "scene2": "christmas dinner table decorated"
+      "scene": "pexels:27807342",
+      "scene2": "pexels:6173546"
     },
     {
       "narration": "Esta semana, en un mercado de la Ciudad de México, el pavo andaba entre 90 y 150 pesos el kilo, y la pierna de cerdo sin hueso en 146. En tu ciudad pueden variar.",
-      "scene": "butcher cutting meat in shop",
-      "scene2": "meat display at butcher counter"
+      "scene": "pexels:39896012",
+      "scene2": "pork meat cuts on display"
     },
     {
       "narration": "Pero el pavo entero trae mucho hueso. La regla de cocina es calcular casi medio kilo de pavo por persona.",
-      "scene": "whole raw turkey on tray",
-      "scene2": "woman seasoning turkey in kitchen"
+      "scene": "pexels:5848511",
+      "scene2": "pexels:5848515"
     },
     {
-      "narration": "Así, el pavo natural sale en unos 41 pesos por persona, y el ahumado, en unos 68.",
-      "scene": "roasted turkey being carved",
+      "narration": "Así, el pavo natural sale en unos 41 pesos por persona, y el ahumado, alrededor de 68 pesos.",
+      "scene": "golden roasted turkey on plate",
       "scene2": "family passing plates at dinner"
     },
     {
       "narration": "La pierna sin hueso rinde más: con unos 230 gramos por persona alcanza. Sale en unos 33 pesos.",
-      "scene": "roasted pork leg on cutting board",
-      "scene2": "slicing roasted pork"
+      "scene": "pexels:39077536",
+      "scene2": "pexels:27282406"
     },
     {
       "narration": "O sea: la pierna, que por kilo se ve más cara, por persona puede salir más barata.",
-      "scene": "woman thinking in supermarket meat aisle"
+      "scene": "roast pork dinner plate"
     },
     {
       "narration": "Para que no se te dispare la cena: calcula por persona, no por kilo; pide tu pavo o tu pierna con tiempo; y hagan cooperacha, que cada familia lleve un platillo.",
-      "scene": "family cooking together in kitchen",
-      "scene2": "family christmas dinner toasting"
+      "scene": "pexels:8308764",
+      "scene2": "people toasting with glasses at dinner"
     },
     {
       "narration": "Y en tu casa, ¿pavo, pierna o bacalao? Cuéntanos en comentarios.",
-      "scene": "family laughing at christmas dinner"
+      "scene": "pexels:6518084"
     }
   ],
   "cards": [
@@ -62,5 +62,5 @@
   "categoria": "noticias",
   "formato": "El dato que sorprende",
   "musica": "bg8.mp3",
-  "caption": "¿Pavo o pierna para Navidad? Hicimos la cuenta por persona 🦃🍖\n\n🛒 Esta semana, en un mercado de la CDMX: pavo de $90 a $150 el kilo (natural o ahumado) y pierna de cerdo sin hueso en $146.\n🦴 El pavo entero trae mucho hueso: calcula casi medio kilo por persona.\n🧮 Pavo natural: unos $41 por persona. Pavo ahumado: unos $68.\n🍖 Pierna sin hueso: con unos 230 g por persona alcanza → unos $33.\n💡 La pierna, que por kilo se ve más cara, por persona puede salir más barata.\n✅ Calcula por persona, pide con tiempo y hagan cooperacha: que cada familia lleve un platillo.\n\nPrecios de referencia; en tu ciudad pueden variar.\n\nY en tu casa, ¿pavo, pierna o bacalao? 👇\n\n#navidad #cenanavideña #pavo #presupuesto #dineromexico"
+  "caption": "¿Pavo o pierna para Navidad? Hicimos la cuenta por persona 🦃🍖\n\n🛒 Esta semana, en un mercado de la CDMX: pavo de $90 a $150 el kilo (natural o ahumado) y pierna de cerdo sin hueso en $146.\n🦴 El pavo entero trae mucho hueso: calcula casi medio kilo por persona.\n🧮 Pavo natural: unos $41 por persona. Pavo ahumado: alrededor de $68.\n🍖 Pierna sin hueso: con unos 230 g por persona alcanza → unos $33.\n💡 La pierna, que por kilo se ve más cara, por persona puede salir más barata.\n✅ Calcula por persona, pide con tiempo y hagan cooperacha: que cada familia lleve un platillo.\n\nPrecios de referencia; en tu ciudad pueden variar.\n\nY en tu casa, ¿pavo, pierna o bacalao? 👇\n\n#navidad #cenanavideña #pavo #presupuesto #dineromexico"
 }
