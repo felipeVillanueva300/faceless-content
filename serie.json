@@ -2,7 +2,7 @@
   "nombre": "Tu auto sin sustos",
   "tema": "lo que todo conductor en México debe saber de su seguro, un choque, los montachoques y las revisiones de tránsito",
   "total": 5,
-  "siguiente": 3,
+  "siguiente": 4,
   "_nota": "Aprobada por Felipe el 5 dic 2026 (reemplaza a 'Vacaciones sin fraude'). Enfoque nacional: ejemplos de CDMX/Edomex + carreteras federales, aclarar que cada estado tiene su reglamento, y cerrar cada parte preguntando desde qué estado nos ven. Escribir guiones verificados y pre-renderizar (id_listo) antes del 12 dic. Sin precios inventados. | 9 dic: guiones verificados escritos (guiones/auto-*.json) y pre-renderizados; id_listo = versión revisada.",
   "episodios": [
     {
