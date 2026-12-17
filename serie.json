@@ -1,54 +1,54 @@
 {
-  "nombre": "Tu auto sin sustos",
-  "tema": "lo que todo conductor en México debe saber de su seguro, un choque, los montachoques y las revisiones de tránsito",
+  "nombre": "Diciembre en tu trabajo",
+  "tema": "tus derechos laborales de fin de año: horas extra, aguinaldo, trabajo de temporada, días festivos y la jornada de 46 horas",
   "total": 5,
-  "siguiente": 5,
-  "_nota": "Aprobada por Felipe el 5 dic 2026 (reemplaza a 'Vacaciones sin fraude'). Enfoque nacional: ejemplos de CDMX/Edomex + carreteras federales, aclarar que cada estado tiene su reglamento, y cerrar cada parte preguntando desde qué estado nos ven. Escribir guiones verificados y pre-renderizar (id_listo) antes del 12 dic. Sin precios inventados. | 9 dic: guiones verificados escritos (guiones/auto-*.json) y pre-renderizados; id_listo = versión revisada.",
+  "siguiente": 1,
+  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 2 es el video 'si no te pagan el aguinaldo antes del 20' (Profedet, art. 87 LFT) y cae el 18 dic. Guiones verificados con la LFT reformada (DOF 1 may 2026).",
   "episodios": [
     {
-      "concepto": "seguro de responsabilidad civil obligatorio",
-      "subtema": "el seguro que te pueden pedir en cualquier revisión: responsabilidad civil obligatoria en CDMX, Edomex y carreteras federales (art. 63 Bis); multa en UMA y cómo cancelarla presentando la póliza; qué pasa si cruzas de un estado a otro (ej. Edomex a Puebla) por carretera federal",
+      "concepto": "cómo se pagan las horas extra con la reforma de 2026",
+      "subtema": "cómo se pagan las horas extra con la reforma de 2026",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/auto-1-seguro-obligatorio.json",
-      "titulo": "El seguro que te pueden pedir en cualquier revisión",
-      "id_listo": "daily-20261209-180046"
+      "guion": "guiones/trabajo-1-horas-extra.json",
+      "titulo": "Horas extra, cuáles se pagan al doble y cuáles al triple",
+      "id_listo": "daily-20261209-190241"
     },
     {
-      "concepto": "asistencia vial del seguro de auto",
-      "subtema": "lo que ya pagas en tu seguro: grúa, paso de corriente, cambio de llanta, gasolina; revisa en tu póliza cuántos eventos y hasta qué monto o kilómetros cubre (varía por aseguradora); en carretera federal, Ángeles Verdes; sin precios inventados",
+      "concepto": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
+      "subtema": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/auto-2-asistencia-vial.json",
-      "titulo": "La asistencia vial que ya pagas en tu seguro",
-      "id_listo": "daily-20261209-165539"
+      "guion": "guiones/trabajo-2-aguinaldo-no-pagado.json",
+      "titulo": "Si no te pagan el aguinaldo antes del 20 de diciembre",
+      "id_listo": "daily-20261209-192041"
     },
     {
-      "concepto": "qué hacer en un choque",
-      "subtema": "si te chocan o chocas: qué hacer paso a paso (seguridad, fotos, llamar a tu aseguradora, no negociar en efectivo, esperar al ajustador, qué firmar y qué no)",
+      "concepto": "derechos de los trabajadores de temporada o eventuales",
+      "subtema": "derechos de los trabajadores de temporada o eventuales",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/auto-3-si-chocas.json",
-      "titulo": "Qué hacer si chocas, paso a paso",
-      "id_listo": "daily-20261209-181851"
+      "guion": "guiones/trabajo-3-temporada.json",
+      "titulo": "Trabajo de temporada, lo que te toca aunque sea por unas semanas",
+      "id_listo": "daily-20261209-192106"
     },
     {
-      "concepto": "montachoques",
-      "subtema": "montachoques en CDMX y Edomex: cómo operan, señales, qué hacer (quedarte en el auto, 911, aseguradora, verificar al ajustador, no dar dinero) y que ya es delito",
+      "concepto": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
+      "subtema": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
       "anterior": "",
-      "formato": "error",
-      "guion": "guiones/auto-4-montachoques.json",
-      "titulo": "Montachoques, cómo operan y qué hacer",
-      "id_listo": "daily-20261209-181323"
+      "formato": "dato",
+      "guion": "guiones/trabajo-4-25-diciembre-1-enero.json",
+      "titulo": "Si trabajas el 25 de diciembre o el 1 de enero, te pagan triple",
+      "id_listo": "daily-20261209-190320"
     },
     {
-      "concepto": "revisión de tránsito",
-      "subtema": "si te detiene una patrulla: quién te puede multar (CDMX: agentes de tránsito autorizados, verificar con Locatel), qué documentos llevar, no dar dinero, pedir la boleta; cada estado tiene su reglamento",
+      "concepto": "reducción de la jornada laboral a 46 horas en 2027",
+      "subtema": "reducción de la jornada laboral a 46 horas en 2027",
       "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/auto-5-te-detiene-transito.json",
-      "titulo": "Si te detiene una patrulla, esto puedes pedir",
-      "id_listo": "daily-20261209-181943"
+      "formato": "dato",
+      "guion": "guiones/trabajo-5-jornada-46-horas.json",
+      "titulo": "Desde enero, tu semana laboral baja a 46 horas",
+      "id_listo": "daily-20261209-190311"
     }
   ]
 }
