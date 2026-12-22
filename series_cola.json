@@ -2,62 +2,6 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Tu celular a salvo",
-      "tema": "tecnología práctica para las fiestas: prevenir el robo del celular, liberar espacio, configurar el de tus papás, respaldar fotos y qué hacer si te lo roban",
-      "total": 5,
-      "siguiente": 0,
-      "no_antes_de": "2026-12-22",
-      "no_despues_de": "2026-12-24",
-      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). Serie de tecnología para balancear. Rutas de menú de fuentes oficiales (Google, Apple, Xiaomi); el caption aclara que pueden variar por modelo.",
-      "episodios": [
-        {
-          "concepto": "preparar el celular por si te lo roban",
-          "subtema": "preparar el celular por si te lo roban",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/celular-1-antes-del-robo.json",
-          "titulo": "Haz esto hoy, antes de que te roben el celular",
-          "id_listo": "daily-20261209-233800"
-        },
-        {
-          "concepto": "liberar espacio del celular sin pagar almacenamiento",
-          "subtema": "liberar espacio del celular sin pagar almacenamiento",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/celular-2-liberar-espacio.json",
-          "titulo": "Libera espacio en tu celular sin pagar más nube",
-          "id_listo": "daily-20261209-232720"
-        },
-        {
-          "concepto": "configurar el celular de papás o abuelos",
-          "subtema": "configurar el celular de papás o abuelos",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/celular-3-papas.json",
-          "titulo": "5 cosas para configurarle el celular a tus papás",
-          "id_listo": "daily-20261209-233841"
-        },
-        {
-          "concepto": "respaldar fotos, contactos y chats del celular gratis",
-          "subtema": "respaldar fotos, contactos y chats del celular gratis",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/celular-4-respaldar-fotos.json",
-          "titulo": "Respalda las fotos de Navidad gratis",
-          "id_listo": "daily-20261209-233743"
-        },
-        {
-          "concepto": "qué hacer si te roban el celular",
-          "subtema": "qué hacer si te roban el celular",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/celular-5-si-te-lo-roban.json",
-          "titulo": "Te robaron el celular, haz esto en los primeros minutos",
-          "id_listo": "daily-20261209-232750"
-        }
-      ]
-    },
-    {
       "nombre": "Cierra el año",
       "tema": "lo que conviene hacer con tu dinero antes de que acabe 2026",
       "total": 4,

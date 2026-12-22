@@ -1,54 +1,54 @@
 {
-  "nombre": "Diciembre en tu trabajo",
-  "tema": "tus derechos laborales de fin de año: horas extra, aguinaldo, trabajo de temporada, días festivos y la jornada de 46 horas",
+  "nombre": "Tu celular a salvo",
+  "tema": "tecnología práctica para las fiestas: prevenir el robo del celular, liberar espacio, configurar el de tus papás, respaldar fotos y qué hacer si te lo roban",
   "total": 5,
-  "siguiente": 5,
-  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 2 es el video 'si no te pagan el aguinaldo antes del 20' (Profedet, art. 87 LFT) y cae el 18 dic. Guiones verificados con la LFT reformada (DOF 1 may 2026).",
+  "siguiente": 1,
+  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). Serie de tecnología para balancear. Rutas de menú de fuentes oficiales (Google, Apple, Xiaomi); el caption aclara que pueden variar por modelo.",
   "episodios": [
     {
-      "concepto": "cómo se pagan las horas extra con la reforma de 2026",
-      "subtema": "cómo se pagan las horas extra con la reforma de 2026",
+      "concepto": "preparar el celular por si te lo roban",
+      "subtema": "preparar el celular por si te lo roban",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/trabajo-1-horas-extra.json",
-      "titulo": "Horas extra, cuáles se pagan al doble y cuáles al triple",
-      "id_listo": "daily-20261209-190241"
+      "guion": "guiones/celular-1-antes-del-robo.json",
+      "titulo": "Haz esto hoy, antes de que te roben el celular",
+      "id_listo": "daily-20261209-233800"
     },
     {
-      "concepto": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
-      "subtema": "qué hacer si no te pagan el aguinaldo antes del 20 de diciembre",
+      "concepto": "liberar espacio del celular sin pagar almacenamiento",
+      "subtema": "liberar espacio del celular sin pagar almacenamiento",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/trabajo-2-aguinaldo-no-pagado.json",
-      "titulo": "Si no te pagan el aguinaldo antes del 20 de diciembre",
-      "id_listo": "daily-20261209-192041"
+      "guion": "guiones/celular-2-liberar-espacio.json",
+      "titulo": "Libera espacio en tu celular sin pagar más nube",
+      "id_listo": "daily-20261209-232720"
     },
     {
-      "concepto": "derechos de los trabajadores de temporada o eventuales",
-      "subtema": "derechos de los trabajadores de temporada o eventuales",
+      "concepto": "configurar el celular de papás o abuelos",
+      "subtema": "configurar el celular de papás o abuelos",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/trabajo-3-temporada.json",
-      "titulo": "Trabajo de temporada, lo que te toca aunque sea por unas semanas",
-      "id_listo": "daily-20261209-192106"
+      "guion": "guiones/celular-3-papas.json",
+      "titulo": "5 cosas para configurarle el celular a tus papás",
+      "id_listo": "daily-20261209-233841"
     },
     {
-      "concepto": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
-      "subtema": "pago por trabajar en día de descanso obligatorio (25 de diciembre y 1 de enero)",
+      "concepto": "respaldar fotos, contactos y chats del celular gratis",
+      "subtema": "respaldar fotos, contactos y chats del celular gratis",
       "anterior": "",
-      "formato": "dato",
-      "guion": "guiones/trabajo-4-25-diciembre-1-enero.json",
-      "titulo": "Si trabajas el 25 de diciembre o el 1 de enero, te pagan triple",
-      "id_listo": "daily-20261209-190320"
+      "formato": "howto",
+      "guion": "guiones/celular-4-respaldar-fotos.json",
+      "titulo": "Respalda las fotos de Navidad gratis",
+      "id_listo": "daily-20261209-233743"
     },
     {
-      "concepto": "reducción de la jornada laboral a 46 horas en 2027",
-      "subtema": "reducción de la jornada laboral a 46 horas en 2027",
+      "concepto": "qué hacer si te roban el celular",
+      "subtema": "qué hacer si te roban el celular",
       "anterior": "",
-      "formato": "dato",
-      "guion": "guiones/trabajo-5-jornada-46-horas.json",
-      "titulo": "Desde enero, tu semana laboral baja a 46 horas",
-      "id_listo": "daily-20261209-190311"
+      "formato": "howto",
+      "guion": "guiones/celular-5-si-te-lo-roban.json",
+      "titulo": "Te robaron el celular, haz esto en los primeros minutos",
+      "id_listo": "daily-20261209-232750"
     }
   ]
 }
