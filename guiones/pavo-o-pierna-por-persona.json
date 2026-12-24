@@ -1,6 +1,6 @@
 {
-  "_como_usar": "Guion FIJO (13 dic 2026). Precios: UnoTV 11 dic 2026, mercado en CDMX: pavo 90-150 $/kg (bajo pedido, natural o ahumado), pierna de cerdo sin hueso 146 $/kg. Porciones: USDA FSIS 'Let's Talk Turkey': 1 libra (454 g) de pavo entero por persona, hueso incluido; carne sin hueso ~1/2 libra (227 g) por persona (Food Network / UCANR). Cuentas: 90 x 0.454 = 40.9; 150 x 0.454 = 68.1; 146 x 0.227 = 33.1. Precios varían por ciudad (se dice en voz y caption). rehacer_id: guiones/pavo-o-pierna-por-persona.json",
-  "hook": "¿Pavo o pierna para Navidad? Hicimos la cuenta por persona, y el resultado sorprende.",
+  "_como_usar": "Guion FIJO (actualizado 24 dic 2026). Profeco, Quién es Quién, monitoreo nacional 7-11 dic 2026: pavo natural min 95 / max 149.90 / promedio 115.79 $/kg; horneado 140.47; ahumado 144.03. UnoTV 11 dic 2026, mercado en CDMX: pierna de cerdo sin hueso 146 $/kg. Porciones: USDA FSIS 1 libra (454 g) de pavo entero por persona; carne sin hueso ~1/2 libra (227 g). Cuentas: 115.79 x 0.454 = 52.6; 144.03 x 0.454 = 65.4; 146 x 0.227 = 33.1. Guajolote en pie: Imagen de Veracruz 10 dic 2026 (1,600 por unos 8 kg; 15-20 kg hasta 2,000) -> 1,600/8 = 200 $/kg en pie; Quadratín Chiapas 23 dic 2026 (guajolote de rancho, hasta más de 2 mil, criado con maíz, cerca de un año). rehacer_id: guiones/pavo-o-pierna-por-persona.json",
+  "hook": "¿Pavo o pierna para estas fiestas? Hicimos la cuenta por persona, y el resultado sorprende.",
   "hook_card": "¿PAVO O PIERNA?",
   "beats": [
     {
@@ -9,9 +9,14 @@
       "scene2": "pexels:6173546"
     },
     {
-      "narration": "Esta semana, en un mercado de la Ciudad de México, el pavo andaba entre 90 y 150 pesos el kilo, y la pierna de cerdo sin hueso en 146. En tu ciudad pueden variar.",
+      "narration": "Según Profeco, el kilo de pavo natural promedia 116 pesos en el país, y el ahumado, 144.",
+      "scene": "pexels:6162070",
+      "scene2": "frozen turkeys in supermarket"
+    },
+    {
+      "narration": "Y la pierna de cerdo sin hueso, en un mercado de la Ciudad de México, andaba en 146.",
       "scene": "pexels:39896012",
-      "scene2": "pork meat cuts on display"
+      "scene2": "pexels:37118389"
     },
     {
       "narration": "Pero el pavo entero trae mucho hueso. La regla de cocina es calcular casi medio kilo de pavo por persona.",
@@ -19,9 +24,9 @@
       "scene2": "pexels:5848515"
     },
     {
-      "narration": "Así, el pavo natural sale en unos 41 pesos por persona, y el ahumado, alrededor de 68 pesos.",
-      "scene": "golden roasted turkey on plate",
-      "scene2": "family passing plates at dinner"
+      "narration": "Así, el pavo natural sale en unos 53 pesos por persona, y el ahumado, alrededor de 65 pesos.",
+      "scene": "carving roasted turkey at table",
+      "scene2": "pexels:5842488"
     },
     {
       "narration": "La pierna sin hueso rinde más: con unos 230 gramos por persona alcanza. Sale en unos 33 pesos.",
@@ -30,37 +35,52 @@
     },
     {
       "narration": "O sea: la pierna, que por kilo se ve más cara, por persona puede salir más barata.",
-      "scene": "roast pork dinner plate"
+      "scene": "pexels:39895905"
     },
     {
-      "narration": "Para que no se te dispare la cena: calcula por persona, no por kilo; pide tu pavo o tu pierna con tiempo; y hagan cooperacha, que cada familia lleve un platillo.",
+      "narration": "¿Y el guajolote de rancho, en pie? Ese es el más caro.",
+      "scene": "turkeys in farmyard",
+      "scene2": "wild turkey walking on farm"
+    },
+    {
+      "narration": "En Veracruz, uno de unos 8 kilos anda en mil 600 pesos: unos 200 pesos por kilo, con plumas y todo. Y en Chiapas, ya pasa de 2 mil.",
+      "scene": "farmer feeding poultry in rural yard",
+      "scene2": "rural village market"
+    },
+    {
+      "narration": "Para que no se te dispare la cena: calcula por persona, no por kilo; pide con tiempo; y hagan cooperacha, que cada familia lleve un platillo.",
       "scene": "pexels:8308764",
-      "scene2": "people toasting with glasses at dinner"
+      "scene2": "family christmas dinner table"
     },
     {
-      "narration": "Y en tu casa, ¿pavo, pierna o bacalao? Cuéntanos en comentarios.",
+      "narration": "Y en tu casa, ¿pavo, pierna, guajolote o bacalao? Cuéntanos en comentarios.",
       "scene": "pexels:6518084"
     }
   ],
   "cards": [
     {
-      "big": "41 PESOS",
+      "big": "53 PESOS",
       "small": "de pavo natural por persona",
-      "beat": 4
+      "beat": 5
     },
     {
       "big": "33 PESOS",
       "small": "de pierna sin hueso por persona",
-      "beat": 5
+      "beat": 6
+    },
+    {
+      "big": "200 PESOS",
+      "small": "el kilo de guajolote en pie",
+      "beat": 9
     }
   ],
   "graphics": [],
-  "title": "¿Pavo o pierna para Navidad? La cuenta por persona",
+  "title": "¿Pavo o pierna para estas fiestas? La cuenta por persona",
   "concepto": "comparar el costo por persona de pavo y pierna para la cena de Navidad",
   "topic": "pavo-o-pierna-costo-por-persona-2026",
   "broll_keywords": "christmas dinner turkey family",
   "categoria": "noticias",
   "formato": "El dato que sorprende",
   "musica": "bg8.mp3",
-  "caption": "¿Pavo o pierna para Navidad? Hicimos la cuenta por persona 🦃🍖\n\n🛒 Esta semana, en un mercado de la CDMX: pavo de $90 a $150 el kilo (natural o ahumado) y pierna de cerdo sin hueso en $146.\n🦴 El pavo entero trae mucho hueso: calcula casi medio kilo por persona.\n🧮 Pavo natural: unos $41 por persona. Pavo ahumado: alrededor de $68.\n🍖 Pierna sin hueso: con unos 230 g por persona alcanza → unos $33.\n💡 La pierna, que por kilo se ve más cara, por persona puede salir más barata.\n✅ Calcula por persona, pide con tiempo y hagan cooperacha: que cada familia lleve un platillo.\n\nPrecios de referencia; en tu ciudad pueden variar.\n\nY en tu casa, ¿pavo, pierna o bacalao? 👇\n\n#navidad #cenanavideña #pavo #presupuesto #dineromexico"
+  "caption": "¿Pavo o pierna para estas fiestas? Hicimos la cuenta por persona 🦃🍖\n\n🛒 Profeco (monitoreo nacional, 7 al 11 dic): pavo natural $115.79 el kilo en promedio; ahumado $144.03.\n🍖 Pierna de cerdo sin hueso: $146 el kilo en un mercado de la CDMX.\n🦴 El pavo entero trae mucho hueso: calcula casi medio kilo por persona.\n🧮 Pavo natural: unos $53 por persona. Ahumado: alrededor de $65.\n🍖 Pierna sin hueso: con unos 230 g por persona alcanza → unos $33.\n🐓 Guajolote de rancho en pie: el más caro. En Veracruz, uno de 8 kilos anda en $1,600 (unos $200 el kilo, con plumas y todo); en Chiapas ya pasa de $2,000.\n✅ Calcula por persona, pide con tiempo y hagan cooperacha: que cada familia lleve un platillo.\n\nPrecios de referencia; en tu ciudad pueden variar.\n\nY en tu casa, ¿pavo, pierna, guajolote o bacalao? 👇\n\n#navidad #añonuevo #pavo #guajolote #dineromexico"
 }
