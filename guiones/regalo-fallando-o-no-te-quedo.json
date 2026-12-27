@@ -1,0 +1,66 @@
+{
+  "_como_usar": "Guion FIJO (27 dic 2026). Fuentes: ADN40 25 dic 2026 (con Profeco y la LFPC): garantía mínima de 90 días en productos que se ofrecen con garantía; si falla dentro de la garantía, el consumidor elige reparación gratis, reposición o devolución del dinero, más bonificación mínima de 20% del precio pagado (ej. $1,000 -> $200); llevar comprobante y empaque; no abrirlo ni llevarlo con otro técnico; si funciona pero no gustó o no quedó la talla, aplican las condiciones voluntarias de cada tienda. Noticias Gobierno: ninguna tienda está obligada a cambios por gusto o talla, pero si anunció su política debe cumplirla. Teléfono del Consumidor: 55 5568 8722 y 800 468 8722 (en caption). rehacer_id: guiones/regalo-fallando-o-no-te-quedo.json",
+  "hook": "¿Te regalaron algo que salió fallando, o que simplemente no te quedó? No es lo mismo, y cambia lo que puedes exigir.",
+  "hook_card": "¿FALLA O NO TE QUEDÓ?",
+  "beats": [
+    {
+      "narration": "Primero, si salió fallando.",
+      "scene": "christmas presents under tree",
+      "scene2": "man opening gift box"
+    },
+    {
+      "narration": "Si tiene garantía, la ley dice que dura mínimo 90 días, y tú eliges: que te lo reparen gratis, que te den uno nuevo, o que te devuelvan tu dinero.",
+      "scene": "customer talking to store clerk at counter",
+      "scene2": "woman holding receipt in store"
+    },
+    {
+      "narration": "Y según Profeco, además te deben bonificar al menos 20% de lo que costó. Si costó mil pesos, son 200 pesos extra.",
+      "scene": "man counting money at home",
+      "scene2": "smiling woman looking at phone"
+    },
+    {
+      "narration": "Llévalo a la tienda con el ticket y la caja. Y no lo abras ni lo lleves con otro técnico, porque se pierde la garantía.",
+      "scene": "person carrying shopping bag in mall",
+      "scene2": "box with packaging on table"
+    },
+    {
+      "narration": "Segundo: si funciona, pero no te gustó o no es tu talla, ahí la tienda no está obligada por ley.",
+      "scene": "woman trying on sweater in front of mirror",
+      "scene2": "man looking at shirt in clothing store"
+    },
+    {
+      "narration": "Aplican sus propias reglas de cambio. Pero si la tienda anunció que acepta cambios, tiene que cumplirlo.",
+      "scene": "clothing store interior",
+      "scene2": "cashier at checkout counter"
+    },
+    {
+      "narration": "Si no te hacen caso, llama al Teléfono del Consumidor de Profeco. Te dejo el número en la descripción.",
+      "scene": "woman talking on phone at home"
+    },
+    {
+      "narration": "¿A ti qué te regalaron que tuviste que cambiar? Cuéntanos en comentarios.",
+      "scene": "family opening christmas gifts"
+    }
+  ],
+  "cards": [
+    {
+      "big": "90 DÍAS",
+      "small": "mínimo de garantía",
+      "beat": 2
+    },
+    {
+      "big": "AL MENOS 20%",
+      "small": "extra por el defecto",
+      "beat": 3
+    }
+  ],
+  "graphics": [],
+  "title": "¿Tu regalo salió fallando o no te quedó? Esto puedes exigir",
+  "concepto": "garantía por defecto vs cambio por gusto o talla en regalos de Navidad",
+  "topic": "regalo-fallando-o-no-te-quedo-profeco",
+  "broll_keywords": "gift return store receipt",
+  "categoria": "tramites",
+  "formato": "Lo que te toca",
+  "musica": "bg5.mp3",
+  "caption": "¿Tu regalo salió fallando o no te quedó? No es lo mismo 🎁\n\n🔧 Si salió FALLANDO y tiene garantía:\n✅ La garantía dura mínimo 90 días.\n✅ Tú eliges: reparación gratis, uno nuevo o la devolución de tu dinero.\n✅ Según Profeco, además te deben bonificar al menos 20% de lo que costó (si costó $1,000, son $200 extra).\n🧾 Lleva el ticket y la caja. No lo abras ni lo lleves con otro técnico: se pierde la garantía.\n\n👕 Si funciona pero NO TE GUSTÓ o no es tu talla:\nLa tienda no está obligada por ley; aplican sus reglas de cambio. Pero si anunció que acepta cambios, tiene que cumplir.\n\n📞 Teléfono del Consumidor (Profeco): 55 5568 8722 o 800 468 8722.\n\n¿A ti qué te regalaron que tuviste que cambiar? 👇\n\n#profeco #regalos #navidad #derechosdelconsumidor #dineromexico"
+}
