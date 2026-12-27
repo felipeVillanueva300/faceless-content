@@ -2,53 +2,6 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Cierra el año",
-      "tema": "lo que conviene hacer con tu dinero antes de que acabe 2026",
-      "total": 4,
-      "siguiente": 0,
-      "no_antes_de": "2026-12-27",
-      "no_despues_de": "2026-12-28",
-      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 1 (facturas deducibles) tiene que salir antes del 31 de diciembre.",
-      "episodios": [
-        {
-          "concepto": "facturas de gastos médicos deducibles para la declaración anual",
-          "subtema": "facturas de gastos médicos deducibles para la declaración anual",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/cierre-1-facturas-deducibles.json",
-          "titulo": "Pide tus facturas de gastos médicos antes del 31",
-          "id_listo": "daily-20261209-234608"
-        },
-        {
-          "concepto": "evitar la clonación de tarjetas en restaurantes y gasolineras",
-          "subtema": "evitar la clonación de tarjetas en restaurantes y gasolineras",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/cierre-2-clonacion.json",
-          "titulo": "Que no te clonen la tarjeta en restaurantes y gasolineras",
-          "id_listo": "daily-20261209-234650"
-        },
-        {
-          "concepto": "declaración anual obligatoria si cambiaste de trabajo",
-          "subtema": "declaración anual obligatoria si cambiaste de trabajo",
-          "anterior": "",
-          "formato": "dato",
-          "guion": "guiones/cierre-3-declaracion-cambio-de-trabajo.json",
-          "titulo": "Si cambiaste de trabajo en 2026, en abril te toca declarar",
-          "id_listo": "daily-20261209-235527"
-        },
-        {
-          "concepto": "fondo de emergencia: cuánto y dónde guardarlo",
-          "subtema": "fondo de emergencia: cuánto y dónde guardarlo",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/cierre-4-fondo-emergencia.json",
-          "titulo": "Tu fondo de emergencia, el propósito que sí importa en 2027",
-          "id_listo": "daily-20261210-001619"
-        }
-      ]
-    },
-    {
       "nombre": "Arranca 2027",
       "tema": "empezar 2027 con ahorro, tus derechos y sin préstamos abusivos",
       "total": 4,

@@ -1,54 +1,45 @@
 {
-  "nombre": "Tu celular a salvo",
-  "tema": "tecnología práctica para las fiestas: prevenir el robo del celular, liberar espacio, configurar el de tus papás, respaldar fotos y qué hacer si te lo roban",
-  "total": 5,
-  "siguiente": 5,
-  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). Serie de tecnología para balancear. Rutas de menú de fuentes oficiales (Google, Apple, Xiaomi); el caption aclara que pueden variar por modelo.",
+  "nombre": "Cierra el año",
+  "tema": "lo que conviene hacer con tu dinero antes de que acabe 2026",
+  "total": 4,
+  "siguiente": 1,
+  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 1 (facturas deducibles) tiene que salir antes del 31 de diciembre.",
   "episodios": [
     {
-      "concepto": "preparar el celular por si te lo roban",
-      "subtema": "preparar el celular por si te lo roban",
+      "concepto": "facturas de gastos médicos deducibles para la declaración anual",
+      "subtema": "facturas de gastos médicos deducibles para la declaración anual",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/celular-1-antes-del-robo.json",
-      "titulo": "Haz esto hoy, antes de que te roben el celular",
-      "id_listo": "daily-20261209-233800"
+      "guion": "guiones/cierre-1-facturas-deducibles.json",
+      "titulo": "Pide tus facturas de gastos médicos antes del 31",
+      "id_listo": "daily-20261209-234608"
     },
     {
-      "concepto": "liberar espacio del celular sin pagar almacenamiento",
-      "subtema": "liberar espacio del celular sin pagar almacenamiento",
+      "concepto": "evitar la clonación de tarjetas en restaurantes y gasolineras",
+      "subtema": "evitar la clonación de tarjetas en restaurantes y gasolineras",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/celular-2-liberar-espacio.json",
-      "titulo": "Libera espacio en tu celular sin pagar más nube",
-      "id_listo": "daily-20261209-232720"
+      "guion": "guiones/cierre-2-clonacion.json",
+      "titulo": "Que no te clonen la tarjeta en restaurantes y gasolineras",
+      "id_listo": "daily-20261209-234650"
     },
     {
-      "concepto": "configurar el celular de papás o abuelos",
-      "subtema": "configurar el celular de papás o abuelos",
+      "concepto": "declaración anual obligatoria si cambiaste de trabajo",
+      "subtema": "declaración anual obligatoria si cambiaste de trabajo",
       "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/celular-3-papas.json",
-      "titulo": "5 cosas para configurarle el celular a tus papás",
-      "id_listo": "daily-20261209-233841"
+      "formato": "dato",
+      "guion": "guiones/cierre-3-declaracion-cambio-de-trabajo.json",
+      "titulo": "Si cambiaste de trabajo en 2026, en abril te toca declarar",
+      "id_listo": "daily-20261209-235527"
     },
     {
-      "concepto": "respaldar fotos, contactos y chats del celular gratis",
-      "subtema": "respaldar fotos, contactos y chats del celular gratis",
+      "concepto": "fondo de emergencia: cuánto y dónde guardarlo",
+      "subtema": "fondo de emergencia: cuánto y dónde guardarlo",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/celular-4-respaldar-fotos.json",
-      "titulo": "Respalda las fotos de Navidad gratis",
-      "id_listo": "daily-20261209-233743"
-    },
-    {
-      "concepto": "qué hacer si te roban el celular",
-      "subtema": "qué hacer si te roban el celular",
-      "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/celular-5-si-te-lo-roban.json",
-      "titulo": "Te robaron el celular, haz esto en los primeros minutos",
-      "id_listo": "daily-20261209-232750"
+      "guion": "guiones/cierre-4-fondo-emergencia.json",
+      "titulo": "Tu fondo de emergencia, el propósito que sí importa en 2027",
+      "id_listo": "daily-20261210-001619"
     }
   ]
 }
