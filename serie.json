@@ -1,45 +1,45 @@
 {
-  "nombre": "Cierra el año",
-  "tema": "lo que conviene hacer con tu dinero antes de que acabe 2026",
+  "nombre": "Arranca 2027",
+  "tema": "empezar 2027 con ahorro, tus derechos y sin préstamos abusivos",
   "total": 4,
-  "siguiente": 4,
-  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 1 (facturas deducibles) tiene que salir antes del 31 de diciembre.",
+  "siguiente": 1,
+  "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 4 usa el salario mínimo 2027: confirmar que ya salió en el DOF antes de publicarla.",
   "episodios": [
     {
-      "concepto": "facturas de gastos médicos deducibles para la declaración anual",
-      "subtema": "facturas de gastos médicos deducibles para la declaración anual",
-      "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/cierre-1-facturas-deducibles.json",
-      "titulo": "Pide tus facturas de gastos médicos antes del 31",
-      "id_listo": "daily-20261209-234608"
-    },
-    {
-      "concepto": "evitar la clonación de tarjetas en restaurantes y gasolineras",
-      "subtema": "evitar la clonación de tarjetas en restaurantes y gasolineras",
-      "anterior": "",
-      "formato": "howto",
-      "guion": "guiones/cierre-2-clonacion.json",
-      "titulo": "Que no te clonen la tarjeta en restaurantes y gasolineras",
-      "id_listo": "daily-20261209-234650"
-    },
-    {
-      "concepto": "declaración anual obligatoria si cambiaste de trabajo",
-      "subtema": "declaración anual obligatoria si cambiaste de trabajo",
+      "concepto": "reto de ahorro de 24 quincenas",
+      "subtema": "reto de ahorro de 24 quincenas",
       "anterior": "",
       "formato": "dato",
-      "guion": "guiones/cierre-3-declaracion-cambio-de-trabajo.json",
-      "titulo": "Si cambiaste de trabajo en 2026, en abril te toca declarar",
-      "id_listo": "daily-20261209-235527"
+      "guion": "guiones/arranca-1-reto-quincenas.json",
+      "titulo": "El reto de las 24 quincenas para juntar 15 mil",
+      "id_listo": "daily-20261210-000031"
     },
     {
-      "concepto": "fondo de emergencia: cuánto y dónde guardarlo",
-      "subtema": "fondo de emergencia: cuánto y dónde guardarlo",
+      "concepto": "vacaciones no tomadas: plazo y derechos",
+      "subtema": "vacaciones no tomadas: plazo y derechos",
+      "anterior": "",
+      "formato": "error",
+      "guion": "guiones/arranca-2-vacaciones-pendientes.json",
+      "titulo": "Vacaciones que no tomaste en 2026, ¿se pierden?",
+      "id_listo": "daily-20261210-000608"
+    },
+    {
+      "concepto": "préstamos gota a gota: cómo operan y cómo protegerte",
+      "subtema": "préstamos gota a gota: cómo operan y cómo protegerte",
+      "anterior": "",
+      "formato": "error",
+      "guion": "guiones/arranca-3-gota-a-gota.json",
+      "titulo": "Préstamos gota a gota, cómo operan y cómo protegerte",
+      "id_listo": "daily-20261210-001559"
+    },
+    {
+      "concepto": "qué revisar en el primer recibo de nómina de 2027",
+      "subtema": "qué revisar en el primer recibo de nómina de 2027",
       "anterior": "",
       "formato": "howto",
-      "guion": "guiones/cierre-4-fondo-emergencia.json",
-      "titulo": "Tu fondo de emergencia, el propósito que sí importa en 2027",
-      "id_listo": "daily-20261210-001619"
+      "guion": "guiones/arranca-4-primer-recibo.json",
+      "titulo": "3 cosas que debes revisar en tu primer recibo de 2027",
+      "id_listo": "daily-20261210-000030"
     }
   ]
 }

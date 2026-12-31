@@ -2,53 +2,6 @@
   "_como_usar": "Series en espera. Cuando termina la serie de serie.json, el workflow de la miniserie toma sola la siguiente. Las de temporada traen 'no_antes_de' (no arrancan antes) y 'no_despues_de' (si llegan tarde se quitan). Las demás solo arrancan si alcanzan a terminar antes de la próxima de temporada. Para ver el calendario: python serie_queue.py calendario",
   "series": [
     {
-      "nombre": "Arranca 2027",
-      "tema": "empezar 2027 con ahorro, tus derechos y sin préstamos abusivos",
-      "total": 4,
-      "siguiente": 0,
-      "no_antes_de": "2026-12-31",
-      "no_despues_de": "2027-01-01",
-      "_nota": "Preparada por la revisión programada del 9 dic 2026 (pendiente del OK de Felipe). La parte 4 usa el salario mínimo 2027: confirmar que ya salió en el DOF antes de publicarla.",
-      "episodios": [
-        {
-          "concepto": "reto de ahorro de 24 quincenas",
-          "subtema": "reto de ahorro de 24 quincenas",
-          "anterior": "",
-          "formato": "dato",
-          "guion": "guiones/arranca-1-reto-quincenas.json",
-          "titulo": "El reto de las 24 quincenas para juntar 15 mil",
-          "id_listo": "daily-20261210-000031"
-        },
-        {
-          "concepto": "vacaciones no tomadas: plazo y derechos",
-          "subtema": "vacaciones no tomadas: plazo y derechos",
-          "anterior": "",
-          "formato": "error",
-          "guion": "guiones/arranca-2-vacaciones-pendientes.json",
-          "titulo": "Vacaciones que no tomaste en 2026, ¿se pierden?",
-          "id_listo": "daily-20261210-000608"
-        },
-        {
-          "concepto": "préstamos gota a gota: cómo operan y cómo protegerte",
-          "subtema": "préstamos gota a gota: cómo operan y cómo protegerte",
-          "anterior": "",
-          "formato": "error",
-          "guion": "guiones/arranca-3-gota-a-gota.json",
-          "titulo": "Préstamos gota a gota, cómo operan y cómo protegerte",
-          "id_listo": "daily-20261210-001559"
-        },
-        {
-          "concepto": "qué revisar en el primer recibo de nómina de 2027",
-          "subtema": "qué revisar en el primer recibo de nómina de 2027",
-          "anterior": "",
-          "formato": "howto",
-          "guion": "guiones/arranca-4-primer-recibo.json",
-          "titulo": "3 cosas que debes revisar en tu primer recibo de 2027",
-          "id_listo": "daily-20261210-000030"
-        }
-      ]
-    },
-    {
       "nombre": "Sal de deudas",
       "tema": "cómo salir de deudas sin ahogarte",
       "total": 5,
