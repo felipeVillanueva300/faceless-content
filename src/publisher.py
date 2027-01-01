@@ -29,16 +29,24 @@ def _check(r, paso: str):
 
 
 def publish_instagram(ig_user_id: str, video_url: str, caption: str) -> str:
-    r = _check(requests.post(
-        f"{BASE}/{ig_user_id}/media",
-        data={
-            "media_type": "REELS",
-            "video_url": video_url,
-            "caption": caption,
-            "access_token": _token(),
-        },
-        timeout=60,
-    ), "IG crear contenedor")
+    data = {
+        "media_type": "REELS",
+        "video_url": video_url,
+        "caption": caption,
+        "access_token": _token(),
+    }
+    # Etiqueta "Información de IA" (voz generada con IA). Meta la soporta desde
+    # jun-2026 con is_ai_generated al crear el contenedor. IG_AI_LABEL=0 la apaga.
+    if os.environ.get("IG_AI_LABEL", "1") != "0":
+        data["is_ai_generated"] = "true"
+    resp = requests.post(f"{BASE}/{ig_user_id}/media", data=data, timeout=60)
+    if resp.status_code == 400 and "is_ai_generated" in resp.text:
+        print("    IG: Meta no aceptó la etiqueta de IA; se publica sin ella.")
+        data.pop("is_ai_generated")
+        resp = requests.post(f"{BASE}/{ig_user_id}/media", data=data, timeout=60)
+    elif "is_ai_generated" in data:
+        print("    IG: contenedor con etiqueta de IA")
+    r = _check(resp, "IG crear contenedor")
     container_id = r.json()["id"]
     print(f"    IG: contenedor {container_id} creado; esperando a que procese...")
 
