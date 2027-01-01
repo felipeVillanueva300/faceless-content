@@ -15,7 +15,8 @@
           "anterior": "",
           "formato": "howto",
           "guion": "guiones/deudas-1-lista.json",
-          "titulo": "El primer paso, la lista de todas tus deudas"
+          "titulo": "El primer paso, la lista de todas tus deudas",
+          "id_listo": "daily-20270101-220129"
         },
         {
           "concepto": "qué deuda pagar primero",
@@ -23,7 +24,8 @@
           "anterior": "",
           "formato": "comparativa",
           "guion": "guiones/deudas-2-cual-primero.json",
-          "titulo": "¿Qué deuda pagar primero? Avalancha o bola de nieve"
+          "titulo": "¿Qué deuda pagar primero? Avalancha o bola de nieve",
+          "id_listo": "daily-20270101-221915"
         },
         {
           "concepto": "negociar con el banco",
@@ -31,7 +33,8 @@
           "anterior": "",
           "formato": "howto",
           "guion": "guiones/deudas-3-negociar.json",
-          "titulo": "Reestructura o quita, cómo negociar con el banco"
+          "titulo": "Reestructura o quita, cómo negociar con el banco",
+          "id_listo": "daily-20270101-221942"
         },
         {
           "concepto": "consolidar deudas",
@@ -39,7 +42,8 @@
           "anterior": "",
           "formato": "comparativa",
           "guion": "guiones/deudas-4-consolidar.json",
-          "titulo": "Consolidar deudas, cuándo te ayuda y cuándo te hunde"
+          "titulo": "Consolidar deudas, cuándo te ayuda y cuándo te hunde",
+          "id_listo": "daily-20270101-222049"
         },
         {
           "concepto": "carta finiquito",
@@ -47,10 +51,11 @@
           "anterior": "",
           "formato": "howto",
           "guion": "guiones/deudas-5-carta-finiquito.json",
-          "titulo": "Terminaste de pagar, pide tu carta finiquito"
+          "titulo": "Terminaste de pagar, pide tu carta finiquito",
+          "id_listo": "daily-20270101-222055"
         }
       ],
-      "_nota": "Revisado el 28 nov: se quitó 'derechos ante cobranza' (salió 19 oct y 25 nov). Escribir guiones verificados antes del 4 ene. | 9 dic: guiones verificados escritos (guiones/deudas-*.json). PRE-RENDERIZAR a finales de diciembre (~28-30 dic; los borradores se borran a los 30 días) y poner id_listo. Si no hay id_listo, la tarde renderiza el guion fijo ese día (sin revisión)."
+      "_nota": "Revisado el 28 nov: se quitó 'derechos ante cobranza' (salió 19 oct y 25 nov). Escribir guiones verificados antes del 4 ene. | 9 dic: guiones verificados escritos (guiones/deudas-*.json). PRE-RENDERIZAR a finales de diciembre (~28-30 dic; los borradores se borran a los 30 días) y poner id_listo. Si no hay id_listo, la tarde renderiza el guion fijo ese día (sin revisión). | 1 ene 2027: pre-renderizados y revisados (imagen, voz y datos); id_listo puestos. Se borran ~31 ene."
     },
     {
       "nombre": "Cuesta de enero",
