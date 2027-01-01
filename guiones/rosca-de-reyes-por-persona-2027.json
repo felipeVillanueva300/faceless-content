@@ -1,62 +1,58 @@
 {
-  "_como_usar": "Guion FIJO (1 ene 2027). Fuente única para las cifras: comunicado de la Alianza Nacional de Pequeños Comerciantes (ANPEC) del 28 dic 2026, vía Publimetro y Reforma/Vanguardia (28 dic 2026): rosca tradicional grande 640 panadería de barrio / 695 supermercado / 760 franquicia; chocolate caliente (5 L de leche entera + 7 tablillas) hasta 388 (año anterior 341); reunión de hasta 15 personas con rosca grande y chocolate hasta 1,028 (año anterior 901) = +14.1%. Cuentas: 640 + 388 = 1,028; 1,028 / 15 = 68.5 -> 'unos 69'; 901 / 15 = 60.1 -> 'unos 60'; 760 - 640 = 120. El alza del chocolate la ANPEC la liga a lácteos y cacao. Rango en provincia (solo referencia, ya no va en el video): Canainpa Durango vía Posta (dic 2026), de 150 a 700 pesos. Versión corta (1 ene): sin Durango, atribución breve. rehacer_id: guiones/rosca-de-reyes-por-persona-2027.json",
-  "hook": "¿Cuánto cuesta partir la rosca este año? Hicimos la cuenta, y sí subió.",
+  "_como_usar": "Guion FIJO (1 ene 2027). Fuente única para las cifras: comunicado de la Alianza Nacional de Pequeños Comerciantes (ANPEC) del 28 dic 2026, vía Publimetro y Reforma/Vanguardia (28 dic 2026): rosca tradicional grande 640 panadería de barrio / 695 supermercado / 760 franquicia; chocolate caliente (5 L de leche entera + 7 tablillas) hasta 388 (año anterior 341); reunión de hasta 15 personas con rosca grande y chocolate hasta 1,028 (año anterior 901) = +14.1%. Cuentas: 640 + 388 = 1,028; 1,028 / 15 = 68.5 -> 'unos 69'; 901 / 15 = 60.1 -> 'unos 60'; 760 - 640 = 120. El alza del chocolate la ANPEC la liga a lácteos y cacao. Rango en provincia (solo referencia, ya no va en el video): Canainpa Durango vía Posta (dic 2026), de 150 a 700 pesos. Versión corta (1 ene): sin Durango, atribución breve. rehacer_id: guiones/rosca-de-reyes-por-persona-2027.json Versión 3 (1 ene tarde): Felipe no entendió las cifras; se dejaron solo cifras redondeadas: 'unos 900' (901) y 'más de mil' (1,028 = 640 + 388), 69 y 60 por persona, 120 de diferencia. Se quitaron 695/760/388/341/14% de la voz (siguen en el caption).",
+  "hook": "Partir la rosca este año sale más caro. Hicimos la cuenta por persona.",
   "hook_card": "¿CUÁNTO CUESTA LA ROSCA?",
   "beats": [
     {
-      "narration": "Según los pequeños comerciantes, una rosca grande, para unas 15 personas,",
+      "narration": "Una rosca grande con chocolate caliente, para 15 personas,",
       "scene": "pexels:5722527",
       "scene2": "pexels:13737108"
     },
     {
-      "narration": "anda en 640 pesos en la panadería de la colonia, 695 en el súper y 760 en panaderías de cadena.",
-      "scene": "pexels:36559227",
+      "narration": "el año pasado salía en unos 900 pesos. Este año cuesta más de mil pesos.",
+      "scene": "pexels:5727553",
+      "scene2": "pexels:8122777"
+    },
+    {
+      "narration": "Entre 15, son unos 69 pesos por persona. El año pasado, unos 60.",
+      "scene": "pexels:5703211",
+      "scene2": "pexels:39264797"
+    },
+    {
+      "narration": "Subieron las dos cosas: la rosca y el chocolate, que se encareció por la leche y el cacao.",
+      "scene": "pexels:36066271",
+      "scene2": "pexels:36559227"
+    },
+    {
+      "narration": "Para que te salga menos, compara: en la panadería de la colonia, la rosca grande puede salir 120 pesos más barata que en una de cadena.",
+      "scene": "pexels:35872521",
       "scene2": "pexels:28226184"
     },
     {
-      "narration": "Súmale el chocolate caliente: hasta 388 pesos. El año pasado eran 341.",
-      "scene": "pexels:36066271",
-      "scene2": "hot cocoa cinnamon"
-    },
-    {
-      "narration": "En total, rosca y chocolate para 15 llegan a mil 28 pesos. El año pasado eran 901: 14% más.",
-      "scene": "pexels:5727553",
-      "scene2": "family eating together at table"
-    },
-    {
-      "narration": "Por persona, son unos 69 pesos. Hace un año, unos 60.",
-      "scene": "pexels:5703211"
-    },
-    {
-      "narration": "Para que te salga menos: compara. Entre la panadería de la colonia y la de cadena hay 120 pesos de diferencia.",
-      "scene": "pexels:41337982",
-      "scene2": "pastry shop display"
-    },
-    {
-      "narration": "Si son pocos, compra una chica. Y hagan cooperacha: uno pone la rosca y otro el chocolate.",
+      "narration": "Si son pocos, compren una chica. Y hagan cooperacha: uno pone la rosca y otro el chocolate.",
       "scene": "pexels:5703208",
       "scene2": "pexels:6381009"
     },
     {
-      "narration": "Son precios de referencia: en tu ciudad pueden variar.",
+      "narration": "Son precios de referencia de los pequeños comerciantes; en tu ciudad pueden variar.",
       "scene": "pexels:38864804"
     },
     {
-      "narration": "Y al que le salga el muñeco, le tocan los tamales. ¿A quién le tocó el año pasado en tu casa? Cuéntanos.",
+      "narration": "Y al que le salga el muñeco, le tocan los tamales. ¿A quién le tocó el año pasado en tu casa?",
       "scene": "pexels:12760968",
       "scene2": "pexels:12760349"
     }
   ],
   "cards": [
     {
-      "big": "14% MÁS",
+      "big": "MÁS DE MIL PESOS",
       "small": "rosca y chocolate para 15",
-      "beat": 4
+      "beat": 2
     },
     {
       "big": "69 PESOS",
-      "small": "por persona, rosca y chocolate",
-      "beat": 5
+      "small": "por persona",
+      "beat": 3
     }
   ],
   "graphics": [],
@@ -67,5 +63,5 @@
   "categoria": "noticias",
   "formato": "El dato que sorprende",
   "musica": "bg8.mp3",
-  "caption": "¿Cuánto cuesta partir la rosca este año? Hicimos la cuenta por persona 👑☕\n\n🛒 Rosca tradicional grande (para unas 15 personas): $640 en panadería de barrio, $695 en supermercado y $760 en panadería de cadena.\n☕ Chocolate caliente (5 litros de leche + 7 tablillas): hasta $388. El año pasado, $341.\n🧮 Rosca y chocolate para 15 personas: hasta $1,028. El año pasado, $901 (14% más).\n👤 Por persona: unos $69. Hace un año, unos $60.\n✅ Compara antes de comprar (puede haber $120 de diferencia). Si son pocos, compra una chica. Y hagan cooperacha: uno pone la rosca y otro el chocolate.\n\nDatos: Alianza Nacional de Pequeños Comerciantes (ANPEC), diciembre 2026. Precios de referencia; en tu ciudad pueden variar.\n\nAl que le salga el muñeco... ¡le tocan los tamales! ¿A quién le tocó el año pasado en tu casa? 👇\n\n#roscadereyes #diadereyes #reyesmagos #cuestadeenero #dineromexico"
+  "caption": "¿Cuánto cuesta partir la rosca este año? Hicimos la cuenta por persona 👑☕\n\n🧮 Rosca grande + chocolate caliente para 15 personas: más de $1,000. El año pasado, unos $900.\n👤 Por persona: unos $69. El año pasado, unos $60.\n🛒 La rosca grande: $640 en panadería de barrio, $695 en el súper y $760 en panadería de cadena. Comparar te puede ahorrar hasta $120.\n✅ Si son pocos, compren una chica. Y hagan cooperacha: uno pone la rosca y otro el chocolate.\n\nDatos: Alianza Nacional de Pequeños Comerciantes (ANPEC), diciembre 2026. La cuenta es con rosca de panadería de barrio y chocolate con 5 litros de leche y 7 tablillas. Precios de referencia; en tu ciudad pueden variar.\n\nAl que le salga el muñeco... ¡le tocan los tamales! ¿A quién le tocó el año pasado en tu casa? 👇\n\n#roscadereyes #diadereyes #reyesmagos #cuestadeenero #dineromexico"
 }
