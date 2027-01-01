@@ -64,7 +64,7 @@
       "siguiente": 0,
       "no_antes_de": "2027-01-08",
       "no_despues_de": "2027-01-24",
-      "_nota": "1 ene 2027: guiones verificados (guiones/cuesta-*.json). Sale después de Sal de deudas; la serie avanza cuando se publica cada capítulo. La parte 1 habla del 10% de enero: no debe arrancar después del 24 ene.",
+      "_nota": "1 ene 2027: guiones verificados (guiones/cuesta-*.json). Sale después de Sal de deudas; la serie avanza cuando se publica cada capítulo. La parte 1 habla del 10% de enero: no debe arrancar después del 24 ene. Pre-renderizados y revisados el 1 ene (imagen, voz y datos); se borran ~31 ene.",
       "episodios": [
         {
           "concepto": "predial con descuento",
@@ -72,7 +72,8 @@
           "anterior": "",
           "formato": "dato",
           "guion": "guiones/cuesta-1-predial.json",
-          "titulo": "Paga el predial en enero y ahorra"
+          "titulo": "Paga el predial en enero y ahorra",
+          "id_listo": "daily-20270101-223253"
         },
         {
           "concepto": "tenencia y refrendo",
@@ -80,7 +81,8 @@
           "anterior": "Parte 1: predial",
           "formato": "dato",
           "guion": "guiones/cuesta-2-tenencia-refrendo.json",
-          "titulo": "Tenencia 2027, quién no la paga"
+          "titulo": "Tenencia 2027, quién no la paga",
+          "id_listo": "daily-20270101-222900"
         },
         {
           "concepto": "escuela particular",
@@ -88,7 +90,8 @@
           "anterior": "Partes 1-2: predial y tenencia",
           "formato": "mito",
           "guion": "guiones/cuesta-3-escuela-particular.json",
-          "titulo": "Lo que una escuela particular no te puede cobrar"
+          "titulo": "Lo que una escuela particular no te puede cobrar",
+          "id_listo": "daily-20270101-222935"
         },
         {
           "concepto": "fechas límite",
@@ -96,7 +99,8 @@
           "anterior": "Partes 1-3",
           "formato": "dato",
           "guion": "guiones/cuesta-4-fechas.json",
-          "titulo": "Las fechas que no se te pueden pasar"
+          "titulo": "Las fechas que no se te pueden pasar",
+          "id_listo": "daily-20270101-223800"
         }
       ]
     }
