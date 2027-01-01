@@ -153,8 +153,8 @@ def peek():
         # Guion FIJO ya verificado para este capítulo (guiones/xxx.json). Si existe, main.py lo
         # usa tal cual en vez de pedirle el guion a Gemini.
         "SERIE_GUION": ep.get("guion", ""),
-        # Episodio YA renderizado y revisado (ID de su borrador). Si existe, la corrida de la
-        # tarde NO genera nada: solo manda a Telegram el recordatorio con ese ID y avanza la cola.
+        # Episodio YA renderizado (ID de su borrador). Si existe, la corrida de la tarde NO genera
+        # nada: solo manda a Telegram el recordatorio con ese ID. La cola avanza cuando se publica.
         "SERIE_ID_LISTO": ep.get("id_listo", ""),
     }
     for k, v in lineas.items():
@@ -170,6 +170,46 @@ def advance():
     data["siguiente"] = int(data.get("siguiente", 0)) + 1
     _guardar(data)
     print(f"Cola avanzada a episodio índice {data['siguiente']}")
+
+
+def _id_de(texto):
+    """Saca el ID (daily-AAAAMMDD-HHMMSS) de un texto como 'daily-20270101-173940 youtube'."""
+    import re
+    m = re.search(r"daily-\d{8}-\d{6}", texto or "")
+    return m.group(0) if m else ""
+
+
+def guardar_listo(pid):
+    """La tarde renderizó el capítulo (no tenía id_listo): se guarda su ID para que mañana,
+    si no se publicó, se vuelva a avisar ESE mismo video en vez de generar otro."""
+    pid = _id_de(pid)
+    data = _cargar()
+    actual = _episodio_actual(data)
+    if not pid or not actual:
+        _log(f"guardar_listo: nada que guardar (id={pid!r})")
+        return
+    i, ep = actual
+    if not ep.get("id_listo"):
+        data["episodios"][i]["id_listo"] = pid
+        _guardar(data)
+        print(f"Capítulo {i + 1} queda listo con {pid} (la serie avanza cuando se publique)")
+
+
+def publicado(texto):
+    """Se publicó un video por ID: si es el capítulo pendiente de la serie, la serie avanza.
+    Cualquier otro ID (un diario, un capítulo viejo) no cambia nada."""
+    pid = _id_de(texto)
+    data = _cargar()
+    actual = _episodio_actual(data)
+    if not pid or not actual:
+        print(f"Serie: {pid or texto!r} no es el capítulo pendiente; la serie no cambia.")
+        return
+    i, ep = actual
+    if ep.get("id_listo") == pid:
+        advance()
+        print(f"Serie: se publicó el capítulo {i + 1} ({pid}); mañana toca el siguiente.")
+    else:
+        print(f"Serie: {pid} no es el capítulo pendiente ({ep.get('id_listo') or 'sin ID'}); la serie no cambia.")
 
 
 def calendario(dias=120):
@@ -199,6 +239,10 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "peek"
     if cmd == "advance":
         advance()
+    elif cmd == "guardar_listo":
+        guardar_listo(sys.argv[2] if len(sys.argv) > 2 else "")
+    elif cmd == "publicado":
+        publicado(" ".join(sys.argv[2:]))
     elif cmd == "calendario":
         calendario(int(sys.argv[2]) if len(sys.argv) > 2 else 120)
     else:

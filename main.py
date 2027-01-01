@@ -587,6 +587,9 @@ def generar_borrador():
         print("MODO BORRADOR (no se publicó).")
         print("ID para publicar:", tag)
         print("Video:", url)
+        # Para el workflow de la serie: guarda este ID como el capítulo pendiente.
+        with open("ultimo_borrador.txt", "w", encoding="utf-8") as f:
+            f.write(tag)
         print("=" * 60)
         _write_summary(url, title, caption, publicado=False)
         if sin_aviso:

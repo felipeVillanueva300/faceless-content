@@ -6,9 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       publicar_id:
-        description: "ID a PUBLICAR (para aprobar un borrador). Vacío = generar el siguiente episodio."
+        description: "ID a PUBLICAR (para aprobar un borrador). Vacío = avisar el capítulo pendiente."
         type: string
         default: ""
+      avanzar:
+        description: "Ya publiqué el capítulo pendiente por mi cuenta (solo FB/TikTok) o quiero saltarlo: pasar al siguiente"
+        type: boolean
+        default: false
  
 permissions:
   contents: write
@@ -29,15 +33,22 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
  
-      - name: Preparar siguiente episodio de la cola
+      # La serie ya NO avanza sola cada tarde: avanza cuando se publica el capítulo pendiente
+      # (aquí con publicar_id o en publish.yml) o a mano con "avanzar". Si un día no se publica,
+      # al siguiente se vuelve a avisar el MISMO capítulo y no se pierde ninguno.
+      - name: Avanzar a mano (ya publicado por mi cuenta, o saltarlo)
+        if: inputs.avanzar
+        run: python serie_queue.py advance
+
+      - name: Preparar el capítulo pendiente de la cola
         run: python serie_queue.py peek >> "$GITHUB_ENV"
  
       - name: Aviso si la cola está vacía
-        if: env.HAY_EPISODIO != '1' && inputs.publicar_id == ''
+        if: env.HAY_EPISODIO != '1' && inputs.publicar_id == '' && !inputs.avanzar
         run: echo "No hay episodio hoy (serie.json terminada y series_cola.json sin serie que toque). Revisa el log del paso anterior."
  
       - name: Recordar episodio ya revisado (no se genera de nuevo)
-        if: env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO != '' && inputs.publicar_id == ''
+        if: env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO != '' && inputs.publicar_id == '' && !inputs.avanzar
         run: python recordar_listo.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -45,7 +56,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
       - name: Generar borrador de la miniserie (o publicar por ID)
-        if: (env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO == '') || inputs.publicar_id != ''
+        if: (env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO == '' && !inputs.avanzar) || inputs.publicar_id != ''
         uses: nick-fields/retry@v3
         with:
           timeout_minutes: 25
@@ -95,12 +106,22 @@ jobs:
           SERIE_NOMBRE: ${{ env.SERIE_NOMBRE }}
           SERIE_GUION: ${{ env.SERIE_GUION }}
  
-      - name: Avanzar la cola (solo si se generó un episodio nuevo)
-        if: success() && env.HAY_EPISODIO == '1' && inputs.publicar_id == ''
+      - name: Guardar el capítulo recién generado como pendiente (no avanza)
+        if: success() && env.HAY_EPISODIO == '1' && env.SERIE_ID_LISTO == '' && inputs.publicar_id == '' && !inputs.avanzar
+        run: '[ -s ultimo_borrador.txt ] && python serie_queue.py guardar_listo "$(cat ultimo_borrador.txt)" || echo "sin borrador nuevo"'
+
+      - name: Avanzar si se publicó el capítulo pendiente
+        if: success() && inputs.publicar_id != ''
+        run: python serie_queue.py publicado "$PUBLICAR_ID"
+        env:
+          PUBLICAR_ID: ${{ inputs.publicar_id }}
+
+      - name: Guardar la cola en el repo
+        if: success()
         run: |
-          python serie_queue.py advance
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add serie.json series_cola.json
-          git commit -m "Miniserie: avanzar al siguiente episodio [skip ci]" || echo "sin cambios"
+          git commit -m "Miniserie: actualizar la cola [skip ci]" || { echo "sin cambios"; exit 0; }
+          git pull --rebase --autostash origin main
           git push
