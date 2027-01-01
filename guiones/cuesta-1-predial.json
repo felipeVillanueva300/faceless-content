@@ -1,0 +1,71 @@
+{
+  "_como_usar": "Guion FIJO verificado el 1 ene 2027. CDMX: Código Fiscal 2027 art. 131 (Gaceta 21 dic 2026): pago anual anticipado 10% en enero y 7% en febrero para contribuyentes cumplidos; con adeudos 8% y 5% (Expansión 21 dic, Animal Político 18 dic, Posta). Se mantienen beneficios para adultos mayores, pensionados, jubilados, madres solteras y personas con discapacidad (Ámbito, Récord). Monterrey: 15% del 1 ene al 5 feb (N+, UnoTV 29 dic). Querétaro capital: 20% en enero para inmuebles de menos de $2.4 millones (ADN40 30 dic). Ejemplo propio: 3,000 x 10% = 300. Parte 1 de 4 de Cuesta de enero.",
+  "hook": "Si tienes casa, pagar el predial en enero te puede ahorrar más de lo que crees.",
+  "hook_card": "PREDIAL CON DESCUENTO",
+  "beats": [
+    {
+      "narration": "Parte 1 de 4 de Cuesta de enero.",
+      "scene": "house exterior residential street",
+      "scene2": "woman reading letter at home"
+    },
+    {
+      "narration": "En la Ciudad de México, si pagas todo el año de predial de una vez, te descuentan 10% en enero y 7% en febrero.",
+      "scene": "person paying bills on laptop at home",
+      "scene2": "calendar on wall close up"
+    },
+    {
+      "narration": "Es para quien está al corriente. Si debes años anteriores, el descuento es menor.",
+      "scene": "man reviewing documents at kitchen table"
+    },
+    {
+      "narration": "Ejemplo: si tu predial del año es de 3 mil pesos, pagándolo en enero te ahorras 300 pesos.",
+      "scene": "person using calculator at desk",
+      "scene2": "woman smiling at laptop"
+    },
+    {
+      "narration": "En otras ciudades es más: en Monterrey, 15% si pagas antes del 5 de febrero. En Querétaro capital, hasta 20% en enero.",
+      "scene": "aerial view of city houses",
+      "scene2": "modern houses neighborhood"
+    },
+    {
+      "narration": "Cada municipio pone el suyo: búscalo en la página de la tesorería de tu municipio.",
+      "scene": "woman typing on laptop at home",
+      "scene2": "person holding phone browsing website"
+    },
+    {
+      "narration": "Y si eres adulto mayor, jubilado o pensionado, pregunta: también hay beneficios para ti.",
+      "scene": "senior couple at home smiling",
+      "scene2": "elderly man reading documents"
+    },
+    {
+      "narration": "Ojo: paga solo en la página oficial o en bancos y tiendas autorizadas. Nunca por un link que te llegue por mensaje.",
+      "scene": "person looking at phone message worried",
+      "scene2": "hand holding smartphone close up"
+    },
+    {
+      "narration": "¿Tú ya pagaste tu predial? Mañana, parte 2: quién no paga tenencia este año.",
+      "scene": "family at home living room"
+    }
+  ],
+  "cards": [
+    {
+      "big": "10% EN ENERO",
+      "small": "predial anual en la CDMX",
+      "beat": 2
+    },
+    {
+      "big": "300 PESOS",
+      "small": "de ahorro en un predial de 3 mil",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Cuesta de enero (1/4): Paga el predial en enero y ahorra",
+  "concepto": "descuentos del predial 2027 por pago anual anticipado en enero",
+  "topic": "predial-2027-descuento-enero",
+  "broll_keywords": "house paying bills laptop calendar",
+  "categoria": "finanzas",
+  "formato": "dato",
+  "musica": "bg7.mp3",
+  "caption": "Paga el predial en enero y ahorra 🏠\n\n✅ Ciudad de México: si pagas todo el año de una vez, 10% de descuento en enero y 7% en febrero (si estás al corriente; con adeudos, 8% y 5%).\n🧮 Ejemplo: predial de $3,000 al año → te ahorras $300 pagando en enero.\n📍 Monterrey: 15% si pagas del 1 de enero al 5 de febrero.\n📍 Querétaro capital: hasta 20% en enero (inmuebles de menos de $2.4 millones).\n👵 Adultos mayores, jubilados y pensionados: pregunta por los beneficios extra.\n⚠️ Paga solo en la página oficial de tu municipio o en bancos y tiendas autorizadas. Nunca por un link que te llegue por mensaje.\n\nFuentes: Código Fiscal CDMX 2027 y gobiernos municipales. Cada municipio tiene sus propios descuentos: revisa el tuyo.\n\n¿Tú ya pagaste tu predial? 👇\n\n#predial #cuestadeenero #dineromexico #finanzaspersonales"
+}

@@ -1,0 +1,65 @@
+{
+  "_como_usar": "Guion FIJO verificado el 1 ene 2027. Fechas: 31 ene último día del 10% del predial anual en CDMX (Código Fiscal 2027 art. 131); Monterrey 15% hasta el 5 feb; 28 feb último día del 7% en CDMX; 31 mar último día para pagar refrendo con subsidio de tenencia en CDMX y Edomex (ver cuesta-2); declaración anual de personas físicas en abril (LISR art. 150). Parte 4 de 4, cierre de la serie.",
+  "hook": "Apunta estas fechas de los primeros meses del año. Si se te pasan, pagas más.",
+  "hook_card": "APUNTA ESTAS FECHAS",
+  "beats": [
+    {
+      "narration": "Parte 4 de 4 de Cuesta de enero.",
+      "scene": "calendar on desk close up",
+      "scene2": "woman writing in planner"
+    },
+    {
+      "narration": "31 de enero: último día para el 10% de descuento del predial en la Ciudad de México. En Monterrey, el 15% dura hasta el 5 de febrero.",
+      "scene": "house exterior residential street",
+      "scene2": "person paying bills on laptop at home"
+    },
+    {
+      "narration": "28 de febrero: último día para el 7% en la capital.",
+      "scene": "calendar pages close up"
+    },
+    {
+      "narration": "31 de marzo: último día para pagar el refrendo y no pagar tenencia en la Ciudad de México y el Estado de México.",
+      "scene": "car parked in residential street",
+      "scene2": "car keys on table"
+    },
+    {
+      "narration": "Y en abril, la declaración anual: si te toca, o si te conviene para recuperar saldo a favor.",
+      "scene": "man working on laptop with documents",
+      "scene2": "woman using calculator at desk"
+    },
+    {
+      "narration": "Tip: ponlas hoy como alarma en tu celular, dos o tres días antes de cada una.",
+      "scene": "hand setting alarm on smartphone",
+      "scene2": "person looking at phone calendar"
+    },
+    {
+      "narration": "Y si no alcanza para todo, empieza por lo que tiene descuento o recargos.",
+      "scene": "couple reviewing bills at kitchen table"
+    },
+    {
+      "narration": "Con esto terminamos Cuesta de enero. ¿Cuál de estas fechas se te pasaba?",
+      "scene": "family smiling at home"
+    }
+  ],
+  "cards": [
+    {
+      "big": "31 DE ENERO",
+      "small": "predial con 10% en la CDMX",
+      "beat": 2
+    },
+    {
+      "big": "31 DE MARZO",
+      "small": "refrendo sin tenencia",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Cuesta de enero (4/4): Las fechas que no se te pueden pasar",
+  "concepto": "fechas límite del primer trimestre: predial, refrendo y tenencia, declaración anual",
+  "topic": "fechas-limite-primer-trimestre-2027",
+  "broll_keywords": "calendar planner alarm phone bills",
+  "categoria": "finanzas",
+  "formato": "dato",
+  "musica": "bg7.mp3",
+  "caption": "Apunta estas fechas 📅\n\n🏠 31 de enero: último día para el 10% de descuento del predial anual en la CDMX (en Monterrey, el 15% dura hasta el 5 de febrero).\n🏠 28 de febrero: último día para el 7% en la CDMX.\n🚗 31 de marzo: último día para pagar el refrendo y no pagar tenencia en la CDMX y el Estado de México.\n🧾 Abril: declaración anual, si te toca o si te conviene para recuperar saldo a favor.\n\n⏰ Ponlas como alarma en tu celular, 2 o 3 días antes.\nSi no alcanza para todo, empieza por lo que tiene descuento o recargos.\n\n¿Cuál de estas fechas se te pasaba? 👇\n\n#cuestadeenero #predial #tenencia #dineromexico"
+}

@@ -51,6 +51,49 @@
         }
       ],
       "_nota": "Revisado el 28 nov: se quitó 'derechos ante cobranza' (salió 19 oct y 25 nov). Escribir guiones verificados antes del 4 ene. | 9 dic: guiones verificados escritos (guiones/deudas-*.json). PRE-RENDERIZAR a finales de diciembre (~28-30 dic; los borradores se borran a los 30 días) y poner id_listo. Si no hay id_listo, la tarde renderiza el guion fijo ese día (sin revisión)."
+    },
+    {
+      "nombre": "Cuesta de enero",
+      "tema": "los pagos de inicio de año sin sorpresas",
+      "total": 4,
+      "siguiente": 0,
+      "no_antes_de": "2027-01-08",
+      "no_despues_de": "2027-01-24",
+      "_nota": "1 ene 2027: guiones verificados (guiones/cuesta-*.json). Sale después de Sal de deudas; la serie avanza cuando se publica cada capítulo. La parte 1 habla del 10% de enero: no debe arrancar después del 24 ene.",
+      "episodios": [
+        {
+          "concepto": "predial con descuento",
+          "subtema": "descuentos del predial 2027 por pago anual anticipado (CDMX 10% enero, 7% febrero; Monterrey; Querétaro)",
+          "anterior": "",
+          "formato": "dato",
+          "guion": "guiones/cuesta-1-predial.json",
+          "titulo": "Paga el predial en enero y ahorra"
+        },
+        {
+          "concepto": "tenencia y refrendo",
+          "subtema": "subsidio a la tenencia 2027 y costo del refrendo en CDMX y Estado de México; plazo 31 de marzo",
+          "anterior": "Parte 1: predial",
+          "formato": "dato",
+          "guion": "guiones/cuesta-2-tenencia-refrendo.json",
+          "titulo": "Tenencia 2027, quién no la paga"
+        },
+        {
+          "concepto": "escuela particular",
+          "subtema": "lo que una escuela particular no te puede cobrar según Profeco",
+          "anterior": "Partes 1-2: predial y tenencia",
+          "formato": "mito",
+          "guion": "guiones/cuesta-3-escuela-particular.json",
+          "titulo": "Lo que una escuela particular no te puede cobrar"
+        },
+        {
+          "concepto": "fechas límite",
+          "subtema": "fechas límite del primer trimestre: predial, refrendo, declaración anual",
+          "anterior": "Partes 1-3",
+          "formato": "dato",
+          "guion": "guiones/cuesta-4-fechas.json",
+          "titulo": "Las fechas que no se te pueden pasar"
+        }
+      ]
     }
   ]
 }

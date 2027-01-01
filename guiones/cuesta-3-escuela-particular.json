@@ -1,0 +1,66 @@
+{
+  "_como_usar": "Guion FIJO verificado el 1 ene 2027 con Profeco: las escuelas particulares no pueden obligar a comprar útiles, uniformes o libros con proveedores específicos o en la escuela, ni exigir que sean nuevos si están en buen estado (libros: edición vigente) (Expansión 7 ago 2025, Publimetro 10 ago 2026, Guía de regreso a clases Profeco 2023). No pueden establecer cuotas o aportaciones extraordinarias (Guía Profeco 2023); los donativos deben ser voluntarios (Expansión 12 ago 2026). No pueden subir la colegiatura durante el ciclo escolar salvo acuerdo de la mayoría de padres (gob.mx Profeco, El Siglo de Torreón). Deben transparentar costos (Expansión 25 jun 2026). NO se menciona la retención de documentos (matices por el fallo de la SCJN). Parte 3 de 4.",
+  "hook": "Si tus hijos van a escuela particular, hay cobros que no te pueden imponer. Esto dice la Profeco.",
+  "hook_card": "ESCUELA PARTICULAR: ESTO NO",
+  "beats": [
+    {
+      "narration": "Parte 3 de 4 de Cuesta de enero.",
+      "scene": "children walking to school with backpacks",
+      "scene2": "school hallway students"
+    },
+    {
+      "narration": "Uno: tú eliges dónde comprar uniformes, útiles y libros. No te pueden obligar a comprarlos en la escuela ni con un proveedor.",
+      "scene": "school supplies on table",
+      "scene2": "mother buying school supplies in store"
+    },
+    {
+      "narration": "Y no te pueden exigir que sean nuevos, si los que tienes están en buen estado.",
+      "scene": "child with backpack at home",
+      "scene2": "school notebooks and pencils"
+    },
+    {
+      "narration": "Dos: la colegiatura no puede subir a mitad del ciclo escolar, salvo que lo acuerde la mayoría de los padres.",
+      "scene": "parents meeting at school",
+      "scene2": "mother reviewing papers at table"
+    },
+    {
+      "narration": "Tres: no te pueden pedir cuotas extraordinarias. Y si piden donativos, son voluntarios.",
+      "scene": "classroom with students",
+      "scene2": "teacher talking with parent"
+    },
+    {
+      "narration": "Cuatro: te deben informar todos los costos antes de inscribir: inscripción, colegiaturas y otros cobros.",
+      "scene": "woman reading document at desk",
+      "scene2": "father and child at home with laptop"
+    },
+    {
+      "narration": "Si te cobran algo indebido, pide tu comprobante y repórtalo a la Profeco. El teléfono va en la descripción.",
+      "scene": "woman calling on phone at home"
+    },
+    {
+      "narration": "¿Te han querido cobrar algo así? Mañana, la última parte: las fechas que no se te pueden pasar.",
+      "scene": "family at home kitchen table"
+    }
+  ],
+  "cards": [
+    {
+      "big": "TÚ ELIGES",
+      "small": "dónde comprar uniformes y útiles",
+      "beat": 2
+    },
+    {
+      "big": "NO PUEDE SUBIR",
+      "small": "la colegiatura a mitad del ciclo",
+      "beat": 4
+    }
+  ],
+  "graphics": [],
+  "title": "Cuesta de enero (3/4): Lo que una escuela particular no te puede cobrar",
+  "concepto": "derechos ante escuelas particulares según Profeco: uniformes, útiles, colegiaturas y cuotas",
+  "topic": "escuela-particular-cobros-profeco",
+  "broll_keywords": "school supplies children parents classroom",
+  "categoria": "finanzas",
+  "formato": "mito",
+  "musica": "bg5.mp3",
+  "caption": "Escuela particular: lo que NO te pueden cobrar, según Profeco 🎒\n\n✅ Tú eliges dónde comprar uniformes, útiles y libros. No te pueden obligar a comprarlos en la escuela ni con un proveedor.\n✅ No te pueden exigir que sean nuevos si están en buen estado (los libros, de la edición vigente).\n✅ La colegiatura no puede subir a mitad del ciclo escolar, salvo acuerdo de la mayoría de los padres.\n✅ No pueden pedir cuotas extraordinarias. Los donativos son voluntarios.\n✅ Te deben informar todos los costos antes de inscribir.\n\n📞 Si te cobran algo indebido, pide tu comprobante y repórtalo al Teléfono del Consumidor (Profeco): 55 5568 8722 o 800 468 8722.\n\n¿Te han querido cobrar algo así? 👇\n\n#profeco #colegiaturas #cuestadeenero #dineromexico"
+}
